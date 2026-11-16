@@ -1,0 +1,44 @@
+{
+ "id": "2027-01-23-frankenthal-crystal-ball",
+ "name": "Crystal Ball",
+ "description": "Swiss melodic metal band with a new line-up and new album",
+ "start": "2027-01-23",
+ "end": "2027-01-23",
+ "hours": "doors 19:00, start 20:00",
+ "place": "GLEIS4",
+ "address": "Eisenbahnstraße 82, 67227 Frankenthal",
+ "city": "Frankenthal",
+ "rating": "4.5",
+ "website": "https://www.kuz-gleis4.de/",
+ "mapsUrl": "https://www.google.com/maps/search/GLEIS4%2C%20Eisenbahnstra%C3%9Fe%2082%2C%20Frankenthal?hl=en",
+ "price": "25 EUR presale (28 EUR box office)",
+ "size": "small",
+ "status": "ok",
+ "link": "https://www.kuz-gleis4.de/crystal-ball-2027-01-23/",
+ "source": "official",
+ "checked": "2026-11-16",
+ "note": "support: Rose'n",
+ "tags": [
+  "metal",
+  "hard-rock",
+  "power-metal",
+  "small-concert"
+ ],
+ "bands": [
+  "Crystal Ball",
+  "Rose'n"
+ ],
+ "details": "Crystal Ball, Swiss melodic metal / hard rock band from Lucerne (12 albums since 1999), return with two new members and a new studio album (Massacre Records, Oct 2026). Support: Rose'n. Some listings call the night \"Headbanger Night V\".\n\nDoors 19:00, start 20:00; presale 25 EUR (reduced 20), box office 28 EUR (reduced 23), standing only, per the venue page (as of 16 Nov).",
+ "firstSeen": "2026-11-16",
+ "lastSeen": "2026-11-16",
+ "updatedAt": "2026-11-16T21:17:50.526Z",
+ "history": [],
+ "topic": "rock-concerts",
+ "groups": [
+  "live",
+  "rock"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Crystal+Ball&dates=20270123T200000%2F20270123T220000&details=Swiss+melodic+metal+band+with+a+new+line-up+and+new+album%0Asupport%3A+Rose%27n%0AHours%3A+doors+19%3A00%2C+start+20%3A00%0APrice%3A+25+EUR+presale+%2828+EUR+box+office%29%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fwww.kuz-gleis4.de%2Fcrystal-ball-2027-01-23%2F&location=GLEIS4%2C+Eisenbahnstra%C3%9Fe+82%2C+67227+Frankenthal&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/GLEIS4%2C%20Eisenbahnstra%C3%9Fe%2082%2C%20Frankenthal?hl=en",
+ "priceValue": 25
+}

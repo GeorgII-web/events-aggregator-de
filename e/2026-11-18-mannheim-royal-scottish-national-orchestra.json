@@ -9,10 +9,10 @@
  "city": "Mannheim",
  "price": "from 69 EUR",
  "size": "big",
- "status": "unconfirmed",
- "link": "https://www.mvp.de/mannheim/veranstaltungen/royal-scottish-national-orchestra-o-scheps-t-sondergard/",
- "source": "mvp.de",
- "checked": "2026-11-07",
+ "status": "ok",
+ "link": "https://www.rsno.org.uk/?p=18502",
+ "source": "official",
+ "checked": "2026-11-16",
  "tags": [
   "classical",
   "orchestra"
@@ -20,7 +20,7 @@
  "rating": "4.4",
  "note": "O. Scheps, T. Søndergård",
  "firstSeen": "2026-11-01",
- "lastSeen": "2026-11-07",
+ "lastSeen": "2026-11-16",
  "history": [
   {
    "date": "2026-11-07",
@@ -35,16 +35,49 @@
      "https://www.mvp.de/mannheim/veranstaltungen/royal-scottish-national-orchestra-o-scheps-t-sondergard/"
     ]
    }
+  },
+  {
+   "date": "2026-11-16",
+   "at": "2026-11-16T21:19:24.756Z",
+   "changes": {
+    "status": [
+     "unconfirmed",
+     "ok"
+    ],
+    "link": [
+     "https://www.mvp.de/mannheim/veranstaltungen/royal-scottish-national-orchestra-o-scheps-t-sondergard/",
+     "https://www.rsno.org.uk/?p=18502"
+    ],
+    "source": [
+     "mvp.de",
+     "official"
+    ],
+    "links": [
+     null,
+     [
+      {
+       "url": "https://www.mvp.de/mannheim/veranstaltungen/royal-scottish-national-orchestra-o-scheps-t-sondergard/",
+       "label": "mvp.de"
+      }
+     ]
+    ]
+   }
   }
  ],
  "description": "symphony concert of a touring Scottish orchestra",
- "updatedAt": "2026-11-07T21:06:22.447Z",
- "details": "The Royal Scottish National Orchestra on its German tour under its music director Thomas Søndergård, with pianist Olga Scheps, in the Mozartsaal of the Rosengarten. The tour programme: Tchaikovsky (Polonaise from Eugene Onegin), Rachmaninov Piano Concerto No. 2 and Brahms Symphony No. 4.\n\nWednesday 20:00, tickets from 69 EUR. Date and soloist from listings (mvp.de, the orchestra's tour announcement); no venue page checked.",
+ "updatedAt": "2026-11-16T21:19:24.756Z",
+ "details": "The Royal Scottish National Orchestra under its music director Thomas Søndergård opens its November 2026 tour of Germany and Austria in Mannheim (first of seven concerts in seven days). Soloist is the pianist Olga Scheps.\n\nProgramme (orchestra's tour page): Tchaikovsky, Polonaise from Eugene Onegin; Rachmaninov, Piano Concerto No. 2; Brahms, Symphony No. 4. Start 20:00 in the Mozartsaal of the Rosengarten. Tickets from 69 EUR (listing price).",
+ "links": [
+  {
+   "url": "https://www.mvp.de/mannheim/veranstaltungen/royal-scottish-national-orchestra-o-scheps-t-sondergard/",
+   "label": "mvp.de"
+  }
+ ],
  "topic": "local-events",
  "groups": [
   "classical"
  ],
- "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Royal+Scottish+National+Orchestra&dates=20261118T200000%2F20261118T220000&details=symphony+concert+of+a+touring+Scottish+orchestra%0AO.+Scheps%2C+T.+S%C3%B8nderg%C3%A5rd%0AHours%3A+20%3A00%0APrice%3A+from+69+EUR%0AStatus%3A+unconfirmed+%28mvp.de%29%0Ahttps%3A%2F%2Fwww.mvp.de%2Fmannheim%2Fveranstaltungen%2Froyal-scottish-national-orchestra-o-scheps-t-sondergard%2F&location=Rosengarten+Mozartsaal%2C+Rosengartenplatz+2%2C+68161+Mannheim&ctz=Europe%2FBerlin",
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Royal+Scottish+National+Orchestra&dates=20261118T200000%2F20261118T220000&details=symphony+concert+of+a+touring+Scottish+orchestra%0AO.+Scheps%2C+T.+S%C3%B8nderg%C3%A5rd%0AHours%3A+20%3A00%0APrice%3A+from+69+EUR%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fwww.rsno.org.uk%2F%3Fp%3D18502%0Amvp.de%3A+https%3A%2F%2Fwww.mvp.de%2Fmannheim%2Fveranstaltungen%2Froyal-scottish-national-orchestra-o-scheps-t-sondergard%2F&location=Rosengarten+Mozartsaal%2C+Rosengartenplatz+2%2C+68161+Mannheim&ctz=Europe%2FBerlin",
  "mapsLink": "https://www.google.com/maps/search/?api=1&query=Rosengartenplatz%202%2C%2068161%20Mannheim",
  "priceValue": 69
 }

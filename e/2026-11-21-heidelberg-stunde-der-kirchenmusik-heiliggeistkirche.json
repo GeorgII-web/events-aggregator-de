@@ -1,0 +1,37 @@
+{
+ "id": "2026-11-21-heidelberg-stunde-der-kirchenmusik-heiliggeistkirche",
+ "name": "Stunde der Kirchenmusik (Heiliggeistkirche)",
+ "description": "weekly hour of organ and church music in Heidelberg's main church",
+ "start": "2026-11-21",
+ "end": "2026-12-19",
+ "hours": "Sat 18:15-19:15",
+ "place": "Heiliggeistkirche",
+ "address": "Hauptstraße 189, 69117 Heidelberg",
+ "city": "Heidelberg",
+ "price": "10 EUR (seniors / HD-Card 8, students 6)",
+ "size": "small",
+ "status": "ok",
+ "link": "https://heiliggeist-heidelberg.de/detail/termin/id/1049768-stunde-der-kirchenmusik/",
+ "source": "official",
+ "checked": "2026-11-16",
+ "rating": "4.6",
+ "dateNote": "every Saturday; programme a few days before",
+ "tags": [
+  "classical",
+  "church-concert",
+  "organ"
+ ],
+ "details": "Every Saturday from 18:15 to 19:15 the Heiliggeistkirche on the market square holds its \"Stunde der Kirchenmusik\": changing performers play organ music from several centuries, holiday concerts, duets with historical instruments and guest choir concerts.\n\nThe programme of each date appears on the church's site a few days before. Tickets at the door: 10 EUR, 8 EUR seniors / HD-Card, 6 EUR students. Barrier-free access.",
+ "firstSeen": "2026-11-16",
+ "lastSeen": "2026-11-16",
+ "updatedAt": "2026-11-16T21:19:24.703Z",
+ "history": [],
+ "topic": "local-events",
+ "groups": [
+  "church",
+  "classical"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Stunde+der+Kirchenmusik+%28Heiliggeistkirche%29&dates=20261121%2F20261220&details=weekly+hour+of+organ+and+church+music+in+Heidelberg%27s+main+church%0ADates%3A+every+Saturday%3B+programme+a+few+days+before%0AHours%3A+Sat+18%3A15-19%3A15%0APrice%3A+10+EUR+%28seniors+%2F+HD-Card+8%2C+students+6%29%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fheiliggeist-heidelberg.de%2Fdetail%2Ftermin%2Fid%2F1049768-stunde-der-kirchenmusik%2F&location=Heiliggeistkirche%2C+Hauptstra%C3%9Fe+189%2C+69117+Heidelberg&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Hauptstra%C3%9Fe%20189%2C%2069117%20Heidelberg",
+ "priceValue": 10
+}

@@ -1,0 +1,40 @@
+{
+ "id": "2027-01-16-weinheim-bammsbach",
+ "name": "BÄMMsbach",
+ "description": "Hemsbach rock, rock'n'roll and ska bands share one stage",
+ "start": "2027-01-16",
+ "end": "2027-01-16",
+ "hours": "doors 19:00, start 20:00",
+ "place": "Café Central",
+ "address": "Bahnhofstraße 19, 69469 Weinheim",
+ "city": "Weinheim",
+ "price": "12 EUR (box office)",
+ "size": "small",
+ "status": "ok",
+ "link": "https://cafecentral.de/konzert/baemsbach/",
+ "source": "official",
+ "checked": "2026-11-16",
+ "note": "Affenfaust, Boogie Pilots and guests",
+ "tags": [
+  "rock",
+  "ska",
+  "small-concert"
+ ],
+ "bands": [
+  "Affenfaust",
+  "Boogie Pilots"
+ ],
+ "details": "Local \"Bergstraße showdown\": the Hemsbach bands Affenfaust and Boogie Pilots play together with changing guest musicians instead of separate sets; rock'n'roll, rock and ska.\n\nDoors 19:00, start 20:00; 12 EUR at the box office per the venue page (as of 16 Nov).",
+ "firstSeen": "2026-11-16",
+ "lastSeen": "2026-11-16",
+ "updatedAt": "2026-11-16T21:17:50.526Z",
+ "history": [],
+ "topic": "rock-concerts",
+ "groups": [
+  "live",
+  "rock"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=B%C3%84MMsbach&dates=20270116T200000%2F20270116T220000&details=Hemsbach+rock%2C+rock%27n%27roll+and+ska+bands+share+one+stage%0AAffenfaust%2C+Boogie+Pilots+and+guests%0AHours%3A+doors+19%3A00%2C+start+20%3A00%0APrice%3A+12+EUR+%28box+office%29%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fcafecentral.de%2Fkonzert%2Fbaemsbach%2F&location=Caf%C3%A9+Central%2C+Bahnhofstra%C3%9Fe+19%2C+69469+Weinheim&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Bahnhofstra%C3%9Fe%2019%2C%2069469%20Weinheim",
+ "priceValue": 12
+}

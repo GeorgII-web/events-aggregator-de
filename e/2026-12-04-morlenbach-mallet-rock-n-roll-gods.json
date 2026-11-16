@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-04-morlenbach-mallet-rock-n-roll-gods",
+ "name": "Mallet: Rock n Roll Gods",
+ "description": "Wiesbaden hard rock trio, active since 1979",
+ "start": "2026-12-04",
+ "end": "2026-12-04",
+ "hours": "doors 19:00, start 20:00",
+ "place": "LIVE MUSIC HALL Weiher",
+ "address": "Hauptstraße 73, 69509 Mörlenbach-Weiher",
+ "city": "Mörlenbach",
+ "rating": "4.8",
+ "website": "https://www.live-music-hall-weiher.de/",
+ "price": "20 EUR + fees",
+ "size": "small",
+ "status": "ok",
+ "link": "https://live-music-hall-weiher.de/veranstaltung/mallet-rock-n-roll-gods/",
+ "source": "official",
+ "checked": "2026-11-16",
+ "tags": [
+  "rock",
+  "hard-rock",
+  "small-concert"
+ ],
+ "bands": [
+  "Mallet"
+ ],
+ "details": "Club show of Mallet, a hard rock band from Wiesbaden that started in 1979 and has played as a trio since 1994; their latest album is \"Rock n Roll Heroes\" (Baze Records). No support act is named.\n\nDoors 19:00, start 20:00; 20 EUR plus fees per the venue page (as of 16 Nov).",
+ "firstSeen": "2026-11-16",
+ "lastSeen": "2026-11-16",
+ "updatedAt": "2026-11-16T21:17:50.526Z",
+ "history": [],
+ "topic": "rock-concerts",
+ "groups": [
+  "live",
+  "rock"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mallet%3A+Rock+n+Roll+Gods&dates=20261204T200000%2F20261204T220000&details=Wiesbaden+hard+rock+trio%2C+active+since+1979%0AHours%3A+doors+19%3A00%2C+start+20%3A00%0APrice%3A+20+EUR+%2B+fees%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Flive-music-hall-weiher.de%2Fveranstaltung%2Fmallet-rock-n-roll-gods%2F&location=LIVE+MUSIC+HALL+Weiher%2C+Hauptstra%C3%9Fe+73%2C+69509+M%C3%B6rlenbach-Weiher&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Hauptstra%C3%9Fe%2073%2C%2069509%20M%C3%B6rlenbach-Weiher",
+ "priceValue": 20
+}

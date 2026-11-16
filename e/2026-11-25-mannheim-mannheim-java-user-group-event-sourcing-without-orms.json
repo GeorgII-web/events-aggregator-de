@@ -1,0 +1,42 @@
+{
+ "id": "2026-11-25-mannheim-mannheim-java-user-group-event-sourcing-without-orms",
+ "name": "Mannheim Java User Group: Event Sourcing without ORMs",
+ "description": "JUG talk on event sourcing as an alternative to ORM persistence: commands, events, read models",
+ "start": "2026-11-25",
+ "end": "2026-11-25",
+ "hours": "19:00-21:00",
+ "place": "Technische Hochschule Mannheim",
+ "address": "Paul-Wittsack-Straße 10, 68163 Mannheim",
+ "city": "Mannheim",
+ "price": "free",
+ "size": "small",
+ "status": "ok",
+ "link": "https://www.meetup.com/mannheim-java-usergroup/events/317451797/",
+ "source": "official",
+ "checked": "2026-11-16",
+ "rating": "4.1",
+ "website": "http://www.th-mannheim.de/",
+ "mapsUrl": "https://www.google.com/maps/search/?api=1&query=49.469402,8.482882",
+ "note": "English listing; max 40 places; same evening as AWS UG Bergstrasse",
+ "tags": [
+  "meetup",
+  "on-site",
+  "java",
+  "architecture",
+  "ddd",
+  "databases"
+ ],
+ "details": "Talk \"Event Sourcing: Simpler Persistence Without ORMs\" by Ted M. Young, Java technical coach and live coder (TDD, refactoring, domain-driven design). Instead of tuning ORM fetch strategies and mappings, the system stores commands and events and derives read models from them; the talk shows why that is a different way of thinking about data and how replaying events stays fast.\n\nOrganized by the Mannheimer Java User Group (majug), an iJUG group. At Technische Hochschule Mannheim, Paul-Wittsack-Straße 10. Free RSVP on Meetup, capped at 40 places. The patterns are language-neutral, so it fits PHP/TypeScript backends too.",
+ "firstSeen": "2026-11-16",
+ "lastSeen": "2026-11-16",
+ "updatedAt": "2026-11-16T21:15:21.398Z",
+ "history": [],
+ "topic": "it-events",
+ "groups": [
+  "tech",
+  "onsite"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mannheim+Java+User+Group%3A+Event+Sourcing+without+ORMs&dates=20261125T190000%2F20261125T210000&details=JUG+talk+on+event+sourcing+as+an+alternative+to+ORM+persistence%3A+commands%2C+events%2C+read+models%0AEnglish+listing%3B+max+40+places%3B+same+evening+as+AWS+UG+Bergstrasse%0AHours%3A+19%3A00-21%3A00%0APrice%3A+free%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fwww.meetup.com%2Fmannheim-java-usergroup%2Fevents%2F317451797%2F&location=Technische+Hochschule+Mannheim%2C+Paul-Wittsack-Stra%C3%9Fe+10%2C+68163+Mannheim&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=49.469402,8.482882",
+ "priceValue": 0
+}

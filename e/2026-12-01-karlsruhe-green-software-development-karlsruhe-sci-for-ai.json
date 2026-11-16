@@ -1,0 +1,41 @@
+{
+ "id": "2026-12-01-karlsruhe-green-software-development-karlsruhe-sci-for-ai",
+ "name": "Green Software Development Karlsruhe: SCI for AI",
+ "description": "talk on measuring the environmental impact of AI with the Software Carbon Intensity spec",
+ "start": "2026-12-01",
+ "end": "2026-12-01",
+ "hours": "18:00-21:30",
+ "place": "bluehands GmbH & Co.mmunication KG",
+ "address": "Waldstr. 63, 76133 Karlsruhe",
+ "city": "Karlsruhe",
+ "price": "free",
+ "size": "small",
+ "status": "ok",
+ "link": "https://www.meetup.com/green-software-development-karlsruhe/events/317355879/",
+ "source": "official",
+ "checked": "2026-11-16",
+ "rating": "5.0",
+ "website": "https://www.bluehands.de/",
+ "note": "talk in English; hybrid (choose on-site or online at RSVP), max 45 on site; same evening as AI & Cloud Innovation Karlsruhe",
+ "tags": [
+  "meetup",
+  "on-site",
+  "online",
+  "ai",
+  "ml"
+ ],
+ "details": "The Green Software Foundation has extended its Software Carbon Intensity (SCI) score to AI, from classic machine learning to generative and agentic systems, across training and inference. Guest speaker Henry Richardson (WattTime), who led the SCI for AI project, explains how the impact is measured, how it becomes a score, how to read its limits and how to turn it into optimization.\n\nDoors and networking 18:00, talk from 18:30 with a short break, end around 21:00. The talk is in English. Hybrid as always: pick on-site or online when you RSVP on Meetup; on-site at bluehands, Waldstraße 63, Karlsruhe, capped at 45.",
+ "firstSeen": "2026-11-16",
+ "lastSeen": "2026-11-16",
+ "updatedAt": "2026-11-16T21:15:21.398Z",
+ "history": [],
+ "topic": "it-events",
+ "groups": [
+  "tech",
+  "online",
+  "onsite"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Green+Software+Development+Karlsruhe%3A+SCI+for+AI&dates=20261201T180000%2F20261201T200000&details=talk+on+measuring+the+environmental+impact+of+AI+with+the+Software+Carbon+Intensity+spec%0Atalk+in+English%3B+hybrid+%28choose+on-site+or+online+at+RSVP%29%2C+max+45+on+site%3B+same+evening+as+AI+%26+Cloud+Innovation+Karlsruhe%0AHours%3A+18%3A00-21%3A30%0APrice%3A+free%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fwww.meetup.com%2Fgreen-software-development-karlsruhe%2Fevents%2F317355879%2F&location=bluehands+GmbH+%26+Co.mmunication+KG%2C+Waldstr.+63%2C+76133+Karlsruhe&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Waldstr.%2063%2C%2076133%20Karlsruhe",
+ "priceValue": 0
+}

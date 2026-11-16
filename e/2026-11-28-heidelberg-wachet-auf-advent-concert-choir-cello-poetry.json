@@ -3,16 +3,16 @@
  "name": "Wachet auf! Advent concert (choir, cello, poetry)",
  "start": "2026-11-28",
  "end": "2026-11-28",
- "hours": "19:00",
+ "hours": "19:00-21:00",
  "place": "Peterskirche",
  "address": "Plöck 70, 69117 Heidelberg",
  "city": "Heidelberg",
  "price": "from 25 EUR",
  "size": "small",
- "status": "unconfirmed",
- "link": "https://www.mvp.de/heidelberg/veranstaltungen/an-weiter-kommen-adventskonzert-peterskirche-heidelberg/",
- "source": "mvp.de",
- "checked": "2026-11-01",
+ "status": "ok",
+ "link": "https://junge-kantorei.de/kartenreservierung/",
+ "source": "official",
+ "checked": "2026-11-16",
  "tags": [
   "classical",
   "church-concert",
@@ -20,17 +20,45 @@
  ],
  "rating": "4.5",
  "firstSeen": "2026-11-01",
- "lastSeen": "2026-11-01",
- "history": [],
+ "lastSeen": "2026-11-16",
+ "history": [
+  {
+   "date": "2026-11-16",
+   "at": "2026-11-16T21:19:24.756Z",
+   "changes": {
+    "hours": [
+     "19:00",
+     "19:00-21:00"
+    ],
+    "status": [
+     "unconfirmed",
+     "ok"
+    ],
+    "link": [
+     "https://www.mvp.de/heidelberg/veranstaltungen/an-weiter-kommen-adventskonzert-peterskirche-heidelberg/",
+     "https://junge-kantorei.de/kartenreservierung/"
+    ],
+    "source": [
+     "mvp.de",
+     "official"
+    ],
+    "note": [
+     null,
+     "official title: An(Weiter)Kommen"
+    ]
+   }
+  }
+ ],
  "description": "Advent church concert: choir, cello and poetry readings",
- "updatedAt": "2026-11-01",
- "details": "An Advent concert in the Peterskirche combining choral music, cello and poetry readings, under the title \"Wachet auf!\" (Wake up!).\n\nSaturday 19:00, tickets from 25 EUR via Eventim.",
+ "updatedAt": "2026-11-16T21:19:24.756Z",
+ "details": "Advent concert \"An(Weiter)Kommen\" of the Junge Kantorei (choir from Frankfurt and Heidelberg) under Jonathan Hofmann in the Peterskirche: a-cappella choir pieces, cello by Manuel Lipstein, keys by Torsten Mann, and texts read by the philosopher and poet Samuel Kramer. The theme is Advent as arrival and change rather than cosy anticipation.\n\nSat 28 Nov, 19:00-21:00 (the same programme plays Kronberg on 29 Nov). Tickets from 25 EUR (listing price); reservation on the choir's site.",
+ "note": "official title: An(Weiter)Kommen",
  "topic": "local-events",
  "groups": [
   "church",
   "classical"
  ],
- "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Wachet+auf%21+Advent+concert+%28choir%2C+cello%2C+poetry%29&dates=20261128T190000%2F20261128T210000&details=Advent+church+concert%3A+choir%2C+cello+and+poetry+readings%0AHours%3A+19%3A00%0APrice%3A+from+25+EUR%0AStatus%3A+unconfirmed+%28mvp.de%29%0Ahttps%3A%2F%2Fwww.mvp.de%2Fheidelberg%2Fveranstaltungen%2Fan-weiter-kommen-adventskonzert-peterskirche-heidelberg%2F&location=Peterskirche%2C+Pl%C3%B6ck+70%2C+69117+Heidelberg&ctz=Europe%2FBerlin",
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Wachet+auf%21+Advent+concert+%28choir%2C+cello%2C+poetry%29&dates=20261128T190000%2F20261128T210000&details=Advent+church+concert%3A+choir%2C+cello+and+poetry+readings%0Aofficial+title%3A+An%28Weiter%29Kommen%0AHours%3A+19%3A00-21%3A00%0APrice%3A+from+25+EUR%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fjunge-kantorei.de%2Fkartenreservierung%2F&location=Peterskirche%2C+Pl%C3%B6ck+70%2C+69117+Heidelberg&ctz=Europe%2FBerlin",
  "mapsLink": "https://www.google.com/maps/search/?api=1&query=Pl%C3%B6ck%2070%2C%2069117%20Heidelberg",
  "priceValue": 25
 }

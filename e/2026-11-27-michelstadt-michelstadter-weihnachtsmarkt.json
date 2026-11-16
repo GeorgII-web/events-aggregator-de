@@ -1,0 +1,42 @@
+{
+ "id": "2026-11-27-michelstadt-michelstadter-weihnachtsmarkt",
+ "name": "Michelstädter Weihnachtsmarkt",
+ "description": "Christmas market in the half-timbered old town around the Rathaus, about 100 huts",
+ "start": "2026-11-27",
+ "end": "2026-12-20",
+ "hours": "Wed-Sun (closed Mon-Tue); daily hours n/a",
+ "place": "Marktplatz and old town",
+ "address": "Marktplatz, 64720 Michelstadt",
+ "city": "Michelstadt",
+ "price": "free",
+ "size": "big",
+ "status": "ok",
+ "link": "https://www.michelstadt.de/aktuelles/muellabfuhr-aufgrund-des-weihnachtsmarktes-veraendert-id_293/",
+ "source": "official",
+ "checked": "2026-11-16",
+ "dateNote": "Wed-Sun only",
+ "note": "about 60 km from Heidelberg (Odenwald)",
+ "links": [
+  {
+   "url": "https://www.festivalsindeutschland.de/festival/michelstaedter-weihnachtsmarkt",
+   "label": "festivalsindeutschland.de"
+  }
+ ],
+ "tags": [
+  "christmas-market",
+  "heritage"
+ ],
+ "details": "One of the best-known Christmas markets of the Odenwald, in Michelstadt's half-timbered old town around the 15th-century Rathaus on the Marktplatz; around 100 wooden huts (listing). The city confirms the market from 27 November to 20 December 2026; it opens Wednesday to Sunday and stays closed on Mondays and Tuesdays.\n\nDuring the market the Stadtmuseum shows the photo exhibition \"Die Menschen hinter der Tracht\" (Wed-Sun 11-19, public tour 29 Nov). Daily opening hours for 2026 were not published yet; about an hour by car from Heidelberg.",
+ "firstSeen": "2026-11-16",
+ "lastSeen": "2026-11-16",
+ "updatedAt": "2026-11-16T21:19:24.703Z",
+ "history": [],
+ "topic": "local-events",
+ "groups": [
+  "christmas",
+  "castle"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Michelst%C3%A4dter+Weihnachtsmarkt&dates=20261127%2F20261221&details=Christmas+market+in+the+half-timbered+old+town+around+the+Rathaus%2C+about+100+huts%0Aabout+60+km+from+Heidelberg+%28Odenwald%29%0ADates%3A+Wed-Sun+only%0AHours%3A+Wed-Sun+%28closed+Mon-Tue%29%3B+daily+hours+n%2Fa%0APrice%3A+free%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fwww.michelstadt.de%2Faktuelles%2Fmuellabfuhr-aufgrund-des-weihnachtsmarktes-veraendert-id_293%2F%0Afestivalsindeutschland.de%3A+https%3A%2F%2Fwww.festivalsindeutschland.de%2Ffestival%2Fmichelstaedter-weihnachtsmarkt&location=Marktplatz+and+old+town%2C+Marktplatz%2C+64720+Michelstadt&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Marktplatz%2C%2064720%20Michelstadt",
+ "priceValue": 0
+}

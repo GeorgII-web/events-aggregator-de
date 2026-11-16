@@ -4,29 +4,56 @@
  "description": "Advent market in the Weschnitz valley",
  "start": "2026-11-27",
  "end": "2026-11-29",
- "hours": "n/a",
+ "hours": "Fri evening pre-opening (Anglühen); Sat-Sun from 15:00",
  "place": "Town centre",
- "address": "n/a",
+ "address": "Rathausplatz 1, 69509 Mörlenbach",
  "city": "Mörlenbach",
  "price": "free",
  "size": "small",
- "status": "unconfirmed",
- "link": "https://freizeitmonster.de/blog/weihnachtsmaerkte-schriesheim",
- "source": "freizeitmonster.de",
- "checked": "2026-11-01",
+ "status": "ok",
+ "link": "https://www.moerlenbach.de/gemeinde-leben/freizeit-tourismus/events/moerlenbacher-adventsmarkt",
+ "source": "official",
+ "checked": "2026-11-16",
  "tags": [
   "christmas-market"
  ],
- "details": "Advent market in Mörlenbach in the Odenwald, over the first Advent weekend. Dates from the freizeitmonster.de overview; opening hours not published there, check the town's page before going.",
+ "details": "The 27th Mörlenbach Advent market turns the Rathausplatz into a lit winter village with food, mulled wine, crafts and Christmas gifts on the first Advent weekend.\n\nNew this year: an \"Anglühen\" with mulled wine, punch and winter food on the Friday evening (27 Nov) before the market. Official opening Saturday 28 Nov at 15:00; Sunday 29 Nov also from 15:00. Free entry.",
  "firstSeen": "2026-11-01",
- "lastSeen": "2026-11-01",
- "updatedAt": "2026-11-01T15:59:33.868Z",
- "history": [],
+ "lastSeen": "2026-11-16",
+ "updatedAt": "2026-11-16T21:19:24.756Z",
+ "history": [
+  {
+   "date": "2026-11-16",
+   "at": "2026-11-16T21:19:24.756Z",
+   "changes": {
+    "hours": [
+     "n/a",
+     "Fri evening pre-opening (Anglühen); Sat-Sun from 15:00"
+    ],
+    "address": [
+     "n/a",
+     "Rathausplatz 1, 69509 Mörlenbach"
+    ],
+    "status": [
+     "unconfirmed",
+     "ok"
+    ],
+    "link": [
+     "https://freizeitmonster.de/blog/weihnachtsmaerkte-schriesheim",
+     "https://www.moerlenbach.de/gemeinde-leben/freizeit-tourismus/events/moerlenbacher-adventsmarkt"
+    ],
+    "source": [
+     "freizeitmonster.de",
+     "official"
+    ]
+   }
+  }
+ ],
  "topic": "local-events",
  "groups": [
   "christmas"
  ],
- "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=M%C3%B6rlenbacher+Adventsmarkt&dates=20261127%2F20261130&details=Advent+market+in+the+Weschnitz+valley%0AHours%3A+n%2Fa%0APrice%3A+free%0AStatus%3A+unconfirmed+%28freizeitmonster.de%29%0Ahttps%3A%2F%2Ffreizeitmonster.de%2Fblog%2Fweihnachtsmaerkte-schriesheim&location=Town+centre%2C+M%C3%B6rlenbach&ctz=Europe%2FBerlin",
- "mapsLink": "https://www.google.com/maps/search/?api=1&query=Town%20centre%2C%20M%C3%B6rlenbach",
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=M%C3%B6rlenbacher+Adventsmarkt&dates=20261127%2F20261130&details=Advent+market+in+the+Weschnitz+valley%0AHours%3A+Fri+evening+pre-opening+%28Angl%C3%BChen%29%3B+Sat-Sun+from+15%3A00%0APrice%3A+free%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fwww.moerlenbach.de%2Fgemeinde-leben%2Ffreizeit-tourismus%2Fevents%2Fmoerlenbacher-adventsmarkt&location=Town+centre%2C+Rathausplatz+1%2C+69509+M%C3%B6rlenbach&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Rathausplatz%201%2C%2069509%20M%C3%B6rlenbach",
  "priceValue": 0
 }

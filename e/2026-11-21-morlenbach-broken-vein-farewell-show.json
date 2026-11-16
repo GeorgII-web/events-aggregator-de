@@ -1,0 +1,42 @@
+{
+ "id": "2026-11-21-morlenbach-broken-vein-farewell-show",
+ "name": "Broken Vein: Farewell Show",
+ "description": "Weinheim metalcore band plays its last show",
+ "start": "2026-11-21",
+ "end": "2026-11-21",
+ "hours": "doors 19:00, start 20:00",
+ "place": "LIVE MUSIC HALL Weiher",
+ "address": "Hauptstraße 73, 69509 Mörlenbach-Weiher",
+ "city": "Mörlenbach",
+ "rating": "4.8",
+ "website": "https://www.live-music-hall-weiher.de/",
+ "price": "20 EUR + fees",
+ "size": "small",
+ "status": "ok",
+ "link": "https://live-music-hall-weiher.de/veranstaltung/broken-vein-farewell-show-support-colours-of-autumn/",
+ "source": "official",
+ "checked": "2026-11-16",
+ "note": "support: Colors Of Autumn",
+ "tags": [
+  "metal",
+  "metalcore",
+  "small-concert"
+ ],
+ "bands": [
+  "Broken Vein",
+  "Colors Of Autumn"
+ ],
+ "details": "Farewell show of Broken Vein, a metalcore band from Weinheim, with Colors Of Autumn as support. The venue page lists only the line-up; no reason for the split is given.\n\nDoors 19:00, start 20:00; 20 EUR plus fees per the venue page (as of 16 Nov). The club is in Mörlenbach-Weiher, about 35 km from Mannheim.",
+ "firstSeen": "2026-11-16",
+ "lastSeen": "2026-11-16",
+ "updatedAt": "2026-11-16T21:17:50.526Z",
+ "history": [],
+ "topic": "rock-concerts",
+ "groups": [
+  "live",
+  "rock"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Broken+Vein%3A+Farewell+Show&dates=20261121T200000%2F20261121T220000&details=Weinheim+metalcore+band+plays+its+last+show%0Asupport%3A+Colors+Of+Autumn%0AHours%3A+doors+19%3A00%2C+start+20%3A00%0APrice%3A+20+EUR+%2B+fees%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Flive-music-hall-weiher.de%2Fveranstaltung%2Fbroken-vein-farewell-show-support-colours-of-autumn%2F&location=LIVE+MUSIC+HALL+Weiher%2C+Hauptstra%C3%9Fe+73%2C+69509+M%C3%B6rlenbach-Weiher&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Hauptstra%C3%9Fe%2073%2C%2069509%20M%C3%B6rlenbach-Weiher",
+ "priceValue": 20
+}

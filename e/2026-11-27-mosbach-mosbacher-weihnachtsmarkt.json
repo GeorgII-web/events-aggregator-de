@@ -1,0 +1,35 @@
+{
+ "id": "2026-11-27-mosbach-mosbacher-weihnachtsmarkt",
+ "name": "Mosbacher Weihnachtsmarkt",
+ "description": "Christmas market in the half-timbered old town of Mosbach",
+ "start": "2026-11-27",
+ "end": "2026-12-20",
+ "hours": "daily 11-20 (food until 21)",
+ "place": "Marktplatz and old town",
+ "address": "Marktplatz, 74821 Mosbach",
+ "city": "Mosbach",
+ "price": "free",
+ "size": "medium",
+ "status": "ok",
+ "link": "https://www.mosbach.de/mosbacher+weihnachtsmarkt",
+ "source": "official",
+ "checked": "2026-11-16",
+ "note": "Advent shopping night Sat 12 Dec",
+ "tags": [
+  "christmas-market",
+  "heritage"
+ ],
+ "details": "Christmas market in Mosbach's historic half-timbered old town: decorated huts with mulled wine, roasted almonds and gingerbread under lights. Open daily 11-20, food and drinks until 21, from Friday 27 November to Sunday 20 December 2026.\n\nHighlight: the Advent shopping night of the local shops on Saturday 12 December; on Saturdays 28 Nov, 5 and 19 Dec the shops stay open until 18:00. The city publishes a 2026 programme flyer and an \"Adventsweg\" flyer.",
+ "firstSeen": "2026-11-16",
+ "lastSeen": "2026-11-16",
+ "updatedAt": "2026-11-16T21:19:24.703Z",
+ "history": [],
+ "topic": "local-events",
+ "groups": [
+  "christmas",
+  "castle"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mosbacher+Weihnachtsmarkt&dates=20261127%2F20261221&details=Christmas+market+in+the+half-timbered+old+town+of+Mosbach%0AAdvent+shopping+night+Sat+12+Dec%0AHours%3A+daily+11-20+%28food+until+21%29%0APrice%3A+free%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fwww.mosbach.de%2Fmosbacher%2Bweihnachtsmarkt&location=Marktplatz+and+old+town%2C+Marktplatz%2C+74821+Mosbach&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Marktplatz%2C%2074821%20Mosbach",
+ "priceValue": 0
+}

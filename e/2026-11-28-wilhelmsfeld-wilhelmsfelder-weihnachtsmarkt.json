@@ -13,20 +13,47 @@
  "status": "unconfirmed",
  "link": "https://freizeitmonster.de/blog/weihnachtsmaerkte-schriesheim",
  "source": "freizeitmonster.de",
- "checked": "2026-11-01",
+ "checked": "2026-11-16",
  "tags": [
   "christmas-market"
  ],
  "details": "Small Christmas market in the Odenwald village of Wilhelmsfeld above Heidelberg. Dates from the freizeitmonster.de overview; opening hours not published there, check the town's page before going.",
  "firstSeen": "2026-11-01",
- "lastSeen": "2026-11-01",
- "updatedAt": "2026-11-01T15:59:33.868Z",
- "history": [],
+ "lastSeen": "2026-11-16",
+ "updatedAt": "2026-11-16T21:19:24.756Z",
+ "history": [
+  {
+   "date": "2026-11-16",
+   "at": "2026-11-16T21:19:24.756Z",
+   "changes": {
+    "note": [
+     null,
+     "town page: held every 1st Advent weekend around the Protestant church"
+    ],
+    "links": [
+     null,
+     [
+      {
+       "url": "https://www.wilhelmsfeld.de/freizeit-tourismus/vereine-und-organisationen/jaehrliche-veranstaltungen",
+       "label": "wilhelmsfeld.de (every 1st Advent weekend)"
+      }
+     ]
+    ]
+   }
+  }
+ ],
+ "links": [
+  {
+   "url": "https://www.wilhelmsfeld.de/freizeit-tourismus/vereine-und-organisationen/jaehrliche-veranstaltungen",
+   "label": "wilhelmsfeld.de (every 1st Advent weekend)"
+  }
+ ],
+ "note": "town page: held every 1st Advent weekend around the Protestant church",
  "topic": "local-events",
  "groups": [
   "christmas"
  ],
- "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Wilhelmsfelder+Weihnachtsmarkt&dates=20261128%2F20261130&details=village+Christmas+market+in+the+Odenwald%0AHours%3A+n%2Fa%0APrice%3A+free%0AStatus%3A+unconfirmed+%28freizeitmonster.de%29%0Ahttps%3A%2F%2Ffreizeitmonster.de%2Fblog%2Fweihnachtsmaerkte-schriesheim&location=Village+centre%2C+Wilhelmsfeld&ctz=Europe%2FBerlin",
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Wilhelmsfelder+Weihnachtsmarkt&dates=20261128%2F20261130&details=village+Christmas+market+in+the+Odenwald%0Atown+page%3A+held+every+1st+Advent+weekend+around+the+Protestant+church%0AHours%3A+n%2Fa%0APrice%3A+free%0AStatus%3A+unconfirmed+%28freizeitmonster.de%29%0Ahttps%3A%2F%2Ffreizeitmonster.de%2Fblog%2Fweihnachtsmaerkte-schriesheim%0Awilhelmsfeld.de+%28every+1st+Advent+weekend%29%3A+https%3A%2F%2Fwww.wilhelmsfeld.de%2Ffreizeit-tourismus%2Fvereine-und-organisationen%2Fjaehrliche-veranstaltungen&location=Village+centre%2C+Wilhelmsfeld&ctz=Europe%2FBerlin",
  "mapsLink": "https://www.google.com/maps/search/?api=1&query=Village%20centre%2C%20Wilhelmsfeld",
  "priceValue": 0
 }

@@ -1,0 +1,41 @@
+{
+ "id": "2026-12-04-frankenthal-human-kind",
+ "name": "Human Kind",
+ "description": "German modern metalcore band presents its debut album",
+ "start": "2026-12-04",
+ "end": "2026-12-04",
+ "hours": "doors 19:00, start 20:00",
+ "place": "GLEIS4",
+ "address": "Eisenbahnstraße 82, 67227 Frankenthal",
+ "city": "Frankenthal",
+ "rating": "4.5",
+ "website": "https://www.kuz-gleis4.de/",
+ "mapsUrl": "https://www.google.com/maps/search/GLEIS4%2C%20Eisenbahnstra%C3%9Fe%2082%2C%20Frankenthal?hl=en",
+ "price": "23 EUR presale (25 EUR box office)",
+ "size": "small",
+ "status": "ok",
+ "link": "https://www.kuz-gleis4.de/human-kind-2026-12-04/",
+ "source": "official",
+ "checked": "2026-11-16",
+ "tags": [
+  "metal",
+  "metalcore",
+  "small-concert"
+ ],
+ "bands": [
+  "Human Kind"
+ ],
+ "details": "HumanKind, a five-piece modern metalcore band founded in 2022, play their debut album \"An End, Once and for All\" (produced by Christoph Wieczorek of Annisokay), about dealing with mental health.\n\nDoors 19:00, start 20:00; presale 23 EUR (reduced 18), box office 25 EUR (reduced 20), standing only. GLEIS4 is a non-profit live club in Frankenthal, about 12 km from Mannheim.",
+ "firstSeen": "2026-11-16",
+ "lastSeen": "2026-11-16",
+ "updatedAt": "2026-11-16T21:17:50.526Z",
+ "history": [],
+ "topic": "rock-concerts",
+ "groups": [
+  "live",
+  "rock"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Human+Kind&dates=20261204T200000%2F20261204T220000&details=German+modern+metalcore+band+presents+its+debut+album%0AHours%3A+doors+19%3A00%2C+start+20%3A00%0APrice%3A+23+EUR+presale+%2825+EUR+box+office%29%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fwww.kuz-gleis4.de%2Fhuman-kind-2026-12-04%2F&location=GLEIS4%2C+Eisenbahnstra%C3%9Fe+82%2C+67227+Frankenthal&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/GLEIS4%2C%20Eisenbahnstra%C3%9Fe%2082%2C%20Frankenthal?hl=en",
+ "priceValue": 23
+}

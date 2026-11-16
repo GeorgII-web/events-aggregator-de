@@ -1,0 +1,37 @@
+{
+ "id": "2026-11-27-bad-wimpfen-altdeutscher-weihnachtsmarkt-bad-wimpfen",
+ "name": "Altdeutscher Weihnachtsmarkt Bad Wimpfen",
+ "description": "historic Christmas market in the Staufer old town, over 100 huts",
+ "start": "2026-11-27",
+ "end": "2026-12-13",
+ "hours": "Fri-Sat 11:30-21:30, Sun 11:30-20",
+ "place": "Historic old town",
+ "address": "Altstadt, 74206 Bad Wimpfen",
+ "city": "Bad Wimpfen",
+ "price": "free",
+ "size": "big",
+ "status": "ok",
+ "link": "https://www.badwimpfen.de/gaeste-bereich/kultur-erleben/feste-maerkte/altdeutscher-weihnachtsmarkt",
+ "source": "official",
+ "checked": "2026-11-16",
+ "dateNote": "first three Advent weekends: 27-29 Nov, 4-6 Dec, 11-13 Dec",
+ "note": "edge of the radius, about 65 km from Heidelberg",
+ "tags": [
+  "christmas-market",
+  "heritage",
+  "guided-tour"
+ ],
+ "details": "One of the oldest Christmas markets in Germany: in 1487 Emperor Friedrich III granted the free imperial city of Wimpfen the right to hold a market before Christmas. Over 100 huts in the listed old town below the Staufer imperial palace, mostly crafts, plus a food village (\"Genießerdorf\") in the Wormser Hof.\n\nOn market weekends there are guided tours: night watchman tour Fri and Sat 21:00 (10 EUR), themed tour \"Es weihnachtet sehr\" with market mug and drink voucher Fri-Sun 14:00 (17 EUR), musical tour Sat 15:00 (10 EUR). Free entry; about 2000 free parking spaces in the valley.",
+ "firstSeen": "2026-11-16",
+ "lastSeen": "2026-11-16",
+ "updatedAt": "2026-11-16T21:19:24.703Z",
+ "history": [],
+ "topic": "local-events",
+ "groups": [
+  "christmas",
+  "castle"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Altdeutscher+Weihnachtsmarkt+Bad+Wimpfen&dates=20261127%2F20261214&details=historic+Christmas+market+in+the+Staufer+old+town%2C+over+100+huts%0Aedge+of+the+radius%2C+about+65+km+from+Heidelberg%0ADates%3A+first+three+Advent+weekends%3A+27-29+Nov%2C+4-6+Dec%2C+11-13+Dec%0AHours%3A+Fri-Sat+11%3A30-21%3A30%2C+Sun+11%3A30-20%0APrice%3A+free%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fwww.badwimpfen.de%2Fgaeste-bereich%2Fkultur-erleben%2Ffeste-maerkte%2Faltdeutscher-weihnachtsmarkt&location=Historic+old+town%2C+Altstadt%2C+74206+Bad+Wimpfen&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Altstadt%2C%2074206%20Bad%20Wimpfen",
+ "priceValue": 0
+}

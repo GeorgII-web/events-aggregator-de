@@ -13,7 +13,7 @@
  "status": "ok",
  "link": "https://pycon.de/",
  "source": "official",
- "checked": "2026-11-04",
+ "checked": "2026-11-16",
  "note": "Edition II tickets 790 EUR until 10 Feb 2027; CFP 4 Nov – 20 Dec 2026",
  "dateNote": "conference 20-22 Apr",
  "rating": "4.4",
@@ -26,7 +26,7 @@
  ],
  "details": "PyCon DE & PyData moves to Heidelberg in 2027, as \"the leading conference for applied AI with open source\". 19 April: masterclasses and Django Girls; 20-22 April: conference at the HCC with a social event and a start-up day on 21 April; 23-24 April: sprints, hackathons and a beginners' day.\n\nMasterclass topics include Python backends and databases, pytest and Rust for Python developers. Early-Bird Edition I is over; Edition II (Blind Bird) costs 790 EUR until 10 Feb 2027, then Wise Bird and from 3 Mar 2027 Late Bird at higher prices. The organizers say PyCon DE sells out every year. The call for proposals runs 4 Nov – 20 Dec 2026 (talks 30/45 min, tutorials 90 min).",
  "firstSeen": "2026-11-01",
- "lastSeen": "2026-11-04",
+ "lastSeen": "2026-11-16",
  "updatedAt": "2026-11-04T19:30:52.696Z",
  "history": [
   {

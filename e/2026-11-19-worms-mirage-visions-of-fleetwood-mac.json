@@ -1,19 +1,19 @@
 {
  "id": "2026-11-19-worms-mirage-visions-of-fleetwood-mac",
- "checked": "2026-11-07",
+ "checked": "2026-11-16",
  "name": "Mirage: Visions of Fleetwood Mac",
  "description": "touring tribute show of Fleetwood Mac's Rumours era",
  "start": "2026-11-19",
  "end": "2026-11-19",
- "hours": "19:30 (doors 19:00)",
+ "hours": "19:30",
  "place": "Das Wormser, Theater",
  "address": "Rathenaustraße 11, 67547 Worms",
  "city": "Worms",
  "price": "from 49.90 EUR",
  "size": "medium",
- "status": "unconfirmed",
- "link": "https://www.mvp.de/worms/veranstaltungen/mirage-visions-of-fleetwood-mac-worms-das-wormser-theater/",
- "source": "mvp.de",
+ "status": "ok",
+ "link": "https://www.das-wormser.de/das-wormser/veranstaltungen/termine/Visions-Of-Fleetwood-Mac_6494.php",
+ "source": "official",
  "rating": "4.5",
  "website": "https://www.das-wormser.de/",
  "tags": [
@@ -22,8 +22,8 @@
  ],
  "details": "Mirage, a tribute band from Los Angeles named after Fleetwood Mac's album, on its German tour: the big Fleetwood Mac hits with a focus on the Rumours era, aiming at the original sound and look.\n\nThursday 19:30 (doors 19:00) in the theatre of Das Wormser. Tickets from 49.90 EUR via Reservix. Facts from listings (mvp.de, eventfinder, Songkick); not checked on the venue page.",
  "firstSeen": "2026-11-01",
- "lastSeen": "2026-11-07",
- "updatedAt": "2026-11-07T21:08:13.948Z",
+ "lastSeen": "2026-11-16",
+ "updatedAt": "2026-11-16T21:19:24.756Z",
  "history": [
   {
    "date": "2026-11-07",
@@ -38,13 +38,35 @@
      "2026-11-20-beindersheim-mirage-fleetwood-mac-tribute"
     ]
    }
+  },
+  {
+   "date": "2026-11-16",
+   "at": "2026-11-16T21:19:24.756Z",
+   "changes": {
+    "hours": [
+     "19:30 (doors 19:00)",
+     "19:30"
+    ],
+    "status": [
+     "unconfirmed",
+     "ok"
+    ],
+    "link": [
+     "https://www.mvp.de/worms/veranstaltungen/mirage-visions-of-fleetwood-mac-worms-das-wormser-theater/",
+     "https://www.das-wormser.de/das-wormser/veranstaltungen/termine/Visions-Of-Fleetwood-Mac_6494.php"
+    ],
+    "source": [
+     "mvp.de",
+     "official"
+    ]
+   }
   }
  ],
  "topic": "local-events",
  "groups": [
   "live"
  ],
- "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mirage%3A+Visions+of+Fleetwood+Mac&dates=20261119T193000%2F20261119T213000&details=touring+tribute+show+of+Fleetwood+Mac%27s+Rumours+era%0AHours%3A+19%3A30+%28doors+19%3A00%29%0APrice%3A+from+49.90+EUR%0AStatus%3A+unconfirmed+%28mvp.de%29%0Ahttps%3A%2F%2Fwww.mvp.de%2Fworms%2Fveranstaltungen%2Fmirage-visions-of-fleetwood-mac-worms-das-wormser-theater%2F&location=Das+Wormser%2C+Theater%2C+Rathenaustra%C3%9Fe+11%2C+67547+Worms&ctz=Europe%2FBerlin",
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Mirage%3A+Visions+of+Fleetwood+Mac&dates=20261119T193000%2F20261119T213000&details=touring+tribute+show+of+Fleetwood+Mac%27s+Rumours+era%0AHours%3A+19%3A30%0APrice%3A+from+49.90+EUR%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fwww.das-wormser.de%2Fdas-wormser%2Fveranstaltungen%2Ftermine%2FVisions-Of-Fleetwood-Mac_6494.php&location=Das+Wormser%2C+Theater%2C+Rathenaustra%C3%9Fe+11%2C+67547+Worms&ctz=Europe%2FBerlin",
  "mapsLink": "https://www.google.com/maps/search/?api=1&query=Rathenaustra%C3%9Fe%2011%2C%2067547%20Worms",
  "priceValue": 49.9
 }

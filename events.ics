@@ -241,17 +241,16 @@ CATEGORIES:classical,chamber
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-18-mannheim-royal-scottish-national-orchestra@events-search
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261116T000000Z
 DTSTART;TZID=Europe/Berlin:20261118T200000
 DTEND;TZID=Europe/Berlin:20261118T220000
-SUMMARY:Royal Scottish National Orchestra (unconfirmed)
+SUMMARY:Royal Scottish National Orchestra
 DESCRIPTION:symphony concert of a touring Scottish orchestra\nO. Scheps\, 
- T. Søndergård\nHours: 20:00\nPrice: from 69 EUR\nStatus: unconfirmed (m
- vp.de)\nhttps://www.mvp.de/mannheim/veranstaltungen/royal-scottish-nation
- al-orchestra-o-scheps-t-sondergard/
+ T. Søndergård\nHours: 20:00\nPrice: from 69 EUR\nStatus: ok (official)\
+ nhttps://www.rsno.org.uk/?p=18502\nmvp.de: https://www.mvp.de/mannheim/ve
+ ranstaltungen/royal-scottish-national-orchestra-o-scheps-t-sondergard/
 LOCATION:Rosengarten Mozartsaal\, Rosengartenplatz 2\, 68161 Mannheim
-URL:https://www.mvp.de/mannheim/veranstaltungen/royal-scottish-national-or
- chestra-o-scheps-t-sondergard/
+URL:https://www.rsno.org.uk/?p=18502
 CATEGORIES:classical,orchestra
 END:VEVENT
 BEGIN:VEVENT
@@ -288,72 +287,60 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-22-heidelberg-chorkonzert-am-ewigkeitssonntag-mendelssohn-elia
  s@events-search
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261116T000000Z
 DTSTART;TZID=Europe/Berlin:20261122T170000
 DTEND;TZID=Europe/Berlin:20261122T190000
-SUMMARY:Chorkonzert am Ewigkeitssonntag: Mendelssohn\, Elias (unconfirmed)
-DESCRIPTION:Mendelssohn oratorio 'Elijah'\, choir and orchestra\nHours: 17
- :00\nPrice: from 20.90 EUR\nStatus: unconfirmed (mvp.de)\nhttps://www.mvp
- .de/heidelberg/veranstaltungen/klassik-kirchen-musik/
+SUMMARY:Chorkonzert am Ewigkeitssonntag: Mendelssohn\, Elias
+DESCRIPTION:Mendelssohn oratorio 'Elijah'\, choir and orchestra\nfarewell 
+ concert of Kantor Schäfer\nHours: 17:00 (public dress rehearsal Sat 21 N
+ ov 19:00)\nPrice: 10-40 EUR + fees\nStatus: ok (official)\nhttps://heilig
+ geist-heidelberg.de/detail/termin/id/1031699-konzert-zum-abschied-von-kan
+ tor-schaefer/
 LOCATION:Heiliggeistkirche\, Hauptstraße 189\, 69117 Heidelberg
-URL:https://www.mvp.de/heidelberg/veranstaltungen/klassik-kirchen-musik/
+URL:https://heiliggeist-heidelberg.de/detail/termin/id/1031699-konzert-zum
+ -abschied-von-kantor-schaefer/
 CATEGORIES:classical,church-concert,choir,oratorio
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-25-mannheim-hommage-an-ludovico-einaudi-burak-cebi@events-sear
  ch
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:Hommage an Ludovico Einaudi: Burak Çebi (unconfirmed)
-DESCRIPTION:piano concert of Ludovico Einaudi music\nHours: n/a\nPrice: fr
- om 47.90 EUR\nStatus: unconfirmed (mvp.de)\nhttps://www.mvp.de/mannheim/v
- eranstaltungen/klassik-kirchen-musik/
+DTSTAMP:20261116T000000Z
+DTSTART;TZID=Europe/Berlin:20261125T200000
+DTEND;TZID=Europe/Berlin:20261125T220000
+SUMMARY:Hommage an Ludovico Einaudi: Burak Çebi
+DESCRIPTION:piano concert of Ludovico Einaudi music\nHours: 20:00 (doors 1
+ 9:00)\nPrice: from 47.90 EUR\nStatus: ok (official)\nhttps://www.capitol-
+ mannheim.de/node/2879
 LOCATION:Capitol\, Waldhofstraße 2\, 68169 Mannheim
-URL:https://www.mvp.de/mannheim/veranstaltungen/klassik-kirchen-musik/
+URL:https://www.capitol-mannheim.de/node/2879
 CATEGORIES:classical,piano
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-heidelberg-amarcord-vocal-ensemble@events-search
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:amarcord (vocal ensemble) (unconfirmed)
-DESCRIPTION:a cappella concert by a Leipzig male vocal ensemble\nHours: n/
- a\nPrice: n/a\nStatus: unconfirmed (eventfinder.de)\nhttps://www.eventfin
- der.de/veranstaltungen-heidelberg.php
-LOCATION:Heiliggeistkirche\, Hauptstraße 189\, 69117 Heidelberg
-URL:https://www.eventfinder.de/veranstaltungen-heidelberg.php
-CATEGORIES:classical,church-concert,choir
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-heidelberg-wachet-auf-advent-concert-choir-cello-poetry@eve
  nts-search
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261116T000000Z
 DTSTART;TZID=Europe/Berlin:20261128T190000
 DTEND;TZID=Europe/Berlin:20261128T210000
-SUMMARY:Wachet auf! Advent concert (choir\, cello\, poetry) (unconfirmed)
-DESCRIPTION:Advent church concert: choir\, cello and poetry readings\nHour
- s: 19:00\nPrice: from 25 EUR\nStatus: unconfirmed (mvp.de)\nhttps://www.m
- vp.de/heidelberg/veranstaltungen/an-weiter-kommen-adventskonzert-peterski
- rche-heidelberg/
+SUMMARY:Wachet auf! Advent concert (choir\, cello\, poetry)
+DESCRIPTION:Advent church concert: choir\, cello and poetry readings\noffi
+ cial title: An(Weiter)Kommen\nHours: 19:00-21:00\nPrice: from 25 EUR\nSta
+ tus: ok (official)\nhttps://junge-kantorei.de/kartenreservierung/
 LOCATION:Peterskirche\, Plöck 70\, 69117 Heidelberg
-URL:https://www.mvp.de/heidelberg/veranstaltungen/an-weiter-kommen-advents
- konzert-peterskirche-heidelberg/
+URL:https://junge-kantorei.de/kartenreservierung/
 CATEGORIES:classical,church-concert,choir
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-mannheim-celebration-gospel-choir-handel-s-messiah@events-s
  earch
-DTSTAMP:20261101T000000Z
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
-SUMMARY:Celebration Gospel Choir: Handel's Messiah (unconfirmed)
-DESCRIPTION:Handel's Messiah sung by a gospel choir\nHours: n/a\nPrice: fr
- om 31.80 EUR\nStatus: unconfirmed (mvp.de)\nhttps://www.mvp.de/mannheim/v
- eranstaltungen/klassik-kirchen-musik/
+DTSTAMP:20261116T000000Z
+DTSTART;TZID=Europe/Berlin:20261129T190000
+DTEND;TZID=Europe/Berlin:20261129T210000
+SUMMARY:Celebration Gospel Choir: Handel's Messiah
+DESCRIPTION:Handel's Messiah sung by a gospel choir\nHours: 19:00 (doors 1
+ 8:00)\nPrice: from 31.80 EUR\nStatus: ok (official)\nhttps://www.capitol-
+ mannheim.de/node/2977
 LOCATION:Capitol\, Waldhofstraße 2\, 68169 Mannheim
-URL:https://www.mvp.de/mannheim/veranstaltungen/klassik-kirchen-musik/
+URL:https://www.capitol-mannheim.de/node/2977
 CATEGORIES:classical,choir,oratorio
 END:VEVENT
 BEGIN:VEVENT
@@ -373,20 +360,21 @@ CATEGORIES:classical,chamber
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-21-schriesheim-majers-weihnachtsscheuer@events-search
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261116T000000Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Majers Weihnachtsscheuer (unconfirmed)
-DESCRIPTION:Christmas market in a barn\nHours: n/a\nPrice: free\nStatus: u
- nconfirmed (freizeitmonster.de)\nhttps://freizeitmonster.de/blog/weihnach
- tsmaerkte-schriesheim
+DESCRIPTION:Christmas market in a barn\nthe venue's own site shows only pr
+ ivate Christmas parties and no public market date\nHours: n/a\nPrice: fre
+ e\nStatus: unconfirmed (freizeitmonster.de)\nhttps://freizeitmonster.de/b
+ log/weihnachtsmaerkte-schriesheim
 LOCATION:Majers\, Schriesheim
 URL:https://freizeitmonster.de/blog/weihnachtsmaerkte-schriesheim
 CATEGORIES:christmas-market
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-hemsbach-weihnachtsmarkt-hemsbach@events-search
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261116T000000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261130
 SUMMARY:Weihnachtsmarkt Hemsbach
@@ -400,20 +388,22 @@ CATEGORIES:christmas-market
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-morlenbach-morlenbacher-adventsmarkt@events-search
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261116T000000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261130
-SUMMARY:Mörlenbacher Adventsmarkt (unconfirmed)
-DESCRIPTION:Advent market in the Weschnitz valley\nHours: n/a\nPrice: free
- \nStatus: unconfirmed (freizeitmonster.de)\nhttps://freizeitmonster.de/bl
- og/weihnachtsmaerkte-schriesheim
-LOCATION:Town centre\, Mörlenbach
-URL:https://freizeitmonster.de/blog/weihnachtsmaerkte-schriesheim
+SUMMARY:Mörlenbacher Adventsmarkt
+DESCRIPTION:Advent market in the Weschnitz valley\nHours: Fri evening pre-
+ opening (Anglühen); Sat-Sun from 15:00\nPrice: free\nStatus: ok (officia
+ l)\nhttps://www.moerlenbach.de/gemeinde-leben/freizeit-tourismus/events/m
+ oerlenbacher-adventsmarkt
+LOCATION:Town centre\, Rathausplatz 1\, 69509 Mörlenbach
+URL:https://www.moerlenbach.de/gemeinde-leben/freizeit-tourismus/events/mo
+ erlenbacher-adventsmarkt
 CATEGORIES:christmas-market
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-leimen-leimener-weihnachtsmarkt@events-search
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261116T000000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261130
 SUMMARY:Leimener Weihnachtsmarkt
@@ -429,13 +419,16 @@ CATEGORIES:christmas-market
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-wilhelmsfeld-wilhelmsfelder-weihnachtsmarkt@events-search
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261116T000000Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261130
 SUMMARY:Wilhelmsfelder Weihnachtsmarkt (unconfirmed)
-DESCRIPTION:village Christmas market in the Odenwald\nHours: n/a\nPrice: f
- ree\nStatus: unconfirmed (freizeitmonster.de)\nhttps://freizeitmonster.de
- /blog/weihnachtsmaerkte-schriesheim
+DESCRIPTION:village Christmas market in the Odenwald\ntown page: held ever
+ y 1st Advent weekend around the Protestant church\nHours: n/a\nPrice: fre
+ e\nStatus: unconfirmed (freizeitmonster.de)\nhttps://freizeitmonster.de/b
+ log/weihnachtsmaerkte-schriesheim\nwilhelmsfeld.de (every 1st Advent week
+ end): https://www.wilhelmsfeld.de/freizeit-tourismus/vereine-und-organisa
+ tionen/jaehrliche-veranstaltungen
 LOCATION:Village centre\, Wilhelmsfeld
 URL:https://freizeitmonster.de/blog/weihnachtsmaerkte-schriesheim
 CATEGORIES:christmas-market
@@ -470,7 +463,7 @@ CATEGORIES:christmas-market,oldtimer,classic-cars
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-05-dossenheim-adventsmarkt-dossenheim@events-search
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261116T000000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261207
 SUMMARY:Adventsmarkt Dossenheim
@@ -486,13 +479,13 @@ CATEGORIES:christmas-market
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-05-schonau-steinachtaler-weihnachtsmarkt@events-search
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261116T000000Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261207
 SUMMARY:Steinachtaler Weihnachtsmarkt (unconfirmed)
-DESCRIPTION:Christmas market in the monastery town\nHours: n/a\nPrice: fre
- e\nStatus: unconfirmed (freizeitmonster.de)\nhttps://freizeitmonster.de/b
- log/weihnachtsmaerkte-schriesheim
+DESCRIPTION:Christmas market in the monastery town\nHours: Sat from 15:30\
+ , Sun from 13:00\nPrice: free\nStatus: unconfirmed (freizeitmonster.de)\n
+ https://freizeitmonster.de/blog/weihnachtsmaerkte-schriesheim
 LOCATION:Town centre\, Schönau
 URL:https://freizeitmonster.de/blog/weihnachtsmaerkte-schriesheim
 CATEGORIES:christmas-market
@@ -527,15 +520,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-heiligkreuzsteinach-39-weihnachtsmarkt-heiligkreuzsteinach@
  events-search
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261116T000000Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261214
-SUMMARY:39. Weihnachtsmarkt Heiligkreuzsteinach (unconfirmed)
+SUMMARY:39. Weihnachtsmarkt Heiligkreuzsteinach
 DESCRIPTION:village Christmas market in the Odenwald\nHours: n/a\nPrice: f
- ree\nStatus: unconfirmed (freizeitmonster.de)\nhttps://freizeitmonster.de
- /blog/weihnachtsmaerkte-schriesheim
-LOCATION:Village centre\, Heiligkreuzsteinach
-URL:https://freizeitmonster.de/blog/weihnachtsmaerkte-schriesheim
+ ree\nStatus: ok (official)\nhttps://www.heiligkreuzsteinach.de/veranstalt
+ ungen/2794819/2026/12/12/39.-weihnachtsmarkt
+LOCATION:Village centre\, Karl-Brand-Platz\, 69253 Heiligkreuzsteinach
+URL:https://www.heiligkreuzsteinach.de/veranstaltungen/2794819/2026/12/12/
+ 39.-weihnachtsmarkt
 CATEGORIES:christmas-market
 END:VEVENT
 BEGIN:VEVENT
@@ -1256,13 +1250,13 @@ CATEGORIES:small-concert,tribute-band,rock
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-21-bensheim-bounce-bon-jovi-tribute@events-search
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261116T000000Z
 DTSTART;TZID=Europe/Berlin:20261121T200000
 DTEND;TZID=Europe/Berlin:20261121T220000
-SUMMARY:Bounce (Bon Jovi tribute)
+SUMMARY:Bounce (Bon Jovi tribute) (sold out)
 DESCRIPTION:Europe's most-booked Bon Jovi tribute band\, 25 years on stage
- \nHours: 20:00 (doors 19:00)\nPrice: 27.50 EUR (door 33 EUR)\nStatus: ok 
- (official)\nhttps://www.rex-ticketshop.de/tickets/index.php?id=1462
+ \nHours: 20:00 (doors 19:00)\nPrice: 27.50 EUR (door 33 EUR)\nStatus: sol
+ d out (official)\nhttps://www.rex-ticketshop.de/tickets/index.php?id=1462
 LOCATION:Musiktheater Rex\, Fabrikstraße 10\, 64625 Bensheim
 URL:https://www.rex-ticketshop.de/tickets/index.php?id=1462
 CATEGORIES:small-concert,tribute-band,rock
@@ -1558,23 +1552,23 @@ CATEGORIES:guided-tour,heritage,museum
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-19-worms-mirage-visions-of-fleetwood-mac@events-search
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261116T000000Z
 DTSTART;TZID=Europe/Berlin:20261119T193000
 DTEND;TZID=Europe/Berlin:20261119T213000
-SUMMARY:Mirage: Visions of Fleetwood Mac (unconfirmed)
+SUMMARY:Mirage: Visions of Fleetwood Mac
 DESCRIPTION:touring tribute show of Fleetwood Mac's Rumours era\nHours: 19
- :30 (doors 19:00)\nPrice: from 49.90 EUR\nStatus: unconfirmed (mvp.de)\nh
- ttps://www.mvp.de/worms/veranstaltungen/mirage-visions-of-fleetwood-mac-w
- orms-das-wormser-theater/
+ :30\nPrice: from 49.90 EUR\nStatus: ok (official)\nhttps://www.das-wormse
+ r.de/das-wormser/veranstaltungen/termine/Visions-Of-Fleetwood-Mac_6494.ph
+ p
 LOCATION:Das Wormser\, Theater\, Rathenaustraße 11\, 67547 Worms
-URL:https://www.mvp.de/worms/veranstaltungen/mirage-visions-of-fleetwood-m
- ac-worms-das-wormser-theater/
+URL:https://www.das-wormser.de/das-wormser/veranstaltungen/termine/Visions
+ -Of-Fleetwood-Mac_6494.php
 CATEGORIES:small-concert,tribute-band
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-ladenburg-licht-blicke-advent-concert-of-the-dilsberger-kan
  torei@events-search
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261116T000000Z
 DTSTART;TZID=Europe/Berlin:20261128T190000
 DTEND;TZID=Europe/Berlin:20261128T210000
 SUMMARY:Licht-Blicke: Advent concert of the Dilsberger Kantorei
@@ -1591,7 +1585,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-schriesheim-advent-concert-of-the-schriesheimer-kammerorche
  ster@events-search
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261116T000000Z
 DTSTART;TZID=Europe/Berlin:20261129T180000
 DTEND;TZID=Europe/Berlin:20261129T200000
 SUMMARY:Advent concert of the Schriesheimer Kammerorchester
@@ -1608,7 +1602,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-ladenburg-vorweihnachtliches-konzert-der-musikschule-ladenb
  urg@events-search
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261116T000000Z
 DTSTART;TZID=Europe/Berlin:20261129T170000
 DTEND;TZID=Europe/Berlin:20261129T190000
 SUMMARY:Vorweihnachtliches Konzert der Musikschule Ladenburg
@@ -1624,7 +1618,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-06-mannheim-berlioz-beethoven-brahms-deutsche-staatsphilharmon
  ie@events-search
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261116T000000Z
 DTSTART;TZID=Europe/Berlin:20261206T180000
 DTEND;TZID=Europe/Berlin:20261206T200000
 SUMMARY:Berlioz | Beethoven | Brahms: Deutsche Staatsphilharmonie
@@ -1638,7 +1632,7 @@ CATEGORIES:classical,orchestra
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-06-schwetzingen-la-diva-lautten-compagney-berlin@events-search
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261116T000000Z
 DTSTART;TZID=Europe/Berlin:20261206T190000
 DTEND;TZID=Europe/Berlin:20261206T210000
 SUMMARY:La Diva: lautten compagney BERLIN
@@ -1653,7 +1647,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13-ladenburg-sebastianskapelle-ladenburg-guided-tour@events-se
  arch
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261116T000000Z
 DTSTART;TZID=Europe/Berlin:20261213T140000
 DTEND;TZID=Europe/Berlin:20261213T160000
 SUMMARY:Sebastianskapelle Ladenburg: guided tour
@@ -1665,6 +1659,57 @@ LOCATION:Sebastianskapelle\, Amtshof\, 68526 Ladenburg
 URL:https://www.ladenburg.de/de/Aktuelles/Veranstaltungskalender/Veranstal
  tung?view=publish&item=eventDate&id=4333
 CATEGORIES:guided-tour,heritage
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-19-mannheim-adventslust-im-luisenpark@events-search
+DTSTAMP:20261116T000000Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261122
+SUMMARY:Adventslust im Luisenpark
+DESCRIPTION:pre-Christmas market with regional food\, wine and Advent wrea
+ th show in the park\nformer Baumschule Huben market\, now in Luisenpark\n
+ Hours: Thu 17-21\, Fri-Sat 11-21 (ticket desk until 20)\nPrice: park tick
+ et (winter price)\nStatus: ok (official)\nhttps://www.luisenpark.de/veran
+ staltungen/after-work/einstimmung-auf-die-vorweihnachtszeit/2026/11/19/17
+ 00
+LOCATION:Luisenpark (Piazza + exhibition greenhouse)\, Theodor-Heuss-Anlag
+ e 2\, 68165 Mannheim
+URL:https://www.luisenpark.de/veranstaltungen/after-work/einstimmung-auf-d
+ ie-vorweihnachtszeit/2026/11/19/1700
+CATEGORIES:christmas-market,food-festival,craft-market
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-09-ludwigshafen-weihnachtskonzert-deutsche-staatsphilharmonie@
+ events-search
+DTSTAMP:20261116T000000Z
+DTSTART;TZID=Europe/Berlin:20261209T193000
+DTEND;TZID=Europe/Berlin:20261209T213000
+SUMMARY:Weihnachtskonzert: Deutsche Staatsphilharmonie
+DESCRIPTION:orchestra Christmas concert: Grieg's Peer Gynt with Hardanger 
+ fiddle\, Nielsen's 2nd symphony\nalso Thu 10 Dec Saalbau Neustadt\nHours:
+  19:30\nPrice: n/a\nStatus: ok (official)\nhttps://www.staatsphilharmonie
+ .de/de/programm/weihnachtskonzert/2182
+LOCATION:Pfalzbau Konzertsaal\, Berliner Str. 30\, 67059 Ludwigshafen am R
+ hein
+URL:https://www.staatsphilharmonie.de/de/programm/weihnachtskonzert/2182
+CATEGORIES:classical,orchestra
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-13-schriesheim-adventskonzert-machet-die-tore-weit-kammerchor-
+ schriesheim@events-search
+DTSTAMP:20261116T000000Z
+DTSTART;TZID=Europe/Berlin:20261213T150000
+DTEND;TZID=Europe/Berlin:20261213T170000
+SUMMARY:Adventskonzert "Machet die Tore weit": Kammerchor Schriesheim
+DESCRIPTION:free Advent choir concert with violin and piano in a village c
+ hurch\nHours: 15:00 and 17:30 (about 1 h each)\nPrice: free (donation)\nS
+ tatus: ok (official)\nhttps://www.schriesheim.de/de/Aktuelles/Veranstaltu
+ ngskalender/Veranstaltung?view=publish&item=eventDate&id=2054
+LOCATION:Evangelische Kirche Altenbach\, Rathausstraße 1\, 69198 Schriesh
+ eim-Altenbach
+URL:https://www.schriesheim.de/de/Aktuelles/Veranstaltungskalender/Veranst
+ altung?view=publish&item=eventDate&id=2054
+CATEGORIES:classical,church-concert,choir
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-10-mannheim-shakra-just-live-loud-tour-2026@events-search
@@ -1911,13 +1956,14 @@ CATEGORIES:metal,small-concert
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-11-weinheim-flotsam-and-jetsam@events-search
-DTSTAMP:20261104T000000Z
+DTSTAMP:20261116T000000Z
 DTSTART;TZID=Europe/Berlin:20261211T200000
 DTEND;TZID=Europe/Berlin:20261211T220000
 SUMMARY:Flotsam and Jetsam
 DESCRIPTION:US thrash metal band from Phoenix\, active since 1981\nsupport
- : Purify\nHours: doors 19:00\, start 20:00\nPrice: 30 EUR (box office)\nS
- tatus: ok (official)\nhttps://cafecentral.de/konzert/flotsam-jetsam/
+ : Crusher (Mainz)\nHours: doors 19:00\, start 20:00\nPrice: 30 EUR (box o
+ ffice)\nStatus: ok (official)\nhttps://cafecentral.de/konzert/flotsam-jet
+ sam/
 LOCATION:Café Central\, Bahnhofstraße 19\, 69469 Weinheim
 URL:https://cafecentral.de/konzert/flotsam-jetsam/
 CATEGORIES:metal,small-concert
@@ -2219,25 +2265,26 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-30-ludwigshafen-zweites-krautrockfestival-ludwigshafen@events-
  search
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261116T000000Z
 DTSTART;TZID=Europe/Berlin:20270130T160000
 DTEND;TZID=Europe/Berlin:20270130T180000
-SUMMARY:Zweites Krautrockfestival Ludwigshafen (unconfirmed)
+SUMMARY:Zweites Krautrockfestival Ludwigshafen
 DESCRIPTION:krautrock festival: Birth Control\, Guru Guru\, Ton Steine Sch
  erben songs\, Sponti Band\norganizer PALATINO-Concerts\nHours: doors 16:0
- 0\, music 17:00-23:00\nPrice: from 49.70 EUR\nStatus: unconfirmed (mvp.de
- )\nhttps://www.mvp.de/rheinland-pfalz/veranstaltungen/zweites-krautrockfe
- stival-ludwigshafen-dashaus/
+ 0\, music 17:00-23:00\nPrice: from 49.70 EUR\nStatus: ok (official)\nhttp
+ s://guru-guru.com/event/ludwigshafen-krautrockfestival\nmvp.de: https://w
+ ww.mvp.de/rheinland-pfalz/veranstaltungen/zweites-krautrockfestival-ludwi
+ gshafen-dashaus/\nReservix: https://www.reservix.de/tickets-zweites-kraut
+ rockfestival-ludwigshafen-in-ludwigshafen-dashaus-am-30-1-2027/e2526708
 LOCATION:Kulturzentrum dasHaus\, Bahnhofstraße 30\, 67059 Ludwigshafen am
   Rhein
-URL:https://www.mvp.de/rheinland-pfalz/veranstaltungen/zweites-krautrockfe
- stival-ludwigshafen-dashaus/
+URL:https://guru-guru.com/event/ludwigshafen-krautrockfestival
 CATEGORIES:rock,krautrock,prog-rock,music-festival
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-mannheim-niedeckens-bap-funfzig-jahre-die-zielgerade-tour-2
  026@events-search
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261116T000000Z
 DTSTART;TZID=Europe/Berlin:20261212T193000
 DTEND;TZID=Europe/Berlin:20261212T213000
 SUMMARY:Niedeckens BAP: Fünfzig Jahre – Die Zielgerade Tour 2026
@@ -2253,7 +2300,7 @@ CATEGORIES:rock,koelsch-rock,arena-show
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-weinheim-the-temper-tree-cd-release-show@events-search
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261116T000000Z
 DTSTART;TZID=Europe/Berlin:20261128T200000
 DTEND;TZID=Europe/Berlin:20261128T220000
 SUMMARY:The Temper Tree: CD release show
@@ -2267,7 +2314,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-weinheim-pfalzrock-fine-r-i-p-dawedda-powermaker@events-sea
  rch
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261116T000000Z
 DTSTART;TZID=Europe/Berlin:20261228T200000
 DTEND;TZID=Europe/Berlin:20261228T220000
 SUMMARY:Pfalzrock: Fine R.I.P.\, Dawedda\, Powermaker
@@ -2282,7 +2329,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-09-bensheim-john-diva-the-rockets-of-love-your-favorite-drug@e
  vents-search
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261116T000000Z
 DTSTART;TZID=Europe/Berlin:20270109T200000
 DTEND;TZID=Europe/Berlin:20270109T220000
 SUMMARY:John Diva & The Rockets of Love: Your Favorite Drug
@@ -2296,7 +2343,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-30-morlenbach-the-great-sea-blasphemous-rites-over-weiher@even
  ts-search
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261116T000000Z
 DTSTART;TZID=Europe/Berlin:20270130T191500
 DTEND;TZID=Europe/Berlin:20270130T211500
 SUMMARY:The Great Sea: Blasphemous Rites Over Weiher
@@ -2313,7 +2360,7 @@ CATEGORIES:metal,black-metal,small-concert
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-05-bensheim-rodgau-monotones@events-search
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261116T000000Z
 DTSTART;TZID=Europe/Berlin:20270205T200000
 DTEND;TZID=Europe/Berlin:20270205T220000
 SUMMARY:Rodgau Monotones
@@ -2324,6 +2371,105 @@ DESCRIPTION:Hessian German-rock veterans with all their hits\nreplacement
 LOCATION:Musiktheater Rex\, Fabrikstraße 10\, 64625 Bensheim
 URL:https://www.rex-ticketshop.de/tickets/index.php?id=1311
 CATEGORIES:rock,small-concert
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-21-morlenbach-broken-vein-farewell-show@events-search
+DTSTAMP:20261116T000000Z
+DTSTART;TZID=Europe/Berlin:20261121T200000
+DTEND;TZID=Europe/Berlin:20261121T220000
+SUMMARY:Broken Vein: Farewell Show
+DESCRIPTION:Weinheim metalcore band plays its last show\nsupport: Colors O
+ f Autumn\nHours: doors 19:00\, start 20:00\nPrice: 20 EUR + fees\nStatus:
+  ok (official)\nhttps://live-music-hall-weiher.de/veranstaltung/broken-ve
+ in-farewell-show-support-colours-of-autumn/
+LOCATION:LIVE MUSIC HALL Weiher\, Hauptstraße 73\, 69509 Mörlenbach-Weih
+ er
+URL:https://live-music-hall-weiher.de/veranstaltung/broken-vein-farewell-s
+ how-support-colours-of-autumn/
+CATEGORIES:metal,metalcore,small-concert
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-04-morlenbach-mallet-rock-n-roll-gods@events-search
+DTSTAMP:20261116T000000Z
+DTSTART;TZID=Europe/Berlin:20261204T200000
+DTEND;TZID=Europe/Berlin:20261204T220000
+SUMMARY:Mallet: Rock n Roll Gods
+DESCRIPTION:Wiesbaden hard rock trio\, active since 1979\nHours: doors 19:
+ 00\, start 20:00\nPrice: 20 EUR + fees\nStatus: ok (official)\nhttps://li
+ ve-music-hall-weiher.de/veranstaltung/mallet-rock-n-roll-gods/
+LOCATION:LIVE MUSIC HALL Weiher\, Hauptstraße 73\, 69509 Mörlenbach-Weih
+ er
+URL:https://live-music-hall-weiher.de/veranstaltung/mallet-rock-n-roll-god
+ s/
+CATEGORIES:rock,hard-rock,small-concert
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-04-frankenthal-human-kind@events-search
+DTSTAMP:20261116T000000Z
+DTSTART;TZID=Europe/Berlin:20261204T200000
+DTEND;TZID=Europe/Berlin:20261204T220000
+SUMMARY:Human Kind
+DESCRIPTION:German modern metalcore band presents its debut album\nHours: 
+ doors 19:00\, start 20:00\nPrice: 23 EUR presale (25 EUR box office)\nSta
+ tus: ok (official)\nhttps://www.kuz-gleis4.de/human-kind-2026-12-04/
+LOCATION:GLEIS4\, Eisenbahnstraße 82\, 67227 Frankenthal
+URL:https://www.kuz-gleis4.de/human-kind-2026-12-04/
+CATEGORIES:metal,metalcore,small-concert
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-16-weinheim-bammsbach@events-search
+DTSTAMP:20261116T000000Z
+DTSTART;TZID=Europe/Berlin:20270116T200000
+DTEND;TZID=Europe/Berlin:20270116T220000
+SUMMARY:BÄMMsbach
+DESCRIPTION:Hemsbach rock\, rock'n'roll and ska bands share one stage\nAff
+ enfaust\, Boogie Pilots and guests\nHours: doors 19:00\, start 20:00\nPri
+ ce: 12 EUR (box office)\nStatus: ok (official)\nhttps://cafecentral.de/ko
+ nzert/baemsbach/
+LOCATION:Café Central\, Bahnhofstraße 19\, 69469 Weinheim
+URL:https://cafecentral.de/konzert/baemsbach/
+CATEGORIES:rock,ska,small-concert
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-23-frankenthal-crystal-ball@events-search
+DTSTAMP:20261116T000000Z
+DTSTART;TZID=Europe/Berlin:20270123T200000
+DTEND;TZID=Europe/Berlin:20270123T220000
+SUMMARY:Crystal Ball
+DESCRIPTION:Swiss melodic metal band with a new line-up and new album\nsup
+ port: Rose'n\nHours: doors 19:00\, start 20:00\nPrice: 25 EUR presale (28
+  EUR box office)\nStatus: ok (official)\nhttps://www.kuz-gleis4.de/crysta
+ l-ball-2027-01-23/
+LOCATION:GLEIS4\, Eisenbahnstraße 82\, 67227 Frankenthal
+URL:https://www.kuz-gleis4.de/crystal-ball-2027-01-23/
+CATEGORIES:metal,hard-rock,power-metal,small-concert
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-05-weinheim-ahead-to-the-sea@events-search
+DTSTAMP:20261116T000000Z
+DTSTART;TZID=Europe/Berlin:20270205T200000
+DTEND;TZID=Europe/Berlin:20270205T220000
+SUMMARY:Ahead to the Sea
+DESCRIPTION:Freiburg folk punk band\, seven piece with fiddle and accordio
+ n\nwith the singer of Across the Border\nHours: doors 19:00\, start 20:00
+ \nPrice: n/a\nStatus: ok (official)\nhttps://cafecentral.de/konzert/ahead
+ -to-the-sea/
+LOCATION:Café Central\, Bahnhofstraße 19\, 69469 Weinheim
+URL:https://cafecentral.de/konzert/ahead-to-the-sea/
+CATEGORIES:punk,celtic-punk,small-concert
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-26-mannheim-till-lindemann-world-tour-2027@events-search
+DTSTAMP:20261116T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+SUMMARY:Till Lindemann: World Tour 2027
+DESCRIPTION:Rammstein singer's solo arena show\nfavourite band; big show o
+ utside the 3-month window; 20:00 per listing sites\nHours: n/a\nPrice: n/
+ a\nStatus: ok (official)\nhttps://www.till-lindemann.com/
+LOCATION:SAP Arena\, An der Arena 1\, 68163 Mannheim
+URL:https://www.till-lindemann.com/
+CATEGORIES:metal,industrial,arena-show
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-07-karlsruhe-gdg-devfest-karlsruhe-2026@events-search
@@ -2434,7 +2580,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-25-bensheim-aws-user-group-bergstrasse-internal-developer-plat
  form-on-eks@events-search
-DTSTAMP:20261104T000000Z
+DTSTAMP:20261116T000000Z
 DTSTART;TZID=Europe/Berlin:20261125T190000
 DTEND;TZID=Europe/Berlin:20261125T210000
 SUMMARY:AWS User Group Bergstrasse: Internal Developer Platform on EKS
@@ -2449,7 +2595,7 @@ CATEGORIES:aws,meetup,cloud,kubernetes,on-site
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-10-rhein-neckar-phpugmrn-06-26@events-search
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261116T000000Z
 DTSTART;TZID=Europe/Berlin:20261210T190000
 DTEND;TZID=Europe/Berlin:20261210T210000
 SUMMARY:PHPUGMRN 06/26
@@ -2510,7 +2656,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-10-darmstadt-isaqb-community-meetup-rhein-main-eine-architektu
  r-viele-sichten@events-search
-DTSTAMP:20261104T000000Z
+DTSTAMP:20261116T000000Z
 DTSTART;TZID=Europe/Berlin:20261210T180000
 DTEND;TZID=Europe/Berlin:20261210T200000
 SUMMARY:iSAQB Community-Meetup Rhein/Main: Eine Architektur\, viele Sichte
@@ -2529,49 +2675,50 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-karlsruhe-net-user-group-karlsruhe-december-meetup@events-s
  earch
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261116T000000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:.NET User Group Karlsruhe: December meetup (unconfirmed)
 DESCRIPTION:monthly .NET user group meetup; topic not announced yet\nGerma
- n; planned date only\, not on Meetup yet\nHours: n/a\nPrice: free\nStatus
- : unconfirmed (sessionize.com)\nhttps://sessionize.com/net-usergroup-karl
- sruhe
+ n; planned date only\, not on Meetup yet (16 Nov)\nHours: n/a\nPrice: fre
+ e\nStatus: unconfirmed (sessionize.com)\nhttps://sessionize.com/net-userg
+ roup-karlsruhe
 LOCATION:venue tba (recent meetups at bluehands)\, Karlsruhe
 URL:https://sessionize.com/net-usergroup-karlsruhe
 CATEGORIES:meetup,on-site,csharp,dotnet
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-27-karlsruhe-python-barcamp-karlsruhe-2027@events-search
-DTSTAMP:20261104T000000Z
+DTSTAMP:20261116T000000Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270301
 SUMMARY:Python Barcamp Karlsruhe 2027
 DESCRIPTION:two-day community barcamp for Python developers\, sessions pla
- nned on site\nGerman; barcamp format\, evening get-together on Saturday\n
- Hours: Sat 9-18:15\, Sun 9-17:30\nPrice: n/a\nStatus: ok (official)\nhttp
- s://barcamps.eu/pythonbarcamp-karlsruhe-2027/events
+ nned on site\nGerman; barcamp format\, evening get-together on Saturday; 
+ 62 tickets left on 16 Nov\nHours: Sat 9-18:15\, Sun 9-17:30\nPrice: n/a\n
+ Status: ok (official)\nhttps://barcamps.eu/pythonbarcamp-karlsruhe-2027/e
+ vents
 LOCATION:DHBW Karlsruhe\, Erzbergerstraße 121\, 76133 Karlsruhe
 URL:https://barcamps.eu/pythonbarcamp-karlsruhe-2027/events
 CATEGORIES:community-day,on-site,python,programming
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-08-darmstadt-keycloak-devday-2027@events-search
-DTSTAMP:20261104T000000Z
+DTSTAMP:20261116T000000Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270410
-SUMMARY:Keycloak DevDay 2027 (few tickets)
+SUMMARY:Keycloak DevDay 2027 (sold out)
 DESCRIPTION:community conference on Keycloak identity and access managemen
- t\, plus hackathon day\nEnglish; 17 tickets left on 4 Nov; ticket incl. e
- vening dinner\nHours: n/a\nPrice: 190 EUR + VAT\nStatus: few tickets (off
- icial)\nhttps://keycloak-day.dev/
+ t\, plus hackathon day\nEnglish; sold out on 16 Nov (waiting list in the 
+ ticket shop); ticket incl. evening dinner\nHours: n/a\nPrice: 190 EUR + V
+ AT\nStatus: sold out (official)\nhttps://keycloak-day.dev/
 LOCATION:ibis Styles Hotel Darmstadt\, Hilpertstraße 27\, 64295 Darmstadt
 URL:https://keycloak-day.dev/
 CATEGORIES:conference,on-site,security,cloud,java
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-28-karlsruhe-mastering-ai-2027@events-search
-DTSTAMP:20261104T000000Z
+DTSTAMP:20261116T000000Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270430
 SUMMARY:Mastering AI 2027
@@ -2586,7 +2733,7 @@ CATEGORIES:conference,on-site,ai,agents,ml,security,data
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-07-karlsruhe-karlsruher-entwicklertag-2027@events-search
-DTSTAMP:20261104T000000Z
+DTSTAMP:20261116T000000Z
 DTSTART;VALUE=DATE:20270607
 DTEND;VALUE=DATE:20270610
 SUMMARY:Karlsruher Entwicklertag 2027
@@ -2601,7 +2748,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-01-karlsruhe-ai-cloud-innovation-karlsruhe-enabling-sandboxed-
  agents@events-search
-DTSTAMP:20261104T000000Z
+DTSTAMP:20261116T000000Z
 DTSTART;TZID=Europe/Berlin:20261201T180000
 DTEND;TZID=Europe/Berlin:20261201T200000
 SUMMARY:AI & Cloud Innovation Karlsruhe: Enabling Sandboxed Agents
@@ -2617,21 +2764,21 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-19-karlsruhe-net-user-group-karlsruhe-november-meetup@events-s
  earch
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261116T000000Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:.NET User Group Karlsruhe: November meetup (unconfirmed)
 DESCRIPTION:monthly .NET user group meetup; topic not announced yet\nGerma
- n; planned date only\, not on Meetup yet\nHours: n/a\nPrice: free\nStatus
- : unconfirmed (sessionize.com)\nhttps://sessionize.com/net-usergroup-karl
- sruhe
+ n; planned date only\, still not on Meetup on 16 Nov\nHours: n/a\nPrice: 
+ free\nStatus: unconfirmed (sessionize.com)\nhttps://sessionize.com/net-us
+ ergroup-karlsruhe
 LOCATION:venue tba (recent meetups at bluehands)\, Karlsruhe
 URL:https://sessionize.com/net-usergroup-karlsruhe
 CATEGORIES:meetup,on-site,csharp,dotnet
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-16-walldorf-uugrn-unix-linux-stammtisch@events-search
-DTSTAMP:20261105T000000Z
+DTSTAMP:20261116T000000Z
 DTSTART;TZID=Europe/Berlin:20261116T183000
 DTEND;TZID=Europe/Berlin:20261116T203000
 SUMMARY:UUGRN Unix/Linux Stammtisch
@@ -2644,7 +2791,7 @@ CATEGORIES:meetup,on-site,devops
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-04-heidelberg-uugrn-fixme-unix-hands-on-evening@events-search
-DTSTAMP:20261105T000000Z
+DTSTAMP:20261116T000000Z
 DTSTART;TZID=Europe/Berlin:20261204T190000
 DTEND;TZID=Europe/Berlin:20261204T210000
 SUMMARY:UUGRN FIXME: Unix hands-on evening
@@ -2657,7 +2804,7 @@ CATEGORIES:meetup,workshop,on-site,devops
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-01-worms-wormser-linux-user-stammtisch-wolust@events-search
-DTSTAMP:20261105T000000Z
+DTSTAMP:20261116T000000Z
 DTSTART;TZID=Europe/Berlin:20261201T193000
 DTEND;TZID=Europe/Berlin:20261201T213000
 SUMMARY:Wormser Linux User Stammtisch (WoLUST)
@@ -2671,7 +2818,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-03-heidelberg-knowledge-graph-ai-hub-heidelberg-the-context-la
  yer-for-ai@events-search
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261116T000000Z
 DTSTART;TZID=Europe/Berlin:20261203T183000
 DTEND;TZID=Europe/Berlin:20261203T203000
 SUMMARY:Knowledge Graph & AI Hub Heidelberg: The Context Layer for AI
@@ -2684,5 +2831,55 @@ LOCATION:Tink Tank Spaces (Co-Working Landfried)\, Bergheimer Str. 147 (EG
 URL:https://www.meetup.com/heidelberg-knowledge-graph-ai-hub/events/317202
  808/
 CATEGORIES:meetup,on-site,english,ai,agents,data
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-25-mannheim-mannheim-java-user-group-event-sourcing-without-or
+ ms@events-search
+DTSTAMP:20261116T000000Z
+DTSTART;TZID=Europe/Berlin:20261125T190000
+DTEND;TZID=Europe/Berlin:20261125T210000
+SUMMARY:Mannheim Java User Group: Event Sourcing without ORMs
+DESCRIPTION:JUG talk on event sourcing as an alternative to ORM persistenc
+ e: commands\, events\, read models\nEnglish listing; max 40 places; same 
+ evening as AWS UG Bergstrasse\nHours: 19:00-21:00\nPrice: free\nStatus: o
+ k (official)\nhttps://www.meetup.com/mannheim-java-usergroup/events/31745
+ 1797/
+LOCATION:Technische Hochschule Mannheim\, Paul-Wittsack-Straße 10\, 68163
+  Mannheim
+URL:https://www.meetup.com/mannheim-java-usergroup/events/317451797/
+CATEGORIES:meetup,on-site,java,architecture,ddd,databases
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-01-karlsruhe-green-software-development-karlsruhe-sci-for-ai@e
+ vents-search
+DTSTAMP:20261116T000000Z
+DTSTART;TZID=Europe/Berlin:20261201T180000
+DTEND;TZID=Europe/Berlin:20261201T200000
+SUMMARY:Green Software Development Karlsruhe: SCI for AI
+DESCRIPTION:talk on measuring the environmental impact of AI with the Soft
+ ware Carbon Intensity spec\ntalk in English; hybrid (choose on-site or on
+ line at RSVP)\, max 45 on site; same evening as AI & Cloud Innovation Kar
+ lsruhe\nHours: 18:00-21:30\nPrice: free\nStatus: ok (official)\nhttps://w
+ ww.meetup.com/green-software-development-karlsruhe/events/317355879/
+LOCATION:bluehands GmbH & Co.mmunication KG\, Waldstr. 63\, 76133 Karlsruh
+ e
+URL:https://www.meetup.com/green-software-development-karlsruhe/events/317
+ 355879/
+CATEGORIES:meetup,on-site,online,ai,ml
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-08-darmstadt-it-stammtisch-darmstadt@events-search
+DTSTAMP:20261116T000000Z
+DTSTART;TZID=Europe/Berlin:20261208T193000
+DTEND;TZID=Europe/Berlin:20261208T213000
+SUMMARY:IT-Stammtisch Darmstadt
+DESCRIPTION:informal monthly get-together of IT people in a restaurant\nGe
+ rman; every 2nd Tuesday\, next 12 Jan and 9 Feb\nHours: from 19:30\nPrice
+ : free\nStatus: ok (official)\nhttps://www.meetup.com/it-stammtisch-darms
+ tadt/events/311976004/
+LOCATION:Restaurant Poseidon (am Kennedyplatz)\, Rheinstraße 41\, 64283 D
+ armstadt
+URL:https://www.meetup.com/it-stammtisch-darmstadt/events/311976004/
+CATEGORIES:meetup,on-site,programming
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,35 @@
+{
+ "id": "2026-12-09-ludwigshafen-weihnachtskonzert-deutsche-staatsphilharmonie",
+ "name": "Weihnachtskonzert: Deutsche Staatsphilharmonie",
+ "description": "orchestra Christmas concert: Grieg's Peer Gynt with Hardanger fiddle, Nielsen's 2nd symphony",
+ "start": "2026-12-09",
+ "end": "2026-12-09",
+ "hours": "19:30",
+ "place": "Pfalzbau Konzertsaal",
+ "address": "Berliner Str. 30, 67059 Ludwigshafen am Rhein",
+ "city": "Ludwigshafen",
+ "price": "n/a",
+ "size": "medium",
+ "status": "ok",
+ "link": "https://www.staatsphilharmonie.de/de/programm/weihnachtskonzert/2182",
+ "source": "official",
+ "checked": "2026-11-16",
+ "rating": "4.4",
+ "note": "also Thu 10 Dec Saalbau Neustadt",
+ "tags": [
+  "classical",
+  "orchestra"
+ ],
+ "details": "The Christmas concert of the Deutsche Staatsphilharmonie Rheinland-Pfalz under Anu Tali, with Ragnhild Hemsing on Hardanger fiddle and violin. Programme: excerpts from Grieg's Peer Gynt music op. 23 in an arrangement for Hardanger fiddle, violin and orchestra by Tormod Tvete Vik, and Carl Nielsen's Symphony No. 2 \"The Four Temperaments\".\n\nWed 9 Dec, 19:30, Pfalzbau Ludwigshafen; the orchestra plays its Christmas concert also on 10 Dec in the Saalbau Neustadt. Tickets via Reservix; prices not on the page.",
+ "firstSeen": "2026-11-16",
+ "lastSeen": "2026-11-16",
+ "updatedAt": "2026-11-16T21:19:24.703Z",
+ "history": [],
+ "topic": "local-events",
+ "groups": [
+  "classical"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Weihnachtskonzert%3A+Deutsche+Staatsphilharmonie&dates=20261209T193000%2F20261209T213000&details=orchestra+Christmas+concert%3A+Grieg%27s+Peer+Gynt+with+Hardanger+fiddle%2C+Nielsen%27s+2nd+symphony%0Aalso+Thu+10+Dec+Saalbau+Neustadt%0AHours%3A+19%3A30%0APrice%3A+n%2Fa%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fwww.staatsphilharmonie.de%2Fde%2Fprogramm%2Fweihnachtskonzert%2F2182&location=Pfalzbau+Konzertsaal%2C+Berliner+Str.+30%2C+67059+Ludwigshafen+am+Rhein&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Berliner%20Str.%2030%2C%2067059%20Ludwigshafen%20am%20Rhein",
+ "priceValue": null
+}
