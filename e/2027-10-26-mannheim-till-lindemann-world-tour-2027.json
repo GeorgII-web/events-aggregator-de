@@ -24,10 +24,21 @@
   "Till Lindemann"
  ],
  "details": "Till Lindemann, singer of Rammstein, brings his solo World Tour 2027 (33 European shows, ten in Germany) to the SAP Arena. The official site lists Mannheim on 26 Oct 2027, not sold out, with tickets via till-lindemann.myticket.de.\n\nStart 20:00 per listing sites; doors and prices are not on the official page yet (as of 16 Nov). Not a Rammstein show. Avoid resale sites.",
- "firstSeen": "2026-11-16",
+ "firstSeen": "2026-11-01",
  "lastSeen": "2026-11-16",
- "updatedAt": "2026-11-16T21:17:50.526Z",
- "history": [],
+ "updatedAt": "2026-11-30T20:50:11.052Z",
+ "history": [
+  {
+   "date": "2026-11-30",
+   "at": "2026-11-30T20:50:11.052Z",
+   "changes": {
+    "merged": [
+     null,
+     "festivals/2027-10-26-mannheim-till-lindemann-world-tour-2027-mannheim"
+    ]
+   }
+  }
+ ],
  "topic": "rock-concerts",
  "groups": [
   "rock"

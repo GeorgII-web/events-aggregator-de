@@ -1,0 +1,40 @@
+{
+ "id": "2026-12-10-karlsruhe-net-user-group-karlsruhe-issue-rein-pull-request-raus",
+ "name": ".NET User Group Karlsruhe: Issue rein, Pull Request raus",
+ "description": "talk: a .NET 10 / Blazor ERP built by AI coding agents",
+ "start": "2026-12-10",
+ "end": "2026-12-10",
+ "hours": "18:00-21:00",
+ "place": "DJK Ost",
+ "address": "Friedrichstaler Allee 52, 76131 Karlsruhe",
+ "city": "Karlsruhe",
+ "price": "free",
+ "size": "small",
+ "status": "ok",
+ "link": "https://www.meetup.com/net-user-group-karlsruhe/events/317466585/",
+ "source": "official",
+ "checked": "2026-11-30",
+ "note": "German; agentic coding, harness and loop engineering with real cost numbers",
+ "tags": [
+  "meetup",
+  "on-site",
+  "german",
+  "dotnet",
+  "csharp",
+  "ai",
+  "agents"
+ ],
+ "details": "Dominik Oschetzki shows an ERP system written almost entirely by an AI agent, with a second agent doing review and tests; he writes the issues and presses merge.\n\nThe talk explains agentic coding, harness engineering and loop engineering on this .NET 10 / Blazor project, with honest numbers (cost per feature, agent time, whether the pricier model pays off) and failure stories (agents looping in review rounds, a time bomb in the tests). In German. Free RSVP on Meetup.",
+ "firstSeen": "2026-11-30",
+ "lastSeen": "2026-11-30",
+ "updatedAt": "2026-11-30T20:48:23.470Z",
+ "history": [],
+ "topic": "it-events",
+ "groups": [
+  "tech",
+  "onsite"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=.NET+User+Group+Karlsruhe%3A+Issue+rein%2C+Pull+Request+raus&dates=20261210T180000%2F20261210T200000&details=talk%3A+a+.NET+10+%2F+Blazor+ERP+built+by+AI+coding+agents%0AGerman%3B+agentic+coding%2C+harness+and+loop+engineering+with+real+cost+numbers%0AHours%3A+18%3A00-21%3A00%0APrice%3A+free%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fwww.meetup.com%2Fnet-user-group-karlsruhe%2Fevents%2F317466585%2F&location=DJK+Ost%2C+Friedrichstaler+Allee+52%2C+76131+Karlsruhe&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Friedrichstaler%20Allee%2052%2C%2076131%20Karlsruhe",
+ "priceValue": 0
+}

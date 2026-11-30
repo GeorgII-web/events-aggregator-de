@@ -1,0 +1,34 @@
+{
+ "id": "2026-12-05-mannheim-3-mannheimer-schlosskonzert",
+ "name": "3. Mannheimer Schlosskonzert",
+ "description": "baroque Christmas programme by the Kurpfälzisches Kammerorchester in the palace Knights Hall",
+ "start": "2026-12-05",
+ "end": "2026-12-06",
+ "hours": "Sat 19:00, Sun 18:00 (intro 45 min before)",
+ "place": "Rittersaal, Barockschloss Mannheim",
+ "address": "Bismarckstraße, 68161 Mannheim",
+ "city": "Mannheim",
+ "price": "from 35 EUR",
+ "size": "small",
+ "status": "unconfirmed",
+ "link": "https://www.mvp.de/mannheim/veranstaltungen/3-mannheimer-schlosskonzert-rittersaal-barockschloss-mannheim/",
+ "source": "mvp.de",
+ "checked": "2026-11-30",
+ "tags": [
+  "classical",
+  "chamber",
+  "orchestra"
+ ],
+ "details": "Members of the Kurpfälzisches Kammerorchester under Paul Meyer play a baroque Christmas programme in the Knights Hall of Mannheim Palace: J. B. Bach orchestral suite no. 1, Locatelli Christmas concerto op. 1 no. 8, Zelenka Sinfonia ZWV 189, Fux overture in D minor, Manfredini Per il Santissimo Natale and Bach Brandenburg Concerto no. 5.\n\nSaturday 19:00 and Sunday 18:00, each with a concert introduction 45 minutes before. Tickets from 35 EUR via Reservix. Listing from mvp.de; the ticket page blocks automated checks, so treat it as unconfirmed.",
+ "firstSeen": "2026-11-30",
+ "lastSeen": "2026-11-30",
+ "updatedAt": "2026-11-30T20:49:31.445Z",
+ "history": [],
+ "topic": "local-events",
+ "groups": [
+  "classical"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=3.+Mannheimer+Schlosskonzert&dates=20261205%2F20261207&details=baroque+Christmas+programme+by+the+Kurpf%C3%A4lzisches+Kammerorchester+in+the+palace+Knights+Hall%0AHours%3A+Sat+19%3A00%2C+Sun+18%3A00+%28intro+45+min+before%29%0APrice%3A+from+35+EUR%0AStatus%3A+unconfirmed+%28mvp.de%29%0Ahttps%3A%2F%2Fwww.mvp.de%2Fmannheim%2Fveranstaltungen%2F3-mannheimer-schlosskonzert-rittersaal-barockschloss-mannheim%2F&location=Rittersaal%2C+Barockschloss+Mannheim%2C+Bismarckstra%C3%9Fe%2C+68161+Mannheim&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Bismarckstra%C3%9Fe%2C%2068161%20Mannheim",
+ "priceValue": 35
+}

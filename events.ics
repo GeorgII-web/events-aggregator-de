@@ -1712,6 +1712,67 @@ URL:https://www.schriesheim.de/de/Aktuelles/Veranstaltungskalender/Veranst
 CATEGORIES:classical,church-concert,choir
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-02-07-mannheim-house-of-maemories-free-tour@events-search
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Berlin:20270207T140000
+DTEND;TZID=Europe/Berlin:20270207T160000
+SUMMARY:House of MAEMORIES: free tour
+DESCRIPTION:free guided tour in the Franklin district history house\nHours
+ : 14:00\nPrice: free tour\nStatus: ok (official)\nhttps://www.marchivum.d
+ e/de/info/ihr-besuch/oeffnungszeiten-preise
+LOCATION:House of MAEMORIES\, Abraham-Lincoln-Allee 5\, 68309 Mannheim
+URL:https://www.marchivum.de/de/info/ihr-besuch/oeffnungszeiten-preise
+CATEGORIES:museum,free-entry,guided-tour
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-05-mannheim-3-mannheimer-schlosskonzert@events-search
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261207
+SUMMARY:3. Mannheimer Schlosskonzert (unconfirmed)
+DESCRIPTION:baroque Christmas programme by the Kurpfälzisches Kammerorche
+ ster in the palace Knights Hall\nHours: Sat 19:00\, Sun 18:00 (intro 45 m
+ in before)\nPrice: from 35 EUR\nStatus: unconfirmed (mvp.de)\nhttps://www
+ .mvp.de/mannheim/veranstaltungen/3-mannheimer-schlosskonzert-rittersaal-b
+ arockschloss-mannheim/
+LOCATION:Rittersaal\, Barockschloss Mannheim\, Bismarckstraße\, 68161 Man
+ nheim
+URL:https://www.mvp.de/mannheim/veranstaltungen/3-mannheimer-schlosskonzer
+ t-rittersaal-barockschloss-mannheim/
+CATEGORIES:classical,chamber,orchestra
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-16-mannheim-membra-jesu-nostri-buxtehude-and-caroline-shaw@eve
+ nts-search
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Berlin:20261216T190000
+DTEND;TZID=Europe/Berlin:20261216T210000
+SUMMARY:Membra Jesu nostri: Buxtehude and Caroline Shaw (unconfirmed)
+DESCRIPTION:choir concert of Musikhochschule Mannheim students in a Feuden
+ heim church\nHours: 19:00\nPrice: from 20 EUR\nStatus: unconfirmed (mvp.d
+ e)\nhttps://www.mvp.de/mannheim/veranstaltungen/chorkonzert-werke-von-die
+ terich-buxtehude-und-karoline-shaw/
+LOCATION:Epiphaniaskirche Feudenheim\, Andreas-Hofer-Str. 39\, 68259 Mannh
+ eim
+URL:https://www.mvp.de/mannheim/veranstaltungen/chorkonzert-werke-von-diet
+ erich-buxtehude-und-karoline-shaw/
+CATEGORIES:classical,church-concert,choir,student-concert
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09-mannheim-ac-id-ac-dc-tribute@events-search
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Berlin:20270109T200000
+DTEND;TZID=Europe/Berlin:20270109T220000
+SUMMARY:AC/ID (AC/DC tribute) (unconfirmed)
+DESCRIPTION:AC/DC tribute show in a small Mannheim rock club\nHours: 20:00
+ \nPrice: from 28.70 EUR\nStatus: unconfirmed (mvp.de)\nhttps://www.mvp.de
+ /mannheim/veranstaltungen/ac-id-ac-dc-tribute-7er-club-mannheim/
+LOCATION:7er Club\, Industriestraße 7\, 68169 Mannheim
+URL:https://www.mvp.de/mannheim/veranstaltungen/ac-id-ac-dc-tribute-7er-cl
+ ub-mannheim/
+CATEGORIES:small-concert,tribute-band,rock
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-11-10-mannheim-shakra-just-live-loud-tour-2026@events-search
 DTSTAMP:20261104T000000Z
 DTSTART;TZID=Europe/Berlin:20261110T184500
@@ -1769,7 +1830,7 @@ CATEGORIES:rock,industrial
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-06-mannheim-soen-reliance-tour@events-search
-DTSTAMP:20261104T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Berlin:20261206T200000
 DTEND;TZID=Europe/Berlin:20261206T220000
 SUMMARY:SOEN: Reliance Tour
@@ -1783,7 +1844,7 @@ CATEGORIES:metal,progressive
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-09-mannheim-chelsea-wolfe-the-dark-world-tour@events-search
-DTSTAMP:20261104T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Berlin:20261209T200000
 DTEND;TZID=Europe/Berlin:20261209T220000
 SUMMARY:Chelsea Wolfe: The Dark World Tour
@@ -1797,7 +1858,7 @@ CATEGORIES:rock,doom,goth
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-09-mannheim-wednesday-13-cursed-blessings-tour@events-search
-DTSTAMP:20261104T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Wednesday 13: Cursed Blessings Tour
@@ -1813,7 +1874,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13-mannheim-mystic-prophecy-iron-savior-heavy-metal-mania-tour
  -2026@events-search
-DTSTAMP:20261104T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Berlin:20261213T190000
 DTEND;TZID=Europe/Berlin:20261213T210000
 SUMMARY:Mystic Prophecy & Iron Savior: Heavy Metal Mania Tour 2026
@@ -1826,7 +1887,7 @@ CATEGORIES:metal,power-metal
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-heidelberg-the-end-of-music-ahab@events-search
-DTSTAMP:20261104T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Berlin:20261219T200000
 DTEND;TZID=Europe/Berlin:20261219T220000
 SUMMARY:The End of Music: Ahab
@@ -1841,7 +1902,7 @@ CATEGORIES:metal,doom
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-mannheim-christmas-metal-bash-2026@events-search
-DTSTAMP:20261104T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Berlin:20261229T193000
 DTEND;TZID=Europe/Berlin:20261229T213000
 SUMMARY:Christmas Metal Bash 2026
@@ -1927,7 +1988,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-10-mannheim-combichrist-the-electro-combichristmas-tour-2026@e
  vents-search
-DTSTAMP:20261104T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Combichrist: The Electro Combichristmas Tour 2026
@@ -1942,7 +2003,7 @@ CATEGORIES:industrial,electronic
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-10-weinheim-tyr-valhalla-calling-europe-tour@events-search
-DTSTAMP:20261104T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Berlin:20261210T173000
 DTEND;TZID=Europe/Berlin:20261210T193000
 SUMMARY:Týr: Valhalla Calling Europe Tour
@@ -1956,7 +2017,7 @@ CATEGORIES:metal,small-concert
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-11-weinheim-flotsam-and-jetsam@events-search
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Berlin:20261211T200000
 DTEND;TZID=Europe/Berlin:20261211T220000
 SUMMARY:Flotsam and Jetsam
@@ -1983,7 +2044,7 @@ CATEGORIES:punk,ska
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-mannheim-x-mas-rocks-2026-tribute-festival@events-search
-DTSTAMP:20261104T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Berlin:20261230T193000
 DTEND;TZID=Europe/Berlin:20261230T213000
 SUMMARY:X-MAS Rocks! 2026: Tribute Festival
@@ -2024,7 +2085,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-29-mannheim-grave-digger-legends-never-die-tour-27@events-sear
  ch
-DTSTAMP:20261104T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Berlin:20270129T190000
 DTEND;TZID=Europe/Berlin:20270129T210000
 SUMMARY:Grave Digger: Legends Never Die Tour '27
@@ -2038,7 +2099,7 @@ CATEGORIES:metal
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-20-mannheim-electric-callboy-tanzneid-world-tour@events-search
-DTSTAMP:20261104T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Berlin:20270220T190000
 DTEND;TZID=Europe/Berlin:20270220T210000
 SUMMARY:Electric Callboy: Tanzneid World Tour
@@ -2105,7 +2166,7 @@ CATEGORIES:psychobilly,punk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-06-weinheim-lions-law-streetpunk-festival@events-search
-DTSTAMP:20261104T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Berlin:20261206T180000
 DTEND;TZID=Europe/Berlin:20261206T200000
 SUMMARY:Lions Law: Streetpunk Festival
@@ -2218,7 +2279,7 @@ CATEGORIES:metal,music-festival,thrash-metal
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-05-morlenbach-darvaza-european-tour-2026@events-search
-DTSTAMP:20261104T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Berlin:20261205T190000
 DTEND;TZID=Europe/Berlin:20261205T210000
 SUMMARY:Darvaza: European Tour 2026
@@ -2235,23 +2296,24 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-09-morlenbach-remedy-messing-up-our-legacy-tour-2026-27@events
  -search
-DTSTAMP:20261104T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Berlin:20261209T190000
 DTEND;TZID=Europe/Berlin:20261209T210000
-SUMMARY:Remedy: Messing Up Our Legacy Tour 2026/27
-DESCRIPTION:Swedish melodic rock band on tour\, plus support\nsupport not 
- named yet\nHours: doors 18:30\, start 19:00\nPrice: 20 EUR + fees\nStatus
- : ok (official)\nhttps://live-music-hall-weiher.de/veranstaltung/remedy-f
- inest-melodic-rock-from-schweden-support/
+SUMMARY:Remedy: Messing Up Our Legacy Tour 2026/27 (cancelled)
+DESCRIPTION:Swedish melodic rock band on tour\, plus support\nmarked abges
+ agt on the venue list (30 Nov)\nHours: doors 18:30\, start 19:00\nPrice: 
+ 20 EUR + fees\nStatus: cancelled (official)\nhttps://live-music-hall-weih
+ er.de/veranstaltung/remedy-finest-melodic-rock-from-schweden-support/
 LOCATION:LIVE MUSIC HALL Weiher\, Hauptstraße 73\, 69509 Mörlenbach-Weih
  er
 URL:https://live-music-hall-weiher.de/veranstaltung/remedy-finest-melodic-
  rock-from-schweden-support/
+STATUS:CANCELLED
 CATEGORIES:hard-rock,melodic-rock
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-03-weinheim-the-mahones-acoustic-show@events-search
-DTSTAMP:20261104T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Berlin:20261203T190000
 DTEND;TZID=Europe/Berlin:20261203T210000
 SUMMARY:The Mahones: acoustic show
@@ -2314,7 +2376,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-weinheim-pfalzrock-fine-r-i-p-dawedda-powermaker@events-sea
  rch
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Berlin:20261228T200000
 DTEND;TZID=Europe/Berlin:20261228T220000
 SUMMARY:Pfalzrock: Fine R.I.P.\, Dawedda\, Powermaker
@@ -2343,7 +2405,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-30-morlenbach-the-great-sea-blasphemous-rites-over-weiher@even
  ts-search
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Berlin:20270130T191500
 DTEND;TZID=Europe/Berlin:20270130T211500
 SUMMARY:The Great Sea: Blasphemous Rites Over Weiher
@@ -2390,7 +2452,7 @@ CATEGORIES:metal,metalcore,small-concert
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-04-morlenbach-mallet-rock-n-roll-gods@events-search
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Berlin:20261204T200000
 DTEND;TZID=Europe/Berlin:20261204T220000
 SUMMARY:Mallet: Rock n Roll Gods
@@ -2405,7 +2467,7 @@ CATEGORIES:rock,hard-rock,small-concert
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-04-frankenthal-human-kind@events-search
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Berlin:20261204T200000
 DTEND;TZID=Europe/Berlin:20261204T220000
 SUMMARY:Human Kind
@@ -2418,7 +2480,7 @@ CATEGORIES:metal,metalcore,small-concert
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-16-weinheim-bammsbach@events-search
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Berlin:20270116T200000
 DTEND;TZID=Europe/Berlin:20270116T220000
 SUMMARY:BÄMMsbach
@@ -2432,7 +2494,7 @@ CATEGORIES:rock,ska,small-concert
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-23-frankenthal-crystal-ball@events-search
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Berlin:20270123T200000
 DTEND;TZID=Europe/Berlin:20270123T220000
 SUMMARY:Crystal Ball
@@ -2446,7 +2508,7 @@ CATEGORIES:metal,hard-rock,power-metal,small-concert
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-05-weinheim-ahead-to-the-sea@events-search
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Berlin:20270205T200000
 DTEND;TZID=Europe/Berlin:20270205T220000
 SUMMARY:Ahead to the Sea
@@ -2470,6 +2532,69 @@ DESCRIPTION:Rammstein singer's solo arena show\nfavourite band; big show o
 LOCATION:SAP Arena\, An der Arena 1\, 68163 Mannheim
 URL:https://www.till-lindemann.com/
 CATEGORIES:metal,industrial,arena-show
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-27-morlenbach-turmion-katilot-resodance-tour-2027@events-searc
+ h
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Berlin:20270227T200000
+DTEND;TZID=Europe/Berlin:20270227T220000
+SUMMARY:Turmion Kätilöt: Resodance Tour 2027
+DESCRIPTION:Finnish industrial metal band on tour\, plus support\nsupport 
+ not named yet\nHours: doors 19:00\, start 20:00\nPrice: 30 EUR + fees\nSt
+ atus: ok (official)\nhttps://live-music-hall-weiher.de/veranstaltung/turm
+ ion-kaetiloet-resodance-tour-2027/
+LOCATION:LIVE MUSIC HALL Weiher\, Hauptstraße 73\, 69509 Mörlenbach-Weih
+ er
+URL:https://live-music-hall-weiher.de/veranstaltung/turmion-kaetiloet-reso
+ dance-tour-2027/
+CATEGORIES:metal,industrial
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-20-weinheim-4-promille@events-search
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Berlin:20270220T200000
+DTEND;TZID=Europe/Berlin:20270220T220000
+SUMMARY:4 Promille
+DESCRIPTION:German streetpunk band with a reshuffled line-up\nHydra also n
+ amed on the page\nHours: doors 19:00\, start 20:00\nPrice: n/a\nStatus: o
+ k (official)\nhttps://cafecentral.de/konzert/4-promille-5/
+LOCATION:Café Central\, Bahnhofstraße 19\, 69469 Weinheim
+URL:https://cafecentral.de/konzert/4-promille-5/
+CATEGORIES:punk,streetpunk
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-05-mannheim-nachtmahr-imperivm-tour-super-schwarzes-mannheim@e
+ vents-search
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Berlin:20261205T200000
+DTEND;TZID=Europe/Berlin:20261205T220000
+SUMMARY:Nachtmahr: IMPERIVM Tour + Super Schwarzes Mannheim (unconfirmed)
+DESCRIPTION:Austrian industrial / dark electro act\, followed by a goth pa
+ rty\nopeners Bagger 258\, Cygnosic\nHours: doors 19:00\, start 20:00 (par
+ ty until 06:00)\nPrice: from 53.90 EUR\nStatus: unconfirmed (mvp.de)\nhtt
+ ps://www.mvp.de/mannheim/veranstaltungen/nachtmahr-imperivm-tour-inkl-sup
+ er-schwarzes-mannheim/
+LOCATION:MS Connexion Complex\, Angelstraße 33\, 68199 Mannheim
+URL:https://www.mvp.de/mannheim/veranstaltungen/nachtmahr-imperivm-tour-in
+ kl-super-schwarzes-mannheim/
+CATEGORIES:industrial
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-27-ludwigshafen-raise-your-head-festival@events-search
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Berlin:20270227T190000
+DTEND;TZID=Europe/Berlin:20270227T210000
+SUMMARY:Raise Your Head Festival (unconfirmed)
+DESCRIPTION:small indoor metal / hard rock festival with three regional ba
+ nds\nTrance Mission\, Rose'n\, Expecter\nHours: 19:00\nPrice: from 20.29 
+ EUR\nStatus: unconfirmed (mvp.de)\nhttps://www.mvp.de/rheinland-pfalz/ver
+ anstaltungen/raise-your-head-festival-kulturzentrum-dashaus-ludwigshafen/
+LOCATION:Kulturzentrum dasHaus\, Bahnhofstraße 30\, 67059 Ludwigshafen am
+  Rhein
+URL:https://www.mvp.de/rheinland-pfalz/veranstaltungen/raise-your-head-fes
+ tival-kulturzentrum-dashaus-ludwigshafen/
+CATEGORIES:metal,hard-rock,festival
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-07-karlsruhe-gdg-devfest-karlsruhe-2026@events-search
@@ -2594,20 +2719,6 @@ URL:https://www.meetup.com/aws-user-group-bergstrasse/events/316810843/
 CATEGORIES:aws,meetup,cloud,kubernetes,on-site
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-10-rhein-neckar-phpugmrn-06-26@events-search
-DTSTAMP:20261116T000000Z
-DTSTART;TZID=Europe/Berlin:20261210T190000
-DTEND;TZID=Europe/Berlin:20261210T210000
-SUMMARY:PHPUGMRN 06/26
-DESCRIPTION:PHP User Group Rhein-Neckar meetup: rate limits from a consume
- r perspective\nvenue not announced yet; earlier meetups in Mannheim\nHour
- s: 19:00-22:00\nPrice: free\nStatus: ok (official)\nhttps://www.meetup.co
- m/phpug-rhein-neckar/events/312782238/
-LOCATION:venue tba\, Rhein-Neckar
-URL:https://www.meetup.com/phpug-rhein-neckar/events/312782238/
-CATEGORIES:php,meetup,on-site
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-09-karlsruhe-objektforum-karlsruhe-agent-hijacking@events-sear
  ch
 DTSTAMP:20261104T000000Z
@@ -2656,7 +2767,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-10-darmstadt-isaqb-community-meetup-rhein-main-eine-architektu
  r-viele-sichten@events-search
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Berlin:20261210T180000
 DTEND;TZID=Europe/Berlin:20261210T200000
 SUMMARY:iSAQB Community-Meetup Rhein/Main: Eine Architektur\, viele Sichte
@@ -2675,14 +2786,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-karlsruhe-net-user-group-karlsruhe-december-meetup@events-s
  earch
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:.NET User Group Karlsruhe: December meetup (unconfirmed)
 DESCRIPTION:monthly .NET user group meetup; topic not announced yet\nGerma
- n; planned date only\, not on Meetup yet (16 Nov)\nHours: n/a\nPrice: fre
- e\nStatus: unconfirmed (sessionize.com)\nhttps://sessionize.com/net-userg
- roup-karlsruhe
+ n; sessionize still lists 17 Dec\, but the group published its December m
+ eetup on Meetup for 10 Dec; probably no 17 Dec meetup\nHours: n/a\nPrice:
+  free\nStatus: unconfirmed (sessionize.com)\nhttps://sessionize.com/net-u
+ sergroup-karlsruhe
 LOCATION:venue tba (recent meetups at bluehands)\, Karlsruhe
 URL:https://sessionize.com/net-usergroup-karlsruhe
 CATEGORIES:meetup,on-site,csharp,dotnet
@@ -2748,7 +2860,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-01-karlsruhe-ai-cloud-innovation-karlsruhe-enabling-sandboxed-
  agents@events-search
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Berlin:20261201T180000
 DTEND;TZID=Europe/Berlin:20261201T200000
 SUMMARY:AI & Cloud Innovation Karlsruhe: Enabling Sandboxed Agents
@@ -2818,7 +2930,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-03-heidelberg-knowledge-graph-ai-hub-heidelberg-the-context-la
  yer-for-ai@events-search
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Berlin:20261203T183000
 DTEND;TZID=Europe/Berlin:20261203T203000
 SUMMARY:Knowledge Graph & AI Hub Heidelberg: The Context Layer for AI
@@ -2852,7 +2964,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-01-karlsruhe-green-software-development-karlsruhe-sci-for-ai@e
  vents-search
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Berlin:20261201T180000
 DTEND;TZID=Europe/Berlin:20261201T200000
 SUMMARY:Green Software Development Karlsruhe: SCI for AI
@@ -2869,7 +2981,7 @@ CATEGORIES:meetup,on-site,online,ai,ml
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-08-darmstadt-it-stammtisch-darmstadt@events-search
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Berlin:20261208T193000
 DTEND;TZID=Europe/Berlin:20261208T213000
 SUMMARY:IT-Stammtisch Darmstadt
@@ -2881,5 +2993,49 @@ LOCATION:Restaurant Poseidon (am Kennedyplatz)\, Rheinstraße 41\, 64283 D
  armstadt
 URL:https://www.meetup.com/it-stammtisch-darmstadt/events/311976004/
 CATEGORIES:meetup,on-site,programming
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-mannheim-aws-user-group-mannheim-meetup-4-bye-bye-2026@even
+ ts-search
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Berlin:20261217T190000
+DTEND;TZID=Europe/Berlin:20261217T210000
+SUMMARY:AWS User Group Mannheim: Meetup #4. Bye\, bye 2026
+DESCRIPTION:year-end pub meetup of the AWS user group: 2026 review\, ideas
+  for 2027\nno talks\, informal; English/German; drinks on own account\nHo
+ urs: 19:00-23:00\nPrice: free\nStatus: ok (official)\nhttps://www.meetup.
+ com/aws-user-group-mannheim/events/317550360/
+LOCATION:Fermac's Irish Pub & Restaurant\, U5 13\, 68161 Mannheim
+URL:https://www.meetup.com/aws-user-group-mannheim/events/317550360/
+CATEGORIES:meetup,on-site,aws,cloud
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-10-karlsruhe-net-user-group-karlsruhe-issue-rein-pull-request-
+ raus@events-search
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Berlin:20261210T180000
+DTEND;TZID=Europe/Berlin:20261210T200000
+SUMMARY:.NET User Group Karlsruhe: Issue rein\, Pull Request raus
+DESCRIPTION:talk: a .NET 10 / Blazor ERP built by AI coding agents\nGerman
+ ; agentic coding\, harness and loop engineering with real cost numbers\nH
+ ours: 18:00-21:00\nPrice: free\nStatus: ok (official)\nhttps://www.meetup
+ .com/net-user-group-karlsruhe/events/317466585/
+LOCATION:DJK Ost\, Friedrichstaler Allee 52\, 76131 Karlsruhe
+URL:https://www.meetup.com/net-user-group-karlsruhe/events/317466585/
+CATEGORIES:meetup,on-site,german,dotnet,csharp,ai,agents
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-10-mannheim-phpugmrn-06-26@events-search
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Berlin:20261210T190000
+DTEND;TZID=Europe/Berlin:20261210T210000
+SUMMARY:PHPUGMRN 06/26
+DESCRIPTION:PHP User Group Rhein-Neckar meetup: rate limits as API consume
+ r\, what is new in PHP 8.6\nGerman/English; doors 19:00\, talks 19:45 and
+  20:45\nHours: 19:00-22:00\nPrice: free\nStatus: ok (official)\nhttps://w
+ ww.meetup.com/phpug-rhein-neckar/events/312782238/
+LOCATION:bitExpert AG\, Rudolf-Diesel-Straße 40-46\, 68169 Mannheim
+URL:https://www.meetup.com/phpug-rhein-neckar/events/312782238/
+CATEGORIES:php,meetup,on-site
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,37 @@
+{
+ "id": "2027-02-20-weinheim-4-promille",
+ "name": "4 Promille",
+ "description": "German streetpunk band with a reshuffled line-up",
+ "start": "2027-02-20",
+ "end": "2027-02-20",
+ "hours": "doors 19:00, start 20:00",
+ "place": "Café Central",
+ "address": "Bahnhofstraße 19, 69469 Weinheim",
+ "city": "Weinheim",
+ "price": "n/a",
+ "size": "small",
+ "status": "ok",
+ "link": "https://cafecentral.de/konzert/4-promille-5/",
+ "source": "official",
+ "checked": "2026-11-30",
+ "note": "Hydra also named on the page",
+ "tags": [
+  "punk",
+  "streetpunk"
+ ],
+ "bands": [
+  "4 Promille"
+ ],
+ "details": "4 Promille, a German streetpunk band, start a new chapter with two new guitarists, singer Pommes and returning drummer Sascha. Hydra is named on the page, likely as support (unconfirmed).\n\nDoors 19:00, start 20:00; price not listed yet.",
+ "firstSeen": "2026-11-30",
+ "lastSeen": "2026-11-30",
+ "updatedAt": "2026-11-30T20:49:00.437Z",
+ "history": [],
+ "topic": "rock-concerts",
+ "groups": [
+  "rock"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=4+Promille&dates=20270220T200000%2F20270220T220000&details=German+streetpunk+band+with+a+reshuffled+line-up%0AHydra+also+named+on+the+page%0AHours%3A+doors+19%3A00%2C+start+20%3A00%0APrice%3A+n%2Fa%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fcafecentral.de%2Fkonzert%2F4-promille-5%2F&location=Caf%C3%A9+Central%2C+Bahnhofstra%C3%9Fe+19%2C+69469+Weinheim&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Bahnhofstra%C3%9Fe%2019%2C%2069469%20Weinheim",
+ "priceValue": null
+}

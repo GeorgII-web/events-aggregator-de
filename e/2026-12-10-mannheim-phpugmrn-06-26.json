@@ -1,0 +1,36 @@
+{
+ "id": "2026-12-10-mannheim-phpugmrn-06-26",
+ "name": "PHPUGMRN 06/26",
+ "description": "PHP User Group Rhein-Neckar meetup: rate limits as API consumer, what is new in PHP 8.6",
+ "start": "2026-12-10",
+ "end": "2026-12-10",
+ "hours": "19:00-22:00",
+ "place": "bitExpert AG",
+ "address": "Rudolf-Diesel-Straße 40-46, 68169 Mannheim",
+ "city": "Mannheim",
+ "price": "free",
+ "size": "small",
+ "status": "ok",
+ "link": "https://www.meetup.com/phpug-rhein-neckar/events/312782238/",
+ "source": "official",
+ "checked": "2026-11-30",
+ "note": "German/English; doors 19:00, talks 19:45 and 20:45",
+ "tags": [
+  "php",
+  "meetup",
+  "on-site"
+ ],
+ "details": "Last 2026 meetup of the PHP User Group Metropolregion Rhein-Neckar. Agenda: 19:00 doors open, 19:30 intro, 19:45 \"How to deal with rate limits (from a consumer perspective)\" by Uwe Kleinmann, 20:30 break, 20:45 second talk tbd.\n\nThe venue was not announced as of 1 Nov 2026 (the February meetup was at October Labs in Mannheim). Free RSVP on Meetup; contact @phpugmrn@phpc.social or info@phpugmrn.de.",
+ "firstSeen": "2026-11-30",
+ "lastSeen": "2026-11-30",
+ "updatedAt": "2026-11-30T20:48:29.048Z",
+ "history": [],
+ "topic": "it-events",
+ "groups": [
+  "tech",
+  "onsite"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=PHPUGMRN+06%2F26&dates=20261210T190000%2F20261210T210000&details=PHP+User+Group+Rhein-Neckar+meetup%3A+rate+limits+as+API+consumer%2C+what+is+new+in+PHP+8.6%0AGerman%2FEnglish%3B+doors+19%3A00%2C+talks+19%3A45+and+20%3A45%0AHours%3A+19%3A00-22%3A00%0APrice%3A+free%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fwww.meetup.com%2Fphpug-rhein-neckar%2Fevents%2F312782238%2F&location=bitExpert+AG%2C+Rudolf-Diesel-Stra%C3%9Fe+40-46%2C+68169+Mannheim&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Rudolf-Diesel-Stra%C3%9Fe%2040-46%2C%2068169%20Mannheim",
+ "priceValue": 0
+}

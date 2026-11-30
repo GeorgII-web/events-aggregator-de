@@ -1,0 +1,37 @@
+{
+ "id": "2026-12-16-mannheim-membra-jesu-nostri-buxtehude-and-caroline-shaw",
+ "name": "Membra Jesu nostri: Buxtehude and Caroline Shaw",
+ "description": "choir concert of Musikhochschule Mannheim students in a Feudenheim church",
+ "start": "2026-12-16",
+ "end": "2026-12-16",
+ "hours": "19:00",
+ "place": "Epiphaniaskirche Feudenheim",
+ "address": "Andreas-Hofer-Str. 39, 68259 Mannheim",
+ "city": "Mannheim",
+ "price": "from 20 EUR",
+ "size": "small",
+ "status": "unconfirmed",
+ "link": "https://www.mvp.de/mannheim/veranstaltungen/chorkonzert-werke-von-dieterich-buxtehude-und-karoline-shaw/",
+ "source": "mvp.de",
+ "checked": "2026-11-30",
+ "tags": [
+  "classical",
+  "church-concert",
+  "choir",
+  "student-concert"
+ ],
+ "details": "Soloists, choir and wind players of the Musikhochschule Mannheim, conducted by Prof. Harald Jers, perform the Buxtehude cantata cycle Membra Jesu nostri and To the Hands by Caroline Shaw.\n\nWednesday 19:00, tickets from 20 EUR via Reservix. Listing from mvp.de, not yet confirmed on the Musikhochschule page.",
+ "firstSeen": "2026-11-30",
+ "lastSeen": "2026-11-30",
+ "updatedAt": "2026-11-30T20:49:31.445Z",
+ "history": [],
+ "topic": "local-events",
+ "groups": [
+  "church",
+  "classical",
+  "student"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Membra+Jesu+nostri%3A+Buxtehude+and+Caroline+Shaw&dates=20261216T190000%2F20261216T210000&details=choir+concert+of+Musikhochschule+Mannheim+students+in+a+Feudenheim+church%0AHours%3A+19%3A00%0APrice%3A+from+20+EUR%0AStatus%3A+unconfirmed+%28mvp.de%29%0Ahttps%3A%2F%2Fwww.mvp.de%2Fmannheim%2Fveranstaltungen%2Fchorkonzert-werke-von-dieterich-buxtehude-und-karoline-shaw%2F&location=Epiphaniaskirche+Feudenheim%2C+Andreas-Hofer-Str.+39%2C+68259+Mannheim&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Andreas-Hofer-Str.%2039%2C%2068259%20Mannheim",
+ "priceValue": 20
+}

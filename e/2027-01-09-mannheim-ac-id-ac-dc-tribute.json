@@ -1,0 +1,39 @@
+{
+ "id": "2027-01-09-mannheim-ac-id-ac-dc-tribute",
+ "name": "AC/ID (AC/DC tribute)",
+ "description": "AC/DC tribute show in a small Mannheim rock club",
+ "start": "2027-01-09",
+ "end": "2027-01-09",
+ "hours": "20:00",
+ "place": "7er Club",
+ "address": "Industriestraße 7, 68169 Mannheim",
+ "city": "Mannheim",
+ "price": "from 28.70 EUR",
+ "size": "small",
+ "status": "unconfirmed",
+ "link": "https://www.mvp.de/mannheim/veranstaltungen/ac-id-ac-dc-tribute-7er-club-mannheim/",
+ "source": "mvp.de",
+ "checked": "2026-11-30",
+ "rating": "4.7",
+ "tags": [
+  "small-concert",
+  "tribute-band",
+  "rock"
+ ],
+ "bands": [
+  "AC/ID"
+ ],
+ "details": "AC/ID play an AC/DC tribute set at the 7er Club, a small club venue in Mannheim. Saturday 20:00, tickets from 28.70 EUR.\n\nListed on mvp.de; the club site currently shows no dates and the Reservix shop blocks automated checks, so unconfirmed.",
+ "firstSeen": "2026-11-30",
+ "lastSeen": "2026-11-30",
+ "updatedAt": "2026-11-30T20:49:31.445Z",
+ "history": [],
+ "topic": "local-events",
+ "groups": [
+  "live",
+  "rock"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=AC%2FID+%28AC%2FDC+tribute%29&dates=20270109T200000%2F20270109T220000&details=AC%2FDC+tribute+show+in+a+small+Mannheim+rock+club%0AHours%3A+20%3A00%0APrice%3A+from+28.70+EUR%0AStatus%3A+unconfirmed+%28mvp.de%29%0Ahttps%3A%2F%2Fwww.mvp.de%2Fmannheim%2Fveranstaltungen%2Fac-id-ac-dc-tribute-7er-club-mannheim%2F&location=7er+Club%2C+Industriestra%C3%9Fe+7%2C+68169+Mannheim&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Industriestra%C3%9Fe%207%2C%2068169%20Mannheim",
+ "priceValue": 28.7
+}

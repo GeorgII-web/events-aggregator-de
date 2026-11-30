@@ -1,0 +1,42 @@
+{
+ "id": "2027-02-27-ludwigshafen-raise-your-head-festival",
+ "name": "Raise Your Head Festival",
+ "description": "small indoor metal / hard rock festival with three regional bands",
+ "start": "2027-02-27",
+ "end": "2027-02-27",
+ "hours": "19:00",
+ "place": "Kulturzentrum dasHaus",
+ "address": "Bahnhofstraße 30, 67059 Ludwigshafen am Rhein",
+ "city": "Ludwigshafen",
+ "rating": "4.3",
+ "price": "from 20.29 EUR",
+ "size": "small",
+ "status": "unconfirmed",
+ "link": "https://www.mvp.de/rheinland-pfalz/veranstaltungen/raise-your-head-festival-kulturzentrum-dashaus-ludwigshafen/",
+ "source": "mvp.de",
+ "checked": "2026-11-30",
+ "note": "Trance Mission, Rose'n, Expecter",
+ "tags": [
+  "metal",
+  "hard-rock",
+  "festival"
+ ],
+ "bands": [
+  "Trance Mission",
+  "Rose'n",
+  "Expecter"
+ ],
+ "details": "Small indoor festival at dasHaus Ludwigshafen with Trance Mission, Rose'n and Expecter. Start 19:00, from 20.29 EUR via Eventim. Listed on mvp.de only; the venue site does not show it (unconfirmed).",
+ "firstSeen": "2026-11-30",
+ "lastSeen": "2026-11-30",
+ "updatedAt": "2026-11-30T20:49:00.437Z",
+ "history": [],
+ "topic": "rock-concerts",
+ "groups": [
+  "festival",
+  "rock"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Raise+Your+Head+Festival&dates=20270227T190000%2F20270227T210000&details=small+indoor+metal+%2F+hard+rock+festival+with+three+regional+bands%0ATrance+Mission%2C+Rose%27n%2C+Expecter%0AHours%3A+19%3A00%0APrice%3A+from+20.29+EUR%0AStatus%3A+unconfirmed+%28mvp.de%29%0Ahttps%3A%2F%2Fwww.mvp.de%2Frheinland-pfalz%2Fveranstaltungen%2Fraise-your-head-festival-kulturzentrum-dashaus-ludwigshafen%2F&location=Kulturzentrum+dasHaus%2C+Bahnhofstra%C3%9Fe+30%2C+67059+Ludwigshafen+am+Rhein&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Bahnhofstra%C3%9Fe%2030%2C%2067059%20Ludwigshafen%20am%20Rhein",
+ "priceValue": 20.29
+}
