@@ -1,0 +1,45 @@
+{
+ "id": "2027-03-20-ludwigshafen-moonchild-festival",
+ "place": "Kulturzentrum dasHaus",
+ "address": "Bahnhofstraße 30, 67059 Ludwigshafen am Rhein",
+ "city": "Ludwigshafen",
+ "rating": "4.3",
+ "website": "https://www.dashaus-lu.de/",
+ "end": "2027-03-20",
+ "checked": "2026-12-25",
+ "source": "mvp.de",
+ "status": "unconfirmed",
+ "name": "Moonchild Festival",
+ "description": "small rock festival: Wucan (hard rock / krautrock), Violette Sounds, Korte am Nil",
+ "start": "2027-03-20",
+ "hours": "doors 18:00, start 19:00",
+ "price": "from 34.20 EUR",
+ "size": "small",
+ "link": "https://www.mvp.de/rheinland-pfalz/veranstaltungen/moonchild-festival-kulturzentrum-dashaus-ludwigshafen-rhein/",
+ "note": "aggregator only; tickets via Reservix",
+ "tags": [
+  "psychedelic-rock",
+  "hard-rock",
+  "indie",
+  "small-concert"
+ ],
+ "bands": [
+  "Wucan",
+  "Violette Sounds",
+  "Korte am Nil"
+ ],
+ "details": "Three acts at dasHaus: Wucan (hard rock with progressive and krautrock influences), Violette Sounds (psychedelic rock with modern indie) and Korte am Nil (atmospheric arrangements). Doors 18:00, start 19:00, from 34.20 EUR via Reservix, per mvp.de; the dasHaus site was down (503) so the date is not confirmed by the venue.",
+ "firstSeen": "2026-12-25",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:21:06.586Z",
+ "history": [],
+ "topic": "rock-concerts",
+ "groups": [
+  "live",
+  "musicfest",
+  "rock"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Moonchild+Festival&dates=20270320T190000%2F20270320T210000&details=small+rock+festival%3A+Wucan+%28hard+rock+%2F+krautrock%29%2C+Violette+Sounds%2C+Korte+am+Nil%0Aaggregator+only%3B+tickets+via+Reservix%0AHours%3A+doors+18%3A00%2C+start+19%3A00%0APrice%3A+from+34.20+EUR%0AStatus%3A+unconfirmed+%28mvp.de%29%0Ahttps%3A%2F%2Fwww.mvp.de%2Frheinland-pfalz%2Fveranstaltungen%2Fmoonchild-festival-kulturzentrum-dashaus-ludwigshafen-rhein%2F&location=Kulturzentrum+dasHaus%2C+Bahnhofstra%C3%9Fe+30%2C+67059+Ludwigshafen+am+Rhein&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Bahnhofstra%C3%9Fe%2030%2C%2067059%20Ludwigshafen%20am%20Rhein",
+ "priceValue": 34.2
+}

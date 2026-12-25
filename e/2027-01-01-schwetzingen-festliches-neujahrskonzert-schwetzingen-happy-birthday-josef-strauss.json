@@ -1,0 +1,35 @@
+{
+ "id": "2027-01-01-schwetzingen-festliches-neujahrskonzert-schwetzingen-happy-birthday-josef-strauss",
+ "checked": "2026-12-25",
+ "name": "Festliches Neujahrskonzert Schwetzingen: Happy Birthday, Josef Strauss",
+ "description": "Strauss waltzes and polkas with the Baden-Baden Philharmonie in the rococo theatre",
+ "start": "2027-01-01",
+ "end": "2027-01-01",
+ "hours": "19:30",
+ "place": "Rokokotheater, Schloss Schwetzingen",
+ "address": "Schloss-Straße 2, 68723 Schwetzingen",
+ "city": "Schwetzingen",
+ "price": "from 19 EUR",
+ "size": "small",
+ "status": "unconfirmed",
+ "link": "https://www.mvp.de/baden-wuerttemberg/veranstaltungen/festliches-neujahrskonzert-2027-schwetzingen/",
+ "source": "mvp.de",
+ "tags": [
+  "classical",
+  "orchestra",
+  "heritage"
+ ],
+ "details": "The Mozartgesellschaft Schwetzingen presents the Baden-Badener Philharmonie under Volker Christ in a Strauss-family evening for the 200th birthday of Josef Strauss: waltzes, polkas and marches such as \"Aquarellen\", \"Feuerfest-Polka\", \"Kaiser-Walzer\" and \"Tritsch-Tratsch-Polka\". Friday 1 January 2027, 19:30, Rokokotheater of the palace.\n\nTickets via Reservix from 19 EUR (mvp.de listing); organizer page not opened, so unconfirmed.",
+ "firstSeen": "2026-12-25",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:19:07.588Z",
+ "history": [],
+ "topic": "local-events",
+ "groups": [
+  "castle",
+  "classical"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Festliches+Neujahrskonzert+Schwetzingen%3A+Happy+Birthday%2C+Josef+Strauss&dates=20270101T193000%2F20270101T213000&details=Strauss+waltzes+and+polkas+with+the+Baden-Baden+Philharmonie+in+the+rococo+theatre%0AHours%3A+19%3A30%0APrice%3A+from+19+EUR%0AStatus%3A+unconfirmed+%28mvp.de%29%0Ahttps%3A%2F%2Fwww.mvp.de%2Fbaden-wuerttemberg%2Fveranstaltungen%2Ffestliches-neujahrskonzert-2027-schwetzingen%2F&location=Rokokotheater%2C+Schloss+Schwetzingen%2C+Schloss-Stra%C3%9Fe+2%2C+68723+Schwetzingen&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Schloss-Stra%C3%9Fe%202%2C%2068723%20Schwetzingen",
+ "priceValue": 19
+}

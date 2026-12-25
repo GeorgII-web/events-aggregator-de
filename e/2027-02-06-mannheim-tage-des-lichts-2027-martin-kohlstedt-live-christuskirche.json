@@ -1,0 +1,36 @@
+{
+ "id": "2027-02-06-mannheim-tage-des-lichts-2027-martin-kohlstedt-live-christuskirche",
+ "checked": "2026-12-25",
+ "name": "Tage des Lichts 2027: Martin Kohlstedt live, Christuskirche",
+ "description": "concert in the light-art and music series at the Christuskirche",
+ "start": "2027-02-06",
+ "end": "2027-02-06",
+ "hours": "n/a",
+ "place": "Christuskirche",
+ "address": "Friedrichsplatz 1, 68165 Mannheim",
+ "city": "Mannheim",
+ "price": "from 50.50 EUR",
+ "size": "small",
+ "status": "unconfirmed",
+ "link": "https://www.mvp.de/mannheim/veranstaltungen/feste-festivals-maerkte/",
+ "source": "mvp.de",
+ "tags": [
+  "classical",
+  "church-concert",
+  "exhibition"
+ ],
+ "details": "The Christuskirche Mannheim combines music, light art and spirituality in its \"Tage des Lichts\" series (2026: 1-15 February). Only one 2027 date is listed on mvp.de so far: the pianist and composer Martin Kohlstedt live on Saturday 6 February 2027, from 50.50 EUR, start time not shown. The church's 2027 programme was not found, so unconfirmed.",
+ "firstSeen": "2026-12-25",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:19:07.588Z",
+ "history": [],
+ "topic": "local-events",
+ "groups": [
+  "church",
+  "classical",
+  "museum"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Tage+des+Lichts+2027%3A+Martin+Kohlstedt+live%2C+Christuskirche&dates=20270206%2F20270207&details=concert+in+the+light-art+and+music+series+at+the+Christuskirche%0AHours%3A+n%2Fa%0APrice%3A+from+50.50+EUR%0AStatus%3A+unconfirmed+%28mvp.de%29%0Ahttps%3A%2F%2Fwww.mvp.de%2Fmannheim%2Fveranstaltungen%2Ffeste-festivals-maerkte%2F&location=Christuskirche%2C+Friedrichsplatz+1%2C+68165+Mannheim&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Friedrichsplatz%201%2C%2068165%20Mannheim",
+ "priceValue": 50.5
+}

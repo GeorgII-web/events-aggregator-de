@@ -1,0 +1,34 @@
+{
+ "id": "2027-01-02-heidelberg-37-heidelberger-klavierwoche",
+ "checked": "2026-12-25",
+ "name": "37. Heidelberger Klavierwoche",
+ "description": "one piano recital per evening by young pianists at the DAI",
+ "start": "2027-01-02",
+ "end": "2027-01-09",
+ "hours": "19:00",
+ "place": "DAI Heidelberg",
+ "address": "Sofienstraße 12, 69115 Heidelberg",
+ "city": "Heidelberg",
+ "price": "from 24.90 EUR",
+ "size": "small",
+ "status": "unconfirmed",
+ "link": "https://www.mvp.de/heidelberg/veranstaltungen/johannes-huber/",
+ "source": "mvp.de",
+ "tags": [
+  "classical",
+  "piano",
+  "chamber"
+ ],
+ "details": "Eight evenings of piano recitals at the DAI (Deutsch-Amerikanisches Institut), 2-9 January 2027, one pianist per evening, 19:00: Kaja and Kleja Kasubaite (2 Jan), Jeyu Lee playing Liszt (3 Jan), Johannes Huber (4 Jan), Tähe-Lee Liiv (5 Jan), Lixian Jiang (6 Jan), Henley Jun (7 Jan), SeoJun Lim (8 Jan), Wolfram Schmidt (9 Jan).\n\nOnly seen on mvp.de and event portals (tickets via Reservix, from 24.90 EUR); the DAI page was not found, so unconfirmed.",
+ "firstSeen": "2026-12-25",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:19:07.588Z",
+ "history": [],
+ "topic": "local-events",
+ "groups": [
+  "classical"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=37.+Heidelberger+Klavierwoche&dates=20270102%2F20270110&details=one+piano+recital+per+evening+by+young+pianists+at+the+DAI%0AHours%3A+19%3A00%0APrice%3A+from+24.90+EUR%0AStatus%3A+unconfirmed+%28mvp.de%29%0Ahttps%3A%2F%2Fwww.mvp.de%2Fheidelberg%2Fveranstaltungen%2Fjohannes-huber%2F&location=DAI+Heidelberg%2C+Sofienstra%C3%9Fe+12%2C+69115+Heidelberg&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Sofienstra%C3%9Fe%2012%2C%2069115%20Heidelberg",
+ "priceValue": 24.9
+}

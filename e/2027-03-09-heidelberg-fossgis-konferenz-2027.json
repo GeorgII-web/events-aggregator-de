@@ -1,0 +1,44 @@
+{
+ "id": "2027-03-09-heidelberg-fossgis-konferenz-2027",
+ "end": "2027-03-13",
+ "size": "big",
+ "status": "ok",
+ "source": "official",
+ "checked": "2026-12-25",
+ "price": "n/a",
+ "name": "FOSSGIS-Konferenz 2027",
+ "description": "open-source GIS and OpenStreetMap conference at Heidelberg University, with an OSM Saturday",
+ "start": "2027-03-09",
+ "dateNote": "conference 9-12 Mar, OSM-Samstag 13 Mar",
+ "hours": "n/a",
+ "place": "Universität Heidelberg (audiMAX); OSM-Samstag at Mathematikon",
+ "address": "n/a",
+ "city": "Heidelberg",
+ "link": "https://fossgis-konferenz.de/2027/",
+ "links": [
+  {
+   "url": "https://wiki.openstreetmap.org/wiki/FOSSGIS_2027",
+   "label": "OSM wiki"
+  }
+ ],
+ "note": "German; GIS / OpenStreetMap focus, outside the stack; registration opens Jan 2027; ~1,300 expected (900 on site)",
+ "tags": [
+  "conference",
+  "on-site",
+  "opensource",
+  "gis"
+ ],
+ "details": "The annual conference of FOSSGIS e.V. and the OpenStreetMap community, in 2027 hosted by the Geoinformatics division of Heidelberg University and HeiGIT. Conference programme Tuesday 9 to Friday 12 March 2027 on the university campus (audiMAX); the OSM-Samstag follows on Saturday 13 March at the Mathematikon.\n\nTopics: geodata infrastructures and management, geoprocessing, analysis and modelling, desktop GIS, free geodata such as OpenStreetMap, digital sovereignty, open science. Organizers expect about 1,300 participants, 900 on site. The call for participation closed on 1 Nov 2026; registration is announced for January 2027 (prices not published). The site is in German. Exact venue addresses are not on the official page.",
+ "firstSeen": "2026-12-25",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:18:12.274Z",
+ "history": [],
+ "topic": "it-events",
+ "groups": [
+  "conference",
+  "onsite"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=FOSSGIS-Konferenz+2027&dates=20270309%2F20270314&details=open-source+GIS+and+OpenStreetMap+conference+at+Heidelberg+University%2C+with+an+OSM+Saturday%0AGerman%3B+GIS+%2F+OpenStreetMap+focus%2C+outside+the+stack%3B+registration+opens+Jan+2027%3B+%7E1%2C300+expected+%28900+on+site%29%0ADates%3A+conference+9-12+Mar%2C+OSM-Samstag+13+Mar%0AHours%3A+n%2Fa%0APrice%3A+n%2Fa%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Ffossgis-konferenz.de%2F2027%2F%0AOSM+wiki%3A+https%3A%2F%2Fwiki.openstreetmap.org%2Fwiki%2FFOSSGIS_2027&location=Universit%C3%A4t+Heidelberg+%28audiMAX%29%3B+OSM-Samstag+at+Mathematikon%2C+Heidelberg&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Universit%C3%A4t%20Heidelberg%20(audiMAX)%3B%20OSM-Samstag%20at%20Mathematikon%2C%20Heidelberg",
+ "priceValue": null
+}

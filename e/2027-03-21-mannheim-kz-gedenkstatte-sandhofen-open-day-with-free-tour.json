@@ -1,0 +1,37 @@
+{
+ "id": "2027-03-21-mannheim-kz-gedenkstatte-sandhofen-open-day-with-free-tour",
+ "checked": "2026-12-25",
+ "name": "KZ-Gedenkstätte Sandhofen: open day with free tour",
+ "description": "free memorial open day with guided tour (Sandhofen concentration camp subcamp)",
+ "start": "2027-03-21",
+ "end": "2027-03-21",
+ "hours": "14-17, tour 14:30",
+ "dateNote": "3rd Sunday",
+ "place": "KZ-Gedenkstätte Sandhofen (Gustav-Wiederkehr-Schule)",
+ "address": "Kriegerstraße 28, 68307 Mannheim",
+ "city": "Mannheim",
+ "price": "free",
+ "size": "small",
+ "status": "ok",
+ "link": "https://www.marchivum.de/de/kalender-z",
+ "source": "official",
+ "tags": [
+  "museum",
+  "free-entry",
+  "guided-tour",
+  "heritage"
+ ],
+ "details": "The memorial of the former Sandhofen subcamp of the Natzweiler concentration camp, run by the MARCHIVUM, is open on the third Sunday of each month from 14 to 17 with a free guided tour at 14:30; entry and tour are free. On 21 February a lecture on the Polish artist and Sandhofen survivor Mieczysław Wiśniewski follows at 17:00.\n\nThe recurring dates are calculated from the MARCHIVUM calendar rule; the page does not list each date separately.",
+ "firstSeen": "2026-12-25",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:19:07.588Z",
+ "history": [],
+ "topic": "local-events",
+ "groups": [
+  "castle",
+  "museum"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=KZ-Gedenkst%C3%A4tte+Sandhofen%3A+open+day+with+free+tour&dates=20270321T143000%2F20270321T163000&details=free+memorial+open+day+with+guided+tour+%28Sandhofen+concentration+camp+subcamp%29%0ADates%3A+3rd+Sunday%0AHours%3A+14-17%2C+tour+14%3A30%0APrice%3A+free%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fwww.marchivum.de%2Fde%2Fkalender-z&location=KZ-Gedenkst%C3%A4tte+Sandhofen+%28Gustav-Wiederkehr-Schule%29%2C+Kriegerstra%C3%9Fe+28%2C+68307+Mannheim&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Kriegerstra%C3%9Fe%2028%2C%2068307%20Mannheim",
+ "priceValue": 0
+}

@@ -1,0 +1,36 @@
+{
+ "id": "2027-03-13-heidelberg-heidelberger-fruhling-2027",
+ "checked": "2026-12-25",
+ "name": "Heidelberger Frühling 2027",
+ "description": "classical music festival with 99 concerts at 16 venues, opening with Widmann, Levit, Hagen",
+ "start": "2027-03-13",
+ "end": "2027-04-17",
+ "hours": "concerts mostly evenings (programme online)",
+ "place": "Konzerthaus Stadthalle and venues across Heidelberg",
+ "address": "Neckarstaden 24, 69117 Heidelberg",
+ "city": "Heidelberg",
+ "price": "from 17.50 EUR (under-30 ticket 8 EUR)",
+ "size": "big",
+ "status": "ok",
+ "link": "https://www.heidelberger-fruehling.de/",
+ "source": "official",
+ "tags": [
+  "classical",
+  "chamber",
+  "orchestra",
+  "music-festival"
+ ],
+ "details": "The 30th Heidelberger Frühling music festival runs from 13 March to 17 April 2027 under the motto \"Klang der Zeit\" with 99 concerts at 16 venues: international orchestras (Geneva Camerata, Camerata Salzburg, Chineke! Orchestra), soloists such as Igor Levit, Julia Fischer, Lisa Batiashvili and Nicolas Altstaedt, young talents and new concert formats.\n\nThe opening concert is on 13 March in the Wolfgang-Marguerre-Saal. Under-30s pay 8 EUR; mvp.de shows prices from 17.50 to 34 EUR for the March concerts.",
+ "firstSeen": "2026-12-25",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:19:07.588Z",
+ "history": [],
+ "topic": "local-events",
+ "groups": [
+  "classical",
+  "musicfest"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Heidelberger+Fr%C3%BChling+2027&dates=20270313%2F20270418&details=classical+music+festival+with+99+concerts+at+16+venues%2C+opening+with+Widmann%2C+Levit%2C+Hagen%0AHours%3A+concerts+mostly+evenings+%28programme+online%29%0APrice%3A+from+17.50+EUR+%28under-30+ticket+8+EUR%29%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fwww.heidelberger-fruehling.de%2F&location=Konzerthaus+Stadthalle+and+venues+across+Heidelberg%2C+Neckarstaden+24%2C+69117+Heidelberg&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Neckarstaden%2024%2C%2069117%20Heidelberg",
+ "priceValue": 17.5
+}

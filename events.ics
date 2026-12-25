@@ -549,7 +549,7 @@ CATEGORIES:christmas-market,castle
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-27-hockenheim-dmv-1-000-km-hockenheim@events-search
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:DMV 1.000 km Hockenheim
@@ -963,14 +963,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-23-heidelberg-original-street-food-festival-heidelberg@events-
  search
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270426
 SUMMARY:Original Street Food Festival Heidelberg (no dates yet)
 DESCRIPTION:touring food truck festival ('Das Original')\nDates: 2027 not 
- announced; 2026: 24-26 Apr\nHours: 2026: Fri 16-22\, Sat 12-22\, Sun 12-2
- 0\nPrice: 2026: 4.90 EUR (presale 4 EUR)\, under 12 free\nStatus: no date
- s yet (official)\nhttps://www.street-food-festival.de/heidelberg
+ announced (checked 25 Dec 2026; the tour site lists 2026 only); 2026: 24-
+ 26 Apr\nHours: 2026: Fri 16-22\, Sat 12-22\, Sun 12-20\nPrice: 2026: 4.90
+  EUR (presale 4 EUR)\, under 12 free\nStatus: no dates yet (official)\nht
+ tps://www.street-food-festival.de/heidelberg
 LOCATION:Messplatz\, Kirchheimer Weg 69\, 69124 Heidelberg
 URL:https://www.street-food-festival.de/heidelberg
 CATEGORIES:street-food,food-festival
@@ -978,14 +979,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-11-heidelberg-june-street-food-music-festival-heidelberg-june@
  events-search
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270614
 SUMMARY:Street Food & Music Festival Heidelberg (June) (no dates yet)
 DESCRIPTION:food truck festival with DJs\, free entry\nDates: 2027 not ann
- ounced; 2026: 12-14 Jun\nHours: 2026: Fri 16-22\, Sat 12-22\, Sun 12-18\n
- Price: free\nStatus: no dates yet (official)\nhttps://www.street-food-mus
- ic.de/
+ ounced (checked 25 Dec 2026; the tour site lists 2026 only); 2026: 12-14 
+ Jun\nHours: 2026: Fri 16-22\, Sat 12-22\, Sun 12-18\nPrice: free\nStatus:
+  no dates yet (official)\nhttps://www.street-food-music.de/
 LOCATION:Messplatz\, Kirchheimer Weg 69\, 69124 Heidelberg
 URL:https://www.street-food-music.de/
 CATEGORIES:street-food,food-festival
@@ -993,28 +994,28 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-20-heidelberg-august-street-food-music-festival-heidelberg-aug
  ust@events-search
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270820
 DTEND;VALUE=DATE:20270823
 SUMMARY:Street Food & Music Festival Heidelberg (August) (no dates yet)
 DESCRIPTION:food truck festival with DJs\, free entry\nDates: 2027 not ann
- ounced; 2026: 21-23 Aug\nHours: 2026: Fri 16-22\, Sat 12-22\, Sun 12-18\n
- Price: free\nStatus: no dates yet (official)\nhttps://www.street-food-mus
- ic.de/
+ ounced (checked 25 Dec 2026; the tour site lists 2026 only); 2026: 21-23 
+ Aug\nHours: 2026: Fri 16-22\, Sat 12-22\, Sun 12-18\nPrice: free\nStatus:
+  no dates yet (official)\nhttps://www.street-food-music.de/
 LOCATION:Messplatz\, Kirchheimer Weg 69\, 69124 Heidelberg
 URL:https://www.street-food-music.de/
 CATEGORIES:street-food,food-festival
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-16-worms-street-food-music-festival-worms@events-search
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270419
 SUMMARY:Street Food & Music Festival Worms (no dates yet)
 DESCRIPTION:food truck festival with DJs\, free entry\nDates: 2027 not ann
- ounced; 2026: 17-19 Apr\nHours: 2026: Fri 16-22\, Sat 12-22\, Sun 12-18\n
- Price: free\nStatus: no dates yet (official)\nhttps://www.street-food-mus
- ic.de/
+ ounced (checked 25 Dec 2026; the tour site lists 2026 only); 2026: 17-19 
+ Apr\nHours: 2026: Fri 16-22\, Sat 12-22\, Sun 12-18\nPrice: free\nStatus:
+  no dates yet (official)\nhttps://www.street-food-music.de/
 LOCATION:Festplatz\, Worms
 URL:https://www.street-food-music.de/
 CATEGORIES:street-food,food-festival
@@ -1022,28 +1023,28 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-07-germersheim-street-food-music-festival-germersheim@events-s
  earch
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270507
 DTEND;VALUE=DATE:20270510
 SUMMARY:Street Food & Music Festival Germersheim (no dates yet)
 DESCRIPTION:food truck festival with DJs\, free entry\nDates: 2027 not ann
- ounced; 2026: 8-10 May\nHours: 2026: Fri 16-22\, Sat 12-22\, Sun 12-18\nP
- rice: free\nStatus: no dates yet (official)\nhttps://www.street-food-musi
- c.de/
+ ounced (checked 25 Dec 2026; the tour site lists 2026 only); 2026: 8-10 M
+ ay\nHours: 2026: Fri 16-22\, Sat 12-22\, Sun 12-18\nPrice: free\nStatus: 
+ no dates yet (official)\nhttps://www.street-food-music.de/
 LOCATION:Paradeplatz\, Germersheim
 URL:https://www.street-food-music.de/
 CATEGORIES:street-food,food-festival
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-08-06-sinsheim-street-food-music-festival-sinsheim@events-search
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270806
 DTEND;VALUE=DATE:20270809
 SUMMARY:Street Food & Music Festival Sinsheim (no dates yet)
 DESCRIPTION:food truck festival with DJs\, free entry\nDates: 2027 not ann
- ounced; 2026: 7-9 Aug\nHours: 2026: Fri 16-22\, Sat 12-22\, Sun 12-18\nPr
- ice: free\nStatus: no dates yet (official)\nhttps://www.street-food-music
- .de/
+ ounced (checked 25 Dec 2026; the tour site lists 2026 only); 2026: 7-9 Au
+ g\nHours: 2026: Fri 16-22\, Sat 12-22\, Sun 12-18\nPrice: free\nStatus: n
+ o dates yet (official)\nhttps://www.street-food-music.de/
 LOCATION:Parkplatz Freibad\, Schwimmbadweg\, 74889 Sinsheim
 URL:https://www.street-food-music.de/
 CATEGORIES:street-food,food-festival
@@ -1335,7 +1336,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-mannheim-alex-im-westerland-die-toten-hosen-die-arzte-tribu
  te@events-search
-DTSTAMP:20261102T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Berlin:20261226T200000
 DTEND;TZID=Europe/Berlin:20261226T220000
 SUMMARY:Alex im Westerland (Die Toten Hosen / Die Ärzte tribute)
@@ -1760,17 +1761,437 @@ CATEGORIES:classical,church-concert,choir,student-concert
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-09-mannheim-ac-id-ac-dc-tribute@events-search
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Berlin:20270109T200000
 DTEND;TZID=Europe/Berlin:20270109T220000
-SUMMARY:AC/ID (AC/DC tribute) (unconfirmed)
+SUMMARY:AC/ID (AC/DC tribute)
 DESCRIPTION:AC/DC tribute show in a small Mannheim rock club\nHours: 20:00
- \nPrice: from 28.70 EUR\nStatus: unconfirmed (mvp.de)\nhttps://www.mvp.de
- /mannheim/veranstaltungen/ac-id-ac-dc-tribute-7er-club-mannheim/
+ \nPrice: from 28.70 EUR\nStatus: ok (official)\nhttps://7er-club.de/show/
+ ac-id-2027-01-09/
 LOCATION:7er Club\, Industriestraße 7\, 68169 Mannheim
-URL:https://www.mvp.de/mannheim/veranstaltungen/ac-id-ac-dc-tribute-7er-cl
- ub-mannheim/
+URL:https://7er-club.de/show/ac-id-2027-01-09/
 CATEGORIES:small-concert,tribute-band,rock
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-heidelberg-bach-weihnachtsoratorium-i-iii-heiliggeistkirche
+ @events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20261226T170000
+DTEND;TZID=Europe/Berlin:20261226T190000
+SUMMARY:Bach: Weihnachtsoratorium I-III\, Heiliggeistkirche
+DESCRIPTION:Christmas Oratorio parts I-III with the Heiliggeist-Kantorei a
+ nd chamber orchestra\nHours: 17:00 (family version 15:30)\nPrice: from 17
+ .60 EUR\nStatus: ok (official)\nhttps://heiliggeist-heidelberg.de/detail/
+ termin/id/1130383-johann-sebastian-bachs-weihnachtsoratorium-bwv-248-teil
+ e-i-iii/?vt=1&cb-id=181597
+LOCATION:Heiliggeistkirche\, Hauptstraße 189\, 69117 Heidelberg
+URL:https://heiliggeist-heidelberg.de/detail/termin/id/1130383-johann-seba
+ stian-bachs-weihnachtsoratorium-bwv-248-teile-i-iii/?vt=1&cb-id=181597
+CATEGORIES:classical,church-concert,oratorio,choir,orchestra
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-01-heidelberg-neujahrskonzert-trompete-und-orgel-heiliggeistki
+ rche@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270101T170000
+DTEND;TZID=Europe/Berlin:20270101T190000
+SUMMARY:Neujahrskonzert: Trompete und Orgel\, Heiliggeistkirche
+DESCRIPTION:New Year concert with trumpeter Robert Vanryne and city organi
+ st Christoph Bornheimer\nHours: 17:00\nPrice: 18 EUR (14 seniors / HD-CAR
+ D\, 10 students)\nStatus: ok (official)\nhttps://heiliggeist-heidelberg.d
+ e/detail/termin/id/1130384-neujahrskonzert/?vt=1&cb-id=181597
+LOCATION:Heiliggeistkirche\, Hauptstraße 189\, 69117 Heidelberg
+URL:https://heiliggeist-heidelberg.de/detail/termin/id/1130384-neujahrskon
+ zert/?vt=1&cb-id=181597
+CATEGORIES:classical,church-concert,organ
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-23-heidelberg-bachchor-heidelberg-lobgesang-2nd-bachchor-conce
+ rt@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270123T190000
+DTEND;TZID=Europe/Berlin:20270123T210000
+SUMMARY:Bachchor Heidelberg: Lobgesang (2nd Bachchor concert)
+DESCRIPTION:Bachchor concert in the Peterskirche\, Hymns of Praise\nHours:
+  19:00 (to about 20:20)\nPrice: from 20.10 EUR\nStatus: ok (official)\nht
+ tps://www.theaterheidelberg.de/en/programm/22456-hymns-of-praise
+LOCATION:Peterskirche\, Plöck 70\, 69117 Heidelberg
+URL:https://www.theaterheidelberg.de/en/programm/22456-hymns-of-praise
+CATEGORIES:classical,church-concert,choir
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-01-heidelberg-neujahrskonzert-samuel-marino-heidelberg@events-
+ search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270101T170000
+DTEND;TZID=Europe/Berlin:20270101T190000
+SUMMARY:Neujahrskonzert Samuel Mariño\, Heidelberg (unconfirmed)
+DESCRIPTION:New Year gala with sopranist Samuel Mariño and orchestra: Ros
+ sini\, Offenbach\, Strauss\nHours: 17:00 (doors 16:30)\nPrice: from 28 EU
+ R\nStatus: unconfirmed (mvp.de)\nhttps://www.mvp.de/heidelberg/veranstalt
+ ungen/neujahrskonzert-samuel-marino-konzerthaus-stadthalle/
+LOCATION:Konzerthaus Stadthalle\, Neckarstaden 24\, 69117 Heidelberg
+URL:https://www.mvp.de/heidelberg/veranstaltungen/neujahrskonzert-samuel-m
+ arino-konzerthaus-stadthalle/
+CATEGORIES:classical,orchestra
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-02-schwetzingen-neujahrskonzert-samuel-marino-schwetzingen@eve
+ nts-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270102T170000
+DTEND;TZID=Europe/Berlin:20270102T190000
+SUMMARY:Neujahrskonzert Samuel Mariño\, Schwetzingen (unconfirmed)
+DESCRIPTION:New Year gala with sopranist Samuel Mariño in the rococo pala
+ ce theatre\nHours: 17:00\nPrice: from 23 EUR\nStatus: unconfirmed (mvp.de
+ )\nhttps://www.mvp.de/ludwigshafen-am-rhein/veranstaltungen/neujahrskonze
+ rt-samuel-marino-rokokotheater-schwetzingen/
+LOCATION:Rokokotheater\, Schloss Schwetzingen\, Schloss-Straße 2\, 68723 
+ Schwetzingen
+URL:https://www.mvp.de/ludwigshafen-am-rhein/veranstaltungen/neujahrskonze
+ rt-samuel-marino-rokokotheater-schwetzingen/
+CATEGORIES:classical,orchestra,heritage
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-01-schwetzingen-festliches-neujahrskonzert-schwetzingen-happy-
+ birthday-josef-strauss@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270101T193000
+DTEND;TZID=Europe/Berlin:20270101T213000
+SUMMARY:Festliches Neujahrskonzert Schwetzingen: Happy Birthday\, Josef St
+ rauss (unconfirmed)
+DESCRIPTION:Strauss waltzes and polkas with the Baden-Baden Philharmonie i
+ n the rococo theatre\nHours: 19:30\nPrice: from 19 EUR\nStatus: unconfirm
+ ed (mvp.de)\nhttps://www.mvp.de/baden-wuerttemberg/veranstaltungen/festli
+ ches-neujahrskonzert-2027-schwetzingen/
+LOCATION:Rokokotheater\, Schloss Schwetzingen\, Schloss-Straße 2\, 68723 
+ Schwetzingen
+URL:https://www.mvp.de/baden-wuerttemberg/veranstaltungen/festliches-neuja
+ hrskonzert-2027-schwetzingen/
+CATEGORIES:classical,orchestra,heritage
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-01-ludwigshafen-neujahrskonzert-der-deutschen-staatsphilharmon
+ ie-ludwigshafen@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270101T150000
+DTEND;TZID=Europe/Berlin:20270101T170000
+SUMMARY:Neujahrskonzert der Deutschen Staatsphilharmonie\, Ludwigshafen
+DESCRIPTION:New Year concert of the Rhineland-Palatinate state philharmoni
+ c\nHours: 15:00\nPrice: from 25 EUR\nStatus: ok (official)\nhttps://www.s
+ taatsphilharmonie.de/de/programm
+LOCATION:Pfalzbau\, Konzertsaal\, Berliner Straße 30\, 67059 Ludwigshafen
+  am Rhein
+URL:https://www.staatsphilharmonie.de/de/programm
+CATEGORIES:classical,orchestra
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-worms-silvesterkonzert-der-staatsphilharmonie-das-wormser@e
+ vents-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20261230T200000
+DTEND;TZID=Europe/Berlin:20261230T220000
+SUMMARY:Silvesterkonzert der Staatsphilharmonie\, Das Wormser
+DESCRIPTION:New Year's Eve concert of the state philharmonic in Worms\nHou
+ rs: 20:00\nPrice: n/a\nStatus: ok (official)\nhttps://www.staatsphilharmo
+ nie.de/de/programm
+LOCATION:Das Wormser\, Rathenaustraße 11\, 67547 Worms
+URL:https://www.staatsphilharmonie.de/de/programm
+CATEGORIES:classical,orchestra
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-neustadt-an-der-weinstrasse-silvesterkonzert-der-staatsphil
+ harmonie-neustadt@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20261229T110000
+DTEND;TZID=Europe/Berlin:20261229T130000
+SUMMARY:Silvesterkonzert der Staatsphilharmonie\, Neustadt
+DESCRIPTION:New Year's Eve concert of the state philharmonic in the Saalba
+ u\, matinee and evening\nHours: 11:00 and 19:30\nPrice: n/a\nStatus: ok (
+ official)\nhttps://www.staatsphilharmonie.de/de/programm
+LOCATION:Saalbau Neustadt\, Mußbachstraße 1\, 67433 Neustadt an der Wein
+ straße
+URL:https://www.staatsphilharmonie.de/de/programm
+CATEGORIES:classical,orchestra
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-10-mannheim-staatsphilharmonie-3-abo-konzert-mannheim-borstlap
+ -and-rachmaninow@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270110T180000
+DTEND;TZID=Europe/Berlin:20270110T200000
+SUMMARY:Staatsphilharmonie: 3. Abo-Konzert Mannheim\, Borstlap and Rachman
+ inow
+DESCRIPTION:symphony concert of the state philharmonic in the Rosengarten 
+ Musensaal\nHours: 18:00\nPrice: from 18 EUR\nStatus: ok (official)\nhttps
+ ://www.staatsphilharmonie.de/de/programm
+LOCATION:Rosengarten\, Musensaal\, Rosengartenplatz 2\, 68161 Mannheim
+URL:https://www.staatsphilharmonie.de/de/programm
+CATEGORIES:classical,orchestra
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-23-mannheim-vivaldi-die-vier-jahreszeiten-barockschloss-mannhe
+ im@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270123T200000
+DTEND;TZID=Europe/Berlin:20270123T220000
+SUMMARY:Vivaldi: Die Vier Jahreszeiten\, Barockschloss Mannheim
+DESCRIPTION:The Four Seasons by candlelit-style ensemble in the palace Kni
+ ghts' Hall\nHours: 20:00\nPrice: from 48.35 EUR\nStatus: ok (official)\nh
+ ttps://www.schloss-mannheim.de/besuchsinformation/fuehrungen-veranstaltun
+ gen
+LOCATION:Rittersaal\, Barockschloss Mannheim\, Bismarckstraße\, 68161 Man
+ nheim
+URL:https://www.schloss-mannheim.de/besuchsinformation/fuehrungen-veransta
+ ltungen
+CATEGORIES:classical,chamber,heritage
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-01-speyer-festliches-neujahrskonzert-dom-zu-speyer@events-sear
+ ch
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270101T160000
+DTEND;TZID=Europe/Berlin:20270101T180000
+SUMMARY:Festliches Neujahrskonzert\, Dom zu Speyer (unconfirmed)
+DESCRIPTION:panflute and organ New Year concert in the Speyer cathedral\nH
+ ours: 16:00 (doors 15:30)\nPrice: from 20 EUR\nStatus: unconfirmed (mvp.d
+ e)\nhttps://www.mvp.de/rheinland-pfalz/veranstaltungen/werke-fuer-panfloe
+ ten-und-orgel-speyer/
+LOCATION:Dom zu Speyer\, Domplatz\, 67346 Speyer
+URL:https://www.mvp.de/rheinland-pfalz/veranstaltungen/werke-fuer-panfloet
+ en-und-orgel-speyer/
+CATEGORIES:classical,church-concert,organ,unesco
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-speyer-silvesterkonzert-ljo-brass-and-organ-gedachtniskirch
+ e-speyer@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20261231T210000
+DTEND;TZID=Europe/Berlin:20261231T230000
+SUMMARY:Silvesterkonzert LJO-Brass and organ\, Gedächtniskirche Speyer (u
+ nconfirmed)
+DESCRIPTION:New Year's Eve brass and organ concert: Bach\, Handel\, Tchaik
+ ovsky Nutcracker\nHours: 21:00 (doors 19:45)\nPrice: from 25 EUR\nStatus:
+  unconfirmed (mvp.de)\nhttps://www.mvp.de/rheinland-pfalz/veranstaltungen
+ /grosses-silvesterkonzert-ljo-brass-robert-sattelberger-speyer/
+LOCATION:Gedächtniskirche\, Bartholomäus-Weltz-Platz 5\, 67346 Speyer
+URL:https://www.mvp.de/rheinland-pfalz/veranstaltungen/grosses-silvesterko
+ nzert-ljo-brass-robert-sattelberger-speyer/
+CATEGORIES:classical,church-concert,organ
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-06-ladenburg-weihnachtsoratorium-kompakt-stadtkirche-ladenburg
+ @events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270106T170000
+DTEND;TZID=Europe/Berlin:20270106T190000
+SUMMARY:Weihnachtsoratorium kompakt\, Stadtkirche Ladenburg (unconfirmed)
+DESCRIPTION:Epiphany concert: Christmas Oratorio excerpts with chamber cho
+ ir and saxophone ensemble\nHours: 17:00 (doors 16:30)\nPrice: from 20 EUR
+ \nStatus: unconfirmed (mvp.de)\nhttps://www.mvp.de/baden-wuerttemberg/ver
+ anstaltungen/weihnachtsoratorium-kompakt-das-meisterwerk-mit-saxophon-ens
+ emble-und-chor-ladenburg/
+LOCATION:Evangelische Stadtkirche\, Kirchenstraße 28\, 68526 Ladenburg
+URL:https://www.mvp.de/baden-wuerttemberg/veranstaltungen/weihnachtsorator
+ ium-kompakt-das-meisterwerk-mit-saxophon-ensemble-und-chor-ladenburg/
+CATEGORIES:classical,church-concert,choir,oratorio
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-28-speyer-the-best-of-black-gospel-joy-to-the-world-speyer@eve
+ nts-search
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:The Best of Black Gospel: Joy to the World\, Speyer (unconfirmed)
+DESCRIPTION:touring gospel choir Christmas concert in the Gedächtniskirch
+ e\nHours: n/a\nPrice: from 39 EUR\nStatus: unconfirmed (mvp.de)\nhttps://
+ www.mvp.de/rheinland-pfalz/veranstaltungen/the-best-of-black-gospel-joy-t
+ o-the-world-tour-gedaechniskirche-speyer/
+LOCATION:Gedächtniskirche\, Bartholomäus-Weltz-Platz 5\, 67346 Speyer
+URL:https://www.mvp.de/rheinland-pfalz/veranstaltungen/the-best-of-black-g
+ ospel-joy-to-the-world-tour-gedaechniskirche-speyer/
+CATEGORIES:gospel,church-concert,choir
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-bruhl-don-kosaken-chor-serge-jaroff-festliches-weihnachtsko
+ nzert-bruhl@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Don Kosaken Chor Serge Jaroff: Festliches Weihnachtskonzert\, Brü
+ hl (unconfirmed)
+DESCRIPTION:Don Cossack choir Christmas concert in the Schutzengelkirche\n
+ Hours: n/a\nPrice: from 28.50 EUR\nStatus: unconfirmed (mvp.de)\nhttps://
+ www.mvp.de/baden-wuerttemberg/veranstaltungen/don-kosaken-chor-serge-jaro
+ ff-festliches-weihnachtskonzert-2026-bruehl/
+LOCATION:Schutzengelkirche\, Brühl (Baden)
+URL:https://www.mvp.de/baden-wuerttemberg/veranstaltungen/don-kosaken-chor
+ -serge-jaroff-festliches-weihnachtskonzert-2026-bruehl/
+CATEGORIES:choir,church-concert,classical
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-17-mannheim-kz-gedenkstatte-sandhofen-open-day-with-free-tour@
+ events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270117T143000
+DTEND;TZID=Europe/Berlin:20270117T163000
+SUMMARY:KZ-Gedenkstätte Sandhofen: open day with free tour
+DESCRIPTION:free memorial open day with guided tour (Sandhofen concentrati
+ on camp subcamp)\nDates: 3rd Sunday\nHours: 14-17\, tour 14:30\nPrice: fr
+ ee\nStatus: ok (official)\nhttps://www.marchivum.de/de/kalender-z
+LOCATION:KZ-Gedenkstätte Sandhofen (Gustav-Wiederkehr-Schule)\, Kriegerst
+ raße 28\, 68307 Mannheim
+URL:https://www.marchivum.de/de/kalender-z
+CATEGORIES:museum,free-entry,guided-tour,heritage
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-21-mannheim-kz-gedenkstatte-sandhofen-open-day-with-free-tour@
+ events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270221T143000
+DTEND;TZID=Europe/Berlin:20270221T163000
+SUMMARY:KZ-Gedenkstätte Sandhofen: open day with free tour
+DESCRIPTION:free memorial open day with guided tour (Sandhofen concentrati
+ on camp subcamp)\nDates: 3rd Sunday\, 17:00 lecture on Mieczysław Wiśni
+ ewski\nHours: 14-17\, tour 14:30\nPrice: free\nStatus: ok (official)\nhtt
+ ps://www.marchivum.de/de/kalender-z
+LOCATION:KZ-Gedenkstätte Sandhofen (Gustav-Wiederkehr-Schule)\, Kriegerst
+ raße 28\, 68307 Mannheim
+URL:https://www.marchivum.de/de/kalender-z
+CATEGORIES:museum,free-entry,guided-tour,heritage
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-21-mannheim-kz-gedenkstatte-sandhofen-open-day-with-free-tour@
+ events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270321T143000
+DTEND;TZID=Europe/Berlin:20270321T163000
+SUMMARY:KZ-Gedenkstätte Sandhofen: open day with free tour
+DESCRIPTION:free memorial open day with guided tour (Sandhofen concentrati
+ on camp subcamp)\nDates: 3rd Sunday\nHours: 14-17\, tour 14:30\nPrice: fr
+ ee\nStatus: ok (official)\nhttps://www.marchivum.de/de/kalender-z
+LOCATION:KZ-Gedenkstätte Sandhofen (Gustav-Wiederkehr-Schule)\, Kriegerst
+ raße 28\, 68307 Mannheim
+URL:https://www.marchivum.de/de/kalender-z
+CATEGORIES:museum,free-entry,guided-tour,heritage
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-07-mannheim-house-of-maemories-free-tour@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270307T140000
+DTEND;TZID=Europe/Berlin:20270307T160000
+SUMMARY:House of MAEMORIES: free tour
+DESCRIPTION:free guided tour in the Franklin district history house\nHours
+ : 14:00\nPrice: free tour\nStatus: ok (official)\nhttps://www.marchivum.d
+ e/de/kalender-z
+LOCATION:House of MAEMORIES\, Abraham-Lincoln-Allee 5\, 68309 Mannheim
+URL:https://www.marchivum.de/de/kalender-z
+CATEGORIES:museum,free-entry,guided-tour
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-06-mannheim-kunsthalle-mannheim-mvv-kunstabend@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Kunsthalle Mannheim: MVV Kunstabend (unconfirmed)
+DESCRIPTION:free evening entry to the art museum on the first Wednesday of
+  the month\nDates: first Wednesday of the month\nHours: 18-22\nPrice: fre
+ e\nStatus: unconfirmed (kuma.art (rule)\, press)\nhttps://www.kuma.art/de
+ /ihr-besuch-der-kunsthalle-mannheim/unsere-oeffnungszeiten
+LOCATION:Kunsthalle Mannheim\, Friedrichsplatz 4\, 68165 Mannheim
+URL:https://www.kuma.art/de/ihr-besuch-der-kunsthalle-mannheim/unsere-oeff
+ nungszeiten
+CATEGORIES:museum,free-entry,exhibition
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-03-mannheim-kunsthalle-mannheim-mvv-kunstabend@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Kunsthalle Mannheim: MVV Kunstabend (unconfirmed)
+DESCRIPTION:free evening entry to the art museum on the first Wednesday of
+  the month\nDates: first Wednesday of the month\nHours: 18-22\nPrice: fre
+ e\nStatus: unconfirmed (kuma.art (rule)\, press)\nhttps://www.kuma.art/de
+ /ihr-besuch-der-kunsthalle-mannheim/unsere-oeffnungszeiten
+LOCATION:Kunsthalle Mannheim\, Friedrichsplatz 4\, 68165 Mannheim
+URL:https://www.kuma.art/de/ihr-besuch-der-kunsthalle-mannheim/unsere-oeff
+ nungszeiten
+CATEGORIES:museum,free-entry,exhibition
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-03-mannheim-kunsthalle-mannheim-mvv-kunstabend@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Kunsthalle Mannheim: MVV Kunstabend (unconfirmed)
+DESCRIPTION:free evening entry to the art museum on the first Wednesday of
+  the month\nDates: first Wednesday of the month\nHours: 18-22\nPrice: fre
+ e\nStatus: unconfirmed (kuma.art (rule)\, press)\nhttps://www.kuma.art/de
+ /ihr-besuch-der-kunsthalle-mannheim/unsere-oeffnungszeiten
+LOCATION:Kunsthalle Mannheim\, Friedrichsplatz 4\, 68165 Mannheim
+URL:https://www.kuma.art/de/ihr-besuch-der-kunsthalle-mannheim/unsere-oeff
+ nungszeiten
+CATEGORIES:museum,free-entry,exhibition
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-09-heidelberg-heidelberger-fastnachtsumzug-2027@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270209T141100
+DTEND;TZID=Europe/Berlin:20270209T161100
+SUMMARY:Heidelberger Fastnachtsumzug 2027 (no dates yet)
+DESCRIPTION:traditional Shrove Tuesday parade through the old town and Ber
+ gheim\nDates: 2027 date not announced; Shrove Tuesday 9 Feb\nHours: 2026:
+  parade from 14:11\nPrice: free\nStatus: no dates yet (official)\nhttps:/
+ /www.heidelberg.de/hd/HD/Leben/Veranstaltungen+_+Festivals.html
+LOCATION:Altstadt / Bergheim\, Heidelberg
+URL:https://www.heidelberg.de/hd/HD/Leben/Veranstaltungen+_+Festivals.html
+CATEGORIES:carnival,city-festival
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-07-mannheim-fasnachtsumzug-mannheim-ludwigshafen-2027@events-s
+ earch
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270207T131100
+DTEND;TZID=Europe/Berlin:20270207T151100
+SUMMARY:Fasnachtsumzug Mannheim-Ludwigshafen 2027 (no dates yet)
+DESCRIPTION:joint Mannheim-Ludwigshafen carnival parade\, hosted in turns 
+ by the two cities\nDates: 2027 date and host city not announced; 2026: Su
+ n 15 Feb in Ludwigshafen\nHours: 2026: from about 13:11\nPrice: free\nSta
+ tus: no dates yet (festivalsindeutschland.de)\nhttps://www.festivalsindeu
+ tschland.de/festival/71-fasnachtsumzug-ludwigshafen
+LOCATION:city centre (host city rotates)\, Mannheim
+URL:https://www.festivalsindeutschland.de/festival/71-fasnachtsumzug-ludwi
+ gshafen
+CATEGORIES:carnival,city-festival
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-06-mannheim-tage-des-lichts-2027-martin-kohlstedt-live-christu
+ skirche@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Tage des Lichts 2027: Martin Kohlstedt live\, Christuskirche (unco
+ nfirmed)
+DESCRIPTION:concert in the light-art and music series at the Christuskirch
+ e\nHours: n/a\nPrice: from 50.50 EUR\nStatus: unconfirmed (mvp.de)\nhttps
+ ://www.mvp.de/mannheim/veranstaltungen/feste-festivals-maerkte/
+LOCATION:Christuskirche\, Friedrichsplatz 1\, 68165 Mannheim
+URL:https://www.mvp.de/mannheim/veranstaltungen/feste-festivals-maerkte/
+CATEGORIES:classical,church-concert,exhibition
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-05-mannheim-the-king-s-singers-christuskirche-mannheim@events-
+ search
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:The King's Singers\, Christuskirche Mannheim (unconfirmed)
+DESCRIPTION:the British a cappella vocal ensemble in the Art Nouveau churc
+ h\nHours: n/a\nPrice: from 23.50 EUR\nStatus: unconfirmed (mvp.de)\nhttps
+ ://www.mvp.de/mannheim/veranstaltungen/klassik-kirchen-musik/
+LOCATION:Christuskirche\, Friedrichsplatz 1\, 68165 Mannheim
+URL:https://www.mvp.de/mannheim/veranstaltungen/klassik-kirchen-musik/
+CATEGORIES:classical,church-concert,choir
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-10-mannheim-shakra-just-live-loud-tour-2026@events-search
@@ -1902,7 +2323,7 @@ CATEGORIES:metal,doom
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-mannheim-christmas-metal-bash-2026@events-search
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Berlin:20261229T193000
 DTEND;TZID=Europe/Berlin:20261229T213000
 SUMMARY:Christmas Metal Bash 2026
@@ -2044,20 +2465,20 @@ CATEGORIES:punk,ska
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-mannheim-x-mas-rocks-2026-tribute-festival@events-search
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Berlin:20261230T193000
 DTEND;TZID=Europe/Berlin:20261230T213000
-SUMMARY:X-MAS Rocks! 2026: Tribute Festival
+SUMMARY:X-MAS Rocks! 2026: Tribute Festival (sold out)
 DESCRIPTION:Ozzy Osbourne\, Twisted Sister and Judas Priest tribute bands\
- nHours: doors 18:30\, start 19:30\nPrice: from 30.90 EUR\nStatus: ok (off
- icial)\nhttps://7er-club.de/show/x-mas-rocks-2026/
+ nHours: doors 18:30\, start 19:30\nPrice: from 30.90 EUR\nStatus: sold ou
+ t (official)\nhttps://7er-club.de/show/x-mas-rocks-2026/
 LOCATION:7er Club\, Industriestraße 7\, 68169 Mannheim
 URL:https://7er-club.de/show/x-mas-rocks-2026/
 CATEGORIES:metal,hard-rock,tribute-band,small-concert
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-02-heidelberg-evil-new-year-festival-2027@events-search
-DTSTAMP:20261104T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Berlin:20270102T150000
 DTEND;TZID=Europe/Berlin:20270102T170000
 SUMMARY:Evil New Year Festival 2027
@@ -2070,7 +2491,7 @@ CATEGORIES:metal
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-22-mannheim-bad-company-legacy-tour-2027@events-search
-DTSTAMP:20261104T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Berlin:20270122T200000
 DTEND;TZID=Europe/Berlin:20270122T220000
 SUMMARY:Bad Company: Legacy Tour 2027
@@ -2085,7 +2506,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-29-mannheim-grave-digger-legends-never-die-tour-27@events-sear
  ch
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Berlin:20270129T190000
 DTEND;TZID=Europe/Berlin:20270129T210000
 SUMMARY:Grave Digger: Legends Never Die Tour '27
@@ -2099,7 +2520,7 @@ CATEGORIES:metal
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-20-mannheim-electric-callboy-tanzneid-world-tour@events-search
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Berlin:20270220T190000
 DTEND;TZID=Europe/Berlin:20270220T210000
 SUMMARY:Electric Callboy: Tanzneid World Tour
@@ -2112,7 +2533,7 @@ CATEGORIES:metalcore,metal,electronic
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-26-mannheim-sabaton-the-legendary-tour-part-2@events-search
-DTSTAMP:20261104T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270427
 SUMMARY:Sabaton: The Legendary Tour Part 2
@@ -2327,7 +2748,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-30-ludwigshafen-zweites-krautrockfestival-ludwigshafen@events-
  search
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Berlin:20270130T160000
 DTEND;TZID=Europe/Berlin:20270130T180000
 SUMMARY:Zweites Krautrockfestival Ludwigshafen
@@ -2376,13 +2797,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-28-weinheim-pfalzrock-fine-r-i-p-dawedda-powermaker@events-sea
  rch
-DTSTAMP:20261130T000000Z
-DTSTART;TZID=Europe/Berlin:20261228T200000
-DTEND;TZID=Europe/Berlin:20261228T220000
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20261228T193000
+DTEND;TZID=Europe/Berlin:20261228T213000
 SUMMARY:Pfalzrock: Fine R.I.P.\, Dawedda\, Powermaker
 DESCRIPTION:regional rock night with three Palatinate / Ladenburg bands\nl
- ocal bands between Christmas and New Year\nHours: doors 19:00\, start 20:
- 00\nPrice: 24 EUR (box office)\nStatus: ok (official)\nhttps://cafecentra
+ ocal bands between Christmas and New Year\nHours: doors 18:30\, start 19:
+ 30\nPrice: 24 EUR (box office)\nStatus: ok (official)\nhttps://cafecentra
  l.de/konzert/fine-r-i-p/
 LOCATION:Café Central\, Bahnhofstraße 19\, 69469 Weinheim
 URL:https://cafecentral.de/konzert/fine-r-i-p/
@@ -2391,7 +2812,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-09-bensheim-john-diva-the-rockets-of-love-your-favorite-drug@e
  vents-search
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Berlin:20270109T200000
 DTEND;TZID=Europe/Berlin:20270109T220000
 SUMMARY:John Diva & The Rockets of Love: Your Favorite Drug
@@ -2405,7 +2826,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-30-morlenbach-the-great-sea-blasphemous-rites-over-weiher@even
  ts-search
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Berlin:20270130T191500
 DTEND;TZID=Europe/Berlin:20270130T211500
 SUMMARY:The Great Sea: Blasphemous Rites Over Weiher
@@ -2422,7 +2843,7 @@ CATEGORIES:metal,black-metal,small-concert
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-05-bensheim-rodgau-monotones@events-search
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Berlin:20270205T200000
 DTEND;TZID=Europe/Berlin:20270205T220000
 SUMMARY:Rodgau Monotones
@@ -2480,7 +2901,7 @@ CATEGORIES:metal,metalcore,small-concert
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-16-weinheim-bammsbach@events-search
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Berlin:20270116T200000
 DTEND;TZID=Europe/Berlin:20270116T220000
 SUMMARY:BÄMMsbach
@@ -2494,28 +2915,28 @@ CATEGORIES:rock,ska,small-concert
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-23-frankenthal-crystal-ball@events-search
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Berlin:20270123T200000
 DTEND;TZID=Europe/Berlin:20270123T220000
 SUMMARY:Crystal Ball
 DESCRIPTION:Swiss melodic metal band with a new line-up and new album\nsup
- port: Rose'n\nHours: doors 19:00\, start 20:00\nPrice: 25 EUR presale (28
-  EUR box office)\nStatus: ok (official)\nhttps://www.kuz-gleis4.de/crysta
- l-ball-2027-01-23/
+ port: Celesta\nHours: doors 19:00\, start 20:00\nPrice: 25 EUR presale (2
+ 8 EUR box office)\nStatus: ok (official)\nhttps://www.kuz-gleis4.de/cryst
+ al-ball-2027-01-23/
 LOCATION:GLEIS4\, Eisenbahnstraße 82\, 67227 Frankenthal
 URL:https://www.kuz-gleis4.de/crystal-ball-2027-01-23/
 CATEGORIES:metal,hard-rock,power-metal,small-concert
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-05-weinheim-ahead-to-the-sea@events-search
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Berlin:20270205T200000
 DTEND;TZID=Europe/Berlin:20270205T220000
 SUMMARY:Ahead to the Sea
 DESCRIPTION:Freiburg folk punk band\, seven piece with fiddle and accordio
- n\nwith the singer of Across the Border\nHours: doors 19:00\, start 20:00
- \nPrice: n/a\nStatus: ok (official)\nhttps://cafecentral.de/konzert/ahead
- -to-the-sea/
+ n\nwith the singer of Across the Border; support: Cup of Colcannon\nHours
+ : doors 19:00\, start 20:00\nPrice: n/a\nStatus: ok (official)\nhttps://c
+ afecentral.de/konzert/ahead-to-the-sea/
 LOCATION:Café Central\, Bahnhofstraße 19\, 69469 Weinheim
 URL:https://cafecentral.de/konzert/ahead-to-the-sea/
 CATEGORIES:punk,celtic-punk,small-concert
@@ -2536,7 +2957,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-27-morlenbach-turmion-katilot-resodance-tour-2027@events-searc
  h
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Berlin:20270227T200000
 DTEND;TZID=Europe/Berlin:20270227T220000
 SUMMARY:Turmion Kätilöt: Resodance Tour 2027
@@ -2552,7 +2973,7 @@ CATEGORIES:metal,industrial
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-20-weinheim-4-promille@events-search
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Berlin:20270220T200000
 DTEND;TZID=Europe/Berlin:20270220T220000
 SUMMARY:4 Promille
@@ -2582,7 +3003,7 @@ CATEGORIES:industrial
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-27-ludwigshafen-raise-your-head-festival@events-search
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Berlin:20270227T190000
 DTEND;TZID=Europe/Berlin:20270227T210000
 SUMMARY:Raise Your Head Festival (unconfirmed)
@@ -2595,6 +3016,334 @@ LOCATION:Kulturzentrum dasHaus\, Bahnhofstraße 30\, 67059 Ludwigshafen am
 URL:https://www.mvp.de/rheinland-pfalz/veranstaltungen/raise-your-head-fes
  tival-kulturzentrum-dashaus-ludwigshafen/
 CATEGORIES:metal,hard-rock,festival
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-18-mannheim-unheilig-liebe-glaube-monster-tour-2026-27@events-
+ search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270218T191500
+DTEND;TZID=Europe/Berlin:20270218T211500
+SUMMARY:Unheilig: Liebe\, Glaube\, Monster Tour 2026/27
+DESCRIPTION:German rock band Unheilig\, comeback arena show of the Liebe\,
+  Glaube\, Monster tour\nliked band; support: Alexander Eder (Eventim titl
+ e); start and price from mvp.de\nHours: start 19:15\nPrice: from 81.25 EU
+ R\nStatus: ok (official)\nhttps://www.unheilig.com/
+LOCATION:SAP Arena\, An der Arena 1\, 68163 Mannheim
+URL:https://www.unheilig.com/
+CATEGORIES:rock,german-rock,arena
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-05-bensheim-stahlmann-metamorphose-tour-2027@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270305T200000
+DTEND;TZID=Europe/Berlin:20270305T220000
+SUMMARY:Stahlmann: Metamorphose Tour 2027
+DESCRIPTION:German industrial metal band Stahlmann on a tour through its h
+ istory\nliked band; special guest tba (mvp.de)\nHours: doors 19:00\, star
+ t 20:00\nPrice: 35 EUR (box office 40 EUR)\nStatus: ok (official)\nhttps:
+ //www.rex-ticketshop.de/tickets/index.php?id=1522
+LOCATION:Musiktheater Rex\, Fabrikstraße 10\, 64625 Bensheim
+URL:https://www.rex-ticketshop.de/tickets/index.php?id=1522
+CATEGORIES:metal,industrial,neue-deutsche-haerte,small-concert
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-14-mannheim-the-rasmus-weirdo-tour@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270214T200000
+DTEND;TZID=Europe/Berlin:20270214T220000
+SUMMARY:The Rasmus: Weirdo Tour
+DESCRIPTION:Finnish rock band The Rasmus\, one of five German shows in 202
+ 7\nsupport: ATLAS\, opener: WOLFRAM; price from mvp.de\nHours: doors 19:0
+ 0\, start 20:00\nPrice: from 42.30 EUR\nStatus: ok (official)\nhttps://al
+ tefeuerwache.com/programm/termin/2027/februar/14/the-rasmus/
+LOCATION:Alte Feuerwache\, Brückenstraße 2\, 68167 Mannheim
+URL:https://altefeuerwache.com/programm/termin/2027/februar/14/the-rasmus/
+CATEGORIES:rock,alternative-rock
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-23-bensheim-thundermother-mothers-of-thunder-tour-2027@events-
+ search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270223T200000
+DTEND;TZID=Europe/Berlin:20270223T220000
+SUMMARY:Thundermother: Mothers of Thunder Tour 2027
+DESCRIPTION:Swedish hard rock band Thundermother on tour for its seventh a
+ lbum; support Bonafide\nsupport: Bonafide\nHours: doors 19:00\, start 20:
+ 00\nPrice: 41 EUR (box office 45 EUR)\nStatus: ok (official)\nhttps://www
+ .rex-ticketshop.de/tickets/index.php?id=1511
+LOCATION:Musiktheater Rex\, Fabrikstraße 10\, 64625 Bensheim
+URL:https://www.rex-ticketshop.de/tickets/index.php?id=1511
+CATEGORIES:hard-rock,rock,small-concert
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-24-heidelberg-h-blockx-fillin-the-blank-tour-part-2@events-sea
+ rch
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270224T200000
+DTEND;TZID=Europe/Berlin:20270224T220000
+SUMMARY:H-Blockx: Fillin_The_Blank Tour Part 2
+DESCRIPTION:German crossover / alternative rock band from Münster\, secon
+ d leg of its album tour\npromoter Delta Konzerte; no support listed\nHour
+ s: doors 19:00\, start 20:00\nPrice: 51.75 EUR\nStatus: ok (official)\nht
+ tps://www.halle02.de/programm/h-blockx/
+LOCATION:halle02\, Zollhofgarten 2\, 69115 Heidelberg
+URL:https://www.halle02.de/programm/h-blockx/
+CATEGORIES:alternative-rock,crossover,rock
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-19-heidelberg-heidelberg-deathfest-x@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270321
+SUMMARY:Heidelberg Deathfest X
+DESCRIPTION:Two-day death metal festival\, 10th edition: Grave\, Asphyx\, 
+ Gorerotted\, God Dethroned and 19 more\n23 bands announced; day tickets f
+ rom 52.50 EUR (Fri) / 62.50 EUR (Sat) per mvp.de\nHours: Fri doors 16:30\
+ , start 17:15; Sat doors 14:00\, start 14:35\nPrice: from 99.99 EUR (week
+ end)\nStatus: ok (official)\nhttps://www.newevilmusic.de/heidelberg-death
+ fest-2027/
+LOCATION:halle02\, Zollhofgarten 2\, 69115 Heidelberg
+URL:https://www.newevilmusic.de/heidelberg-deathfest-2027/
+CATEGORIES:death-metal,metal,festival
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-25-mannheim-luicidal-og-members-of-suicidal-tendencies@events-
+ search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270325T200000
+DTEND;TZID=Europe/Berlin:20270325T220000
+SUMMARY:Luicidal (OG members of Suicidal Tendencies)
+DESCRIPTION:Original Suicidal Tendencies members play early punk\, hardcor
+ e and metal material\nguests tba (mvp.de names Hookline); price from mvp.
+ de\nHours: doors 19:00\, start 20:00\nPrice: from 25 EUR\nStatus: ok (off
+ icial)\nhttps://7er-club.de/show/luicidal-2027/
+LOCATION:7er Club\, Industriestraße 7\, 68169 Mannheim
+URL:https://7er-club.de/show/luicidal-2027/
+CATEGORIES:punk,hardcore,crossover,small-concert
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-07-mannheim-tygers-of-pan-tang-live-2027@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270307T190000
+DTEND;TZID=Europe/Berlin:20270307T210000
+SUMMARY:Tygers of Pan Tang: Live 2027
+DESCRIPTION:NWOBHM veterans Tygers of Pan Tang\, no support listed\nprice 
+ from mvp.de\nHours: doors 18:00\, start 19:00\nPrice: from 33.10 EUR\nSta
+ tus: ok (official)\nhttps://7er-club.de/show/tygers-of-pan-tang-2027-03-0
+ 7/
+LOCATION:7er Club\, Industriestraße 7\, 68169 Mannheim
+URL:https://7er-club.de/show/tygers-of-pan-tang-2027-03-07/
+CATEGORIES:heavy-metal,nwobhm,metal,small-concert
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-08-weinheim-rummelsnuff-asbach@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270108T200000
+DTEND;TZID=Europe/Berlin:20270108T220000
+SUMMARY:Rummelsnuff & Asbach
+DESCRIPTION:electro-punk "Schunkelpogo" harbour-tavern night with Rummelsn
+ uff and Asbach\npage text says 9 Jan\, header and programme say Fri 8 Jan
+ \nHours: doors 19:00\, start 20:00\nPrice: 25 EUR (box office)\nStatus: o
+ k (official)\nhttps://cafecentral.de/konzert/rummelsnuff/
+LOCATION:Café Central\, Bahnhofstraße 19\, 69469 Weinheim
+URL:https://cafecentral.de/konzert/rummelsnuff/
+CATEGORIES:punk,electro-punk,small-concert
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-19-weinheim-ariel-posen-bannatyne-tour@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270219T200000
+DTEND;TZID=Europe/Berlin:20270219T220000
+SUMMARY:Ariel Posen: Bannatyne Tour
+DESCRIPTION:Canadian rock singer-guitarist Ariel Posen on his UK / Europe 
+ tour; support Wendlo\nsupport: Wendlo; tickets via Eventim\nHours: doors 
+ 19:00\, start 20:00\nPrice: n/a\nStatus: ok (official)\nhttps://cafecentr
+ al.de/konzert/ariel-posen/
+LOCATION:Café Central\, Bahnhofstraße 19\, 69469 Weinheim
+URL:https://cafecentral.de/konzert/ariel-posen/
+CATEGORIES:rock,small-concert
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-22-weinheim-support-your-local-scene@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270122T190000
+DTEND;TZID=Europe/Berlin:20270122T210000
+SUMMARY:Support Your Local Scene
+DESCRIPTION:free night with five local bands\, headliner Killers\ngenre no
+ t stated on the page\nHours: doors 18:30\, start 19:00\nPrice: free\nStat
+ us: ok (official)\nhttps://cafecentral.de/konzert/support-your-local-scen
+ e/
+LOCATION:Café Central\, Bahnhofstraße 19\, 69469 Weinheim
+URL:https://cafecentral.de/konzert/support-your-local-scene/
+CATEGORIES:local-bands,small-concert
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-05-weinheim-guana-batz@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270305T200000
+DTEND;TZID=Europe/Berlin:20270305T220000
+SUMMARY:Guana Batz
+DESCRIPTION:psychobilly veterans from London\, active since 1982\ntickets 
+ via LoveYourArtist\nHours: doors 19:00\, start 20:00\nPrice: n/a\nStatus:
+  ok (official)\nhttps://cafecentral.de/konzert/guana-batz/
+LOCATION:Café Central\, Bahnhofstraße 19\, 69469 Weinheim
+URL:https://cafecentral.de/konzert/guana-batz/
+CATEGORIES:psychobilly,punk,small-concert
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-06-weinheim-riskee-the-ridicule@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270306T200000
+DTEND;TZID=Europe/Berlin:20270306T220000
+SUMMARY:Riskee & the Ridicule
+DESCRIPTION:punk band\, Café Central club show\ngenre per the page: punk\
+ nHours: doors 19:00\, start 20:00\nPrice: n/a\nStatus: ok (official)\nhtt
+ ps://cafecentral.de/konzert/riskee-the-ridicule/
+LOCATION:Café Central\, Bahnhofstraße 19\, 69469 Weinheim
+URL:https://cafecentral.de/konzert/riskee-the-ridicule/
+CATEGORIES:punk,small-concert
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-13-weinheim-grade-2@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270313T200000
+DTEND;TZID=Europe/Berlin:20270313T220000
+SUMMARY:Grade 2
+DESCRIPTION:punk rock band\, Café Central club show\ngenre per the page: 
+ punk rock\nHours: doors 19:00\, start 20:00\nPrice: n/a\nStatus: ok (offi
+ cial)\nhttps://cafecentral.de/konzert/grade-2/
+LOCATION:Café Central\, Bahnhofstraße 19\, 69469 Weinheim
+URL:https://cafecentral.de/konzert/grade-2/
+CATEGORIES:punk-rock,punk,small-concert
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-20-weinheim-merz-schmerz-stadtbild-tour-pestpocken-rawside-dor
+ fterror@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270320T193000
+DTEND;TZID=Europe/Berlin:20270320T213000
+SUMMARY:Merz Schmerz Stadtbild Tour: Pestpocken\, Rawside\, Dorfterror
+DESCRIPTION:German punk tour night: Pestpocken (30 years)\, Rawside hardco
+ re punk\, Dorfterror opening\npresented by Fettfleck Records / Cooking Bo
+ oking\nHours: doors 18:30\, start 19:30\nPrice: n/a\nStatus: ok (official
+ )\nhttps://cafecentral.de/konzert/a/
+LOCATION:Café Central\, Bahnhofstraße 19\, 69469 Weinheim
+URL:https://cafecentral.de/konzert/a/
+CATEGORIES:punk,hardcore,small-concert
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-06-morlenbach-tyrant-eyes-album-release-show@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270306T200000
+DTEND;TZID=Europe/Berlin:20270306T220000
+SUMMARY:Tyrant Eyes: Album Release Show
+DESCRIPTION:album release show of Tyrant Eyes with 0\,5 Bullets\nwith 0\,5
+  Bullets; genre not stated on the page (mvp.de: Metal & Hard Rock)\nHours
+ : doors 19:00\, start 20:00\nPrice: 15 EUR + fees\nStatus: ok (official)\
+ nhttps://live-music-hall-weiher.de/veranstaltung/tyrant-eyes-album-releas
+ e-show-05-bullets/
+LOCATION:LIVE MUSIC HALL Weiher\, Hauptstraße 73\, 69509 Mörlenbach-Weih
+ er
+URL:https://live-music-hall-weiher.de/veranstaltung/tyrant-eyes-album-rele
+ ase-show-05-bullets/
+CATEGORIES:metal,small-concert
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-22-morlenbach-thulcandra-the-light-of-darkness@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270322T190000
+DTEND;TZID=Europe/Berlin:20270322T210000
+SUMMARY:Thulcandra: The Light Of Darkness
+DESCRIPTION:Thulcandra on tour with Yoth Iria and Vorga\nwith Yoth Iria\, 
+ Vorga; Monday\nHours: doors 18:00\, start 19:00\nPrice: 25 EUR + fees\nSt
+ atus: ok (official)\nhttps://live-music-hall-weiher.de/veranstaltung/thul
+ candra-the-light-of-darkness/
+LOCATION:LIVE MUSIC HALL Weiher\, Hauptstraße 73\, 69509 Mörlenbach-Weih
+ er
+URL:https://live-music-hall-weiher.de/veranstaltung/thulcandra-the-light-o
+ f-darkness/
+CATEGORIES:black-metal,metal,small-concert
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-06-mannheim-l-ame-immortelle-incl-super-schwarzes-mannheim@eve
+ nts-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270306T190000
+DTEND;TZID=Europe/Berlin:20270306T210000
+SUMMARY:L'Âme Immortelle (incl. Super Schwarzes Mannheim)
+DESCRIPTION:Austrian dark wave band live\, followed by the goth party Supe
+ r Schwarzes Mannheim\nsupport tba; goth / dark wave rather than rock; 18+
+ \nHours: live act start 19:00; party from 22:00\nPrice: from 52.80 EUR (m
+ vp.de)\nStatus: ok (official)\nhttps://www.msconnexion.com/event/l-ame-im
+ mortelle-inkl-ssm-kopie.html
+LOCATION:MS Connexion Complex\, Angelstraße 33\, 68199 Mannheim
+URL:https://www.msconnexion.com/event/l-ame-immortelle-inkl-ssm-kopie.html
+CATEGORIES:dark-wave,goth
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-05-mannheim-feine-sahne-fischfilet-endlich-auf-reise-tour-2027
+ @events-search
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Feine Sahne Fischfilet: Endlich auf Reise Tour 2027 (unconfirmed)
+DESCRIPTION:German punk rock band on its 2027 arena-club tour\naggregator 
+ only; regioactive says Maimarktgelände\, mvp.de says Maimarkt Club; Drit
+ te Wahl is guest on other dates\nHours: n/a\nPrice: from 60 EUR\nStatus: 
+ unconfirmed (mvp.de)\nhttps://www.mvp.de/mannheim/veranstaltungen/feine-s
+ ahne-fischfilet-endlich-auf-reise-tour-2027-mannheim/
+LOCATION:Maimarkt Club\, Xaver-Fuhr-Straße 101\, 68163 Mannheim
+URL:https://www.mvp.de/mannheim/veranstaltungen/feine-sahne-fischfilet-end
+ lich-auf-reise-tour-2027-mannheim/
+CATEGORIES:punk,punk-rock
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-20-ludwigshafen-moonchild-festival@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270320T190000
+DTEND;TZID=Europe/Berlin:20270320T210000
+SUMMARY:Moonchild Festival (unconfirmed)
+DESCRIPTION:small rock festival: Wucan (hard rock / krautrock)\, Violette 
+ Sounds\, Korte am Nil\naggregator only; tickets via Reservix\nHours: door
+ s 18:00\, start 19:00\nPrice: from 34.20 EUR\nStatus: unconfirmed (mvp.de
+ )\nhttps://www.mvp.de/rheinland-pfalz/veranstaltungen/moonchild-festival-
+ kulturzentrum-dashaus-ludwigshafen-rhein/
+LOCATION:Kulturzentrum dasHaus\, Bahnhofstraße 30\, 67059 Ludwigshafen am
+  Rhein
+URL:https://www.mvp.de/rheinland-pfalz/veranstaltungen/moonchild-festival-
+ kulturzentrum-dashaus-ludwigshafen-rhein/
+CATEGORIES:psychedelic-rock,hard-rock,indie,small-concert
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-19-mannheim-sonata-arctica-rage-co-headliner-tour-2027@events-
+ search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270419T184500
+DTEND;TZID=Europe/Berlin:20270419T204500
+SUMMARY:Sonata Arctica & Rage: Co-Headliner Tour 2027
+DESCRIPTION:two power metal bands on a co-headliner tour\, both with orche
+ stra\noutside the 3-month window; standing 53.85 EUR\, seated 64.85 EUR\n
+ Hours: doors 17:45\, start 18:45\nPrice: from 53.85 EUR\nStatus: ok (offi
+ cial)\nhttps://www.capitol-mannheim.de/node/3016
+LOCATION:Capitol\, Waldhofstraße 2\, 68169 Mannheim
+URL:https://www.capitol-mannheim.de/node/3016
+CATEGORIES:power-metal,metal
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-18-mannheim-girlschool-alcatrazz-jack-starr-european-tour-2027
+ @events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270418T190000
+DTEND;TZID=Europe/Berlin:20270418T210000
+SUMMARY:Girlschool\, Alcatrazz\, Jack Starr: European Tour 2027
+DESCRIPTION:British heavy metal veterans Girlschool with Alcatrazz and gue
+ st Jack Starr\noutside the 3-month window; price from mvp.de; date and ti
+ mes from the 7er Club programme feed\nHours: doors 18:00\, start 19:00\nP
+ rice: from 36.40 EUR\nStatus: ok (official)\nhttps://7er-club.de/show/gir
+ lschool-2027-04-18/
+LOCATION:7er Club\, Industriestraße 7\, 68169 Mannheim
+URL:https://7er-club.de/show/girlschool-2027-04-18/
+CATEGORIES:heavy-metal,hard-rock,metal,small-concert
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-07-karlsruhe-gdg-devfest-karlsruhe-2026@events-search
@@ -2801,28 +3550,30 @@ CATEGORIES:meetup,on-site,csharp,dotnet
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-27-karlsruhe-python-barcamp-karlsruhe-2027@events-search
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270301
 SUMMARY:Python Barcamp Karlsruhe 2027
 DESCRIPTION:two-day community barcamp for Python developers\, sessions pla
- nned on site\nGerman; barcamp format\, evening get-together on Saturday; 
- 62 tickets left on 16 Nov\nHours: Sat 9-18:15\, Sun 9-17:30\nPrice: n/a\n
- Status: ok (official)\nhttps://barcamps.eu/pythonbarcamp-karlsruhe-2027/e
- vents
+ nned on site\nGerman/English site; barcamp format\, evening get-together 
+ on Saturday in a restaurant (name tbd\, tell the organizers when booking)
+ ; ticket price and availability not shown on the event page (62 tickets l
+ eft on 16 Nov)\nHours: Sat 9-18:15\, Sun 9-17:30\nPrice: n/a\nStatus: ok 
+ (official)\nhttps://barcamps.eu/pythonbarcamp-karlsruhe-2027/events
 LOCATION:DHBW Karlsruhe\, Erzbergerstraße 121\, 76133 Karlsruhe
 URL:https://barcamps.eu/pythonbarcamp-karlsruhe-2027/events
 CATEGORIES:community-day,on-site,python,programming
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-08-darmstadt-keycloak-devday-2027@events-search
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270410
 SUMMARY:Keycloak DevDay 2027 (sold out)
 DESCRIPTION:community conference on Keycloak identity and access managemen
- t\, plus hackathon day\nEnglish; sold out on 16 Nov (waiting list in the 
- ticket shop); ticket incl. evening dinner\nHours: n/a\nPrice: 190 EUR + V
+ t\, plus hackathon day\nEnglish; still sold out on 25 Dec (waiting list\,
+  no guarantee); ticket incl. evening dinner; day 1 talks with keynote (20
+ + talks)\, day 2 open space and hackathon\nHours: n/a\nPrice: 190 EUR + V
  AT\nStatus: sold out (official)\nhttps://keycloak-day.dev/
 LOCATION:ibis Styles Hotel Darmstadt\, Hilpertstraße 27\, 64295 Darmstadt
 URL:https://keycloak-day.dev/
@@ -2830,14 +3581,15 @@ CATEGORIES:conference,on-site,security,cloud,java
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-28-karlsruhe-mastering-ai-2027@events-search
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270430
 SUMMARY:Mastering AI 2027
 DESCRIPTION:AI conference for developers: agentic AI\, MCP\, LLMs\, MLOps 
- (formerly Minds Mastering Machines)\nGerman; CFP until 19 Nov 2026; group
-  discount from 3\nHours: n/a\nPrice: n/a\nStatus: ok (official)\nhttps://
- mastering-ai.eu/
+ (formerly Minds Mastering Machines)\nGerman; CFP deadline was 19 Nov 2026
+ ; early-bird ticket offered\, price not on the start page; group discount
+  from 3\nHours: n/a\nPrice: n/a\nStatus: ok (official)\nhttps://mastering
+ -ai.eu/
 LOCATION:IHK Karlsruhe\, Haus der Wirtschaft\, Lammstraße 13-17\, 76133 K
  arlsruhe
 URL:https://mastering-ai.eu/
@@ -2845,11 +3597,12 @@ CATEGORIES:conference,on-site,ai,agents,ml,security,data
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-06-07-karlsruhe-karlsruher-entwicklertag-2027@events-search
-DTSTAMP:20261116T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270607
 DTEND;VALUE=DATE:20270610
 SUMMARY:Karlsruher Entwicklertag 2027
-DESCRIPTION:regional software development conference by andrena objects\nH
+DESCRIPTION:regional software development conference by andrena objects\nG
+ erman; call for contributions open; keynotes promised\, none named yet\nH
  ours: n/a\nPrice: n/a\nStatus: ok (official)\nhttps://www.entwicklertag.d
  e
 LOCATION:IHK Karlsruhe\, Haus der Wirtschaft\, Lammstraße 13-17\, 76133 K
@@ -3037,5 +3790,317 @@ DESCRIPTION:PHP User Group Rhein-Neckar meetup: rate limits as API consume
 LOCATION:bitExpert AG\, Rudolf-Diesel-Straße 40-46\, 68169 Mannheim
 URL:https://www.meetup.com/phpug-rhein-neckar/events/312782238/
 CATEGORIES:php,meetup,on-site
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-12-mannheim-agentic-ai-rhein-neckar-claude-code-learning-toget
+ her@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270112T173000
+DTEND;TZID=Europe/Berlin:20270112T193000
+SUMMARY:Agentic AI Rhein-Neckar: Claude Code: Learning Together!
+DESCRIPTION:group session: watching and discussing the DeepLearning.AI Cla
+ ude Code course together\nEnglish listing; first meetup of a new group (H
+ eidelberg + Mannheim); in person\, bring laptop and headphones\nHours: 17
+ :30-20:00\nPrice: free\nStatus: ok (official)\nhttps://www.meetup.com/age
+ ntic-ai-in-mannheim/events/317627378/
+LOCATION:Coffee Fellows Mannheim\, F1 1-5\, 68159 Mannheim
+URL:https://www.meetup.com/agentic-ai-in-mannheim/events/317627378/
+CATEGORIES:meetup,on-site,ai,agents
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-14-karlsruhe-aws-meetup-karlsruhe-re-invent-2026-re-cap@events
+ -search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270114T180000
+DTEND;TZID=Europe/Berlin:20270114T200000
+SUMMARY:AWS Meetup Karlsruhe: re:Invent 2026 re:cap
+DESCRIPTION:AWS re:Invent 2026 highlights talk by AWS Hero Thorsten Höger
+ \, pizza and drinks\nEnglish listing; RSVP needed\, limited space; Karlsr
+ uhe is ~48 km from Heidelberg\nHours: 18:00-21:00\nPrice: free\nStatus: o
+ k (official)\nhttps://www.meetup.com/aws-meetup-karlsruhe/events/31783706
+ 6/
+LOCATION:codecentric AG\, Gartenstraße 69a\, 76135 Karlsruhe
+URL:https://www.meetup.com/aws-meetup-karlsruhe/events/317837066/
+CATEGORIES:aws,meetup,cloud,on-site
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-19-karlsruhe-tech-talk-karlsruhe-ai-cost-optimization@events-s
+ earch
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270119T174500
+DTEND;TZID=Europe/Berlin:20270119T194500
+SUMMARY:Tech Talk Karlsruhe: AI Cost Optimization
+DESCRIPTION:talk on what AI coding agents cost and where the biggest savin
+ gs are\, five cost layers\nGerman; speaker Ralf Brauchler; pizza afterwar
+ ds; same evening as Green Software Development Karlsruhe\nHours: 17:45-19
+ :15\nPrice: free\nStatus: ok (official)\nhttps://www.meetup.com/tech-talk
+ -karlsruhe/events/317872925/
+LOCATION:codecentric AG\, Gartenstraße 69a\, 76135 Karlsruhe
+URL:https://www.meetup.com/tech-talk-karlsruhe/events/317872925/
+CATEGORIES:meetup,on-site,ai,agents
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-19-karlsruhe-green-software-development-karlsruhe-wie-nachhalt
+ ig-ist-selbst-gehostete-ki@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270119T180000
+DTEND;TZID=Europe/Berlin:20270119T200000
+SUMMARY:Green Software Development Karlsruhe: Wie nachhaltig ist selbst ge
+ hostete KI?
+DESCRIPTION:two talks on local AI on GPUs and on-device AI on NPU laptops\
+ , and their environmental footprint\nGerman; hybrid (choose on-site or on
+ line at RSVP); same evening as Tech Talk Karlsruhe\nHours: 18:00-21:00\nP
+ rice: free\nStatus: ok (official)\nhttps://www.meetup.com/green-software-
+ development-karlsruhe/events/317907110/
+LOCATION:bluehands GmbH & Co.mmunication KG\, Waldstr. 63\, 76133 Karlsruh
+ e
+URL:https://www.meetup.com/green-software-development-karlsruhe/events/317
+ 907110/
+CATEGORIES:meetup,on-site,online,ai,ml
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-27-heidelberg-cloud-native-heidelberg-breaking-multi-tenancy-o
+ ver-and-over@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270127T183000
+DTEND;TZID=Europe/Berlin:20270127T203000
+SUMMARY:Cloud Native Heidelberg: Breaking Multi-Tenancy Over and Over
+DESCRIPTION:two talks: exploits breaking Kubernetes multi-tenancy\, and Cl
+ oud Foundry on Kubernetes\nlanguage not stated; free RSVP\, capacity 100;
+  co-hosted with Cloud Native Karlsruhe; page shows a "Sold out" badge whi
+ le the RSVP tier reads "Available now"\nHours: 18:30-22:00\nPrice: free\n
+ Status: ok (official)\nhttps://ocgroups.dev/cncf/group/cncf-heidelberg/ev
+ ent/yvmjwga
+LOCATION:ERNW Research GmbH\, George-Boole-Weg 4\, 69124 Heidelberg
+URL:https://ocgroups.dev/cncf/group/cncf-heidelberg/event/yvmjwga
+CATEGORIES:meetup,on-site,kubernetes,cloud,security
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-18-karlsruhe-objektforum-karlsruhe-special-wer-braucht-noch-pr
+ ogrammierer@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270218T180000
+DTEND;TZID=Europe/Berlin:20270218T200000
+SUMMARY:ObjektForum Karlsruhe Special: Wer braucht noch Programmierer?
+DESCRIPTION:fishbowl discussion on the AI hype and the future of programmi
+ ng\, with buffet\nGerman; discussion instead of a talk; 60 seats\, regist
+ er on andrena.de (not on Meetup)\nHours: 18:00-21:00\nPrice: free\nStatus
+ : ok (official)\nhttps://www.meetup.com/objektforumka/events/317846809/\n
+ andrena.de: https://www.andrena.de/event/objektforum-special-ki-2027
+LOCATION:andrena objects ag\, training room 4th floor\, Albert-Nestler-Str
+ aße 30\, 76131 Karlsruhe
+URL:https://www.meetup.com/objektforumka/events/317846809/
+CATEGORIES:meetup,on-site,ai
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-25-mannheim-phpugmrn-01-27-sulu-meetup@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270225T180000
+DTEND;TZID=Europe/Berlin:20270225T200000
+SUMMARY:PHPUGMRN 01/27: SULU Meetup
+DESCRIPTION:PHP User Group Rhein-Neckar meetup titled SULU Meetup; talks n
+ ot announced yet\nGerman/English; doors 18:00\, intro 18:30\, talks 18:45
+  and 19:45 (tbd)\nHours: 18:00-21:00\nPrice: free\nStatus: ok (official)\
+ nhttps://www.meetup.com/phpug-rhein-neckar/events/317907468/
+LOCATION:bitExpert AG\, Rudolf-Diesel-Straße 40-46\, 68169 Mannheim
+URL:https://www.meetup.com/phpug-rhein-neckar/events/317907468/
+CATEGORIES:php,meetup,on-site
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-29-mannheim-phpugmrn-02-27-sylius-meetup@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270429T180000
+DTEND;TZID=Europe/Berlin:20270429T200000
+SUMMARY:PHPUGMRN 02/27: Sylius Meetup
+DESCRIPTION:PHP User Group Rhein-Neckar meetup titled Sylius Meetup; talks
+  not announced yet\nGerman/English; doors 18:00\, intro 18:30\, talks 18:
+ 45 and 19:45 (tbd)\nHours: 18:00-21:00\nPrice: free\nStatus: ok (official
+ )\nhttps://www.meetup.com/phpug-rhein-neckar/events/317907407/
+LOCATION:bitExpert AG\, Rudolf-Diesel-Straße 40-46\, 68169 Mannheim
+URL:https://www.meetup.com/phpug-rhein-neckar/events/317907407/
+CATEGORIES:php,meetup,on-site
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-24-mannheim-phpugmrn-03-27@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270624T190000
+DTEND;TZID=Europe/Berlin:20270624T210000
+SUMMARY:PHPUGMRN 03/27
+DESCRIPTION:PHP User Group Rhein-Neckar meetup; talks not announced yet\nG
+ erman/English; doors 19:00\, intro 19:30\, talks 19:45 and 20:45 (tbd)\nH
+ ours: 19:00-22:00\nPrice: free\nStatus: ok (official)\nhttps://www.meetup
+ .com/phpug-rhein-neckar/events/317907404/
+LOCATION:bitExpert AG\, Rudolf-Diesel-Straße 40-46\, 68169 Mannheim
+URL:https://www.meetup.com/phpug-rhein-neckar/events/317907404/
+CATEGORIES:php,meetup,on-site
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-08-26-mannheim-phpugmrn-04-27@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270826T190000
+DTEND;TZID=Europe/Berlin:20270826T210000
+SUMMARY:PHPUGMRN 04/27
+DESCRIPTION:PHP User Group Rhein-Neckar meetup; talks not announced yet\nG
+ erman/English; date and venue listed\, agenda not published\nHours: 19:00
+ -22:00\nPrice: free\nStatus: ok (official)\nhttps://www.meetup.com/phpug-
+ rhein-neckar/events/317907439/
+LOCATION:bitExpert AG\, Rudolf-Diesel-Straße 40-46\, 68169 Mannheim
+URL:https://www.meetup.com/phpug-rhein-neckar/events/317907439/
+CATEGORIES:php,meetup,on-site
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-12-darmstadt-it-stammtisch-darmstadt@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270112T193000
+DTEND;TZID=Europe/Berlin:20270112T213000
+SUMMARY:IT-Stammtisch Darmstadt
+DESCRIPTION:informal monthly get-together of IT people in a restaurant\nGe
+ rman; every 2nd Tuesday; 12 Jan: "Heinzeln" edition\, bring the worst Chr
+ istmas present wrapped up and swap it; next 9 Feb and 9 Mar\nHours: 19:30
+ -23:00\nPrice: free\nStatus: ok (official)\nhttps://www.meetup.com/it-sta
+ mmtisch-darmstadt/events/316953752/
+LOCATION:Restaurant Poseidon (am Kennedyplatz)\, Rheinstraße 41\, 64283 D
+ armstadt
+URL:https://www.meetup.com/it-stammtisch-darmstadt/events/316953752/
+CATEGORIES:meetup,on-site,programming
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-09-darmstadt-it-stammtisch-darmstadt@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270209T193000
+DTEND;TZID=Europe/Berlin:20270209T213000
+SUMMARY:IT-Stammtisch Darmstadt
+DESCRIPTION:informal monthly get-together of IT people in a restaurant\nGe
+ rman; every 2nd Tuesday; next 9 Mar and 13 Apr\nHours: 19:30-23:00\nPrice
+ : free\nStatus: ok (official)\nhttps://www.meetup.com/it-stammtisch-darms
+ tadt/events/316953760/
+LOCATION:Restaurant Poseidon (am Kennedyplatz)\, Rheinstraße 41\, 64283 D
+ armstadt
+URL:https://www.meetup.com/it-stammtisch-darmstadt/events/316953760/
+CATEGORIES:meetup,on-site,programming
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-08-heidelberg-uugrn-fixme-unix-hands-on-evening@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270108T190000
+DTEND;TZID=Europe/Berlin:20270108T210000
+SUMMARY:UUGRN FIXME: Unix hands-on evening
+DESCRIPTION:hands-on Unix/Linux evening with short talks\, pizza and tinke
+ ring\nGerman; Regular first Friday moved to 8 Jan because of New Year; ne
+ xt 5 Feb and 5 Mar\nHours: 19:00-23:30\nPrice: free\nStatus: ok (official
+ )\nhttps://fixme.uugrn.org/
+LOCATION:Dezernat 16\, Emil-Maier-Straße 16\, 69115 Heidelberg
+URL:https://fixme.uugrn.org/
+CATEGORIES:meetup,workshop,on-site,devops
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-05-heidelberg-uugrn-fixme-unix-hands-on-evening@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270205T190000
+DTEND;TZID=Europe/Berlin:20270205T210000
+SUMMARY:UUGRN FIXME: Unix hands-on evening
+DESCRIPTION:hands-on Unix/Linux evening with short talks\, pizza and tinke
+ ring\nGerman; every 1st Friday; next 5 Mar\nHours: 19:00-23:30\nPrice: fr
+ ee\nStatus: ok (official)\nhttps://fixme.uugrn.org/
+LOCATION:Dezernat 16\, Emil-Maier-Straße 16\, 69115 Heidelberg
+URL:https://fixme.uugrn.org/
+CATEGORIES:meetup,workshop,on-site,devops
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-18-walldorf-uugrn-unix-linux-stammtisch@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270118T183000
+DTEND;TZID=Europe/Berlin:20270118T203000
+SUMMARY:UUGRN Unix/Linux Stammtisch
+DESCRIPTION:monthly regulars' table of the Unix User Group Rhein-Neckar\nG
+ erman; every 3rd Monday; next 15 Feb and 15 Mar\nHours: 18:30-22:30\nPric
+ e: free\nStatus: ok (official)\nhttps://stammtisch.uugrn.org/
+LOCATION:METROPOLIS Lounge\, Impexstraße 1\, 69190 Walldorf
+URL:https://stammtisch.uugrn.org/
+CATEGORIES:meetup,on-site,devops
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-15-walldorf-uugrn-unix-linux-stammtisch@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270215T183000
+DTEND;TZID=Europe/Berlin:20270215T203000
+SUMMARY:UUGRN Unix/Linux Stammtisch
+DESCRIPTION:monthly regulars' table of the Unix User Group Rhein-Neckar\nG
+ erman; every 3rd Monday; next 15 Mar\nHours: 18:30-22:30\nPrice: free\nSt
+ atus: ok (official)\nhttps://stammtisch.uugrn.org/
+LOCATION:METROPOLIS Lounge\, Impexstraße 1\, 69190 Walldorf
+URL:https://stammtisch.uugrn.org/
+CATEGORIES:meetup,on-site,devops
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-05-worms-wormser-linux-user-stammtisch-wolust@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270105T193000
+DTEND;TZID=Europe/Berlin:20270105T213000
+SUMMARY:Wormser Linux User Stammtisch (WoLUST)
+DESCRIPTION:monthly Linux regulars' table in Worms\nGerman; first Tuesday 
+ of the month; next 2 Feb and 2 Mar\nHours: 19:30\nPrice: free\nStatus: ok
+  (official)\nhttps://wolust.de/
+LOCATION:Times Café\, Ludwigsplatz 1\, 67547 Worms
+URL:https://wolust.de/
+CATEGORIES:meetup,on-site,devops
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-02-worms-wormser-linux-user-stammtisch-wolust@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Berlin:20270202T193000
+DTEND;TZID=Europe/Berlin:20270202T213000
+SUMMARY:Wormser Linux User Stammtisch (WoLUST)
+DESCRIPTION:monthly Linux regulars' table in Worms\nGerman; first Tuesday 
+ of the month; next 2 Mar\nHours: 19:30\nPrice: free\nStatus: ok (official
+ )\nhttps://wolust.de/
+LOCATION:Times Café\, Ludwigsplatz 1\, 67547 Worms
+URL:https://wolust.de/
+CATEGORIES:meetup,on-site,devops
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-28-mannheim-infinite-ai-conference-2027@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270701
+SUMMARY:Infinite AI Conference 2027
+DESCRIPTION:developer conference on building software with AI: specs\, sec
+ urity\, agents\, quality\, governance\nCFP until 10 Jan 2027\, programme 
+ expected Feb 2027; co-located with DWX (shared workshops and expo); langu
+ age not stated\nDates: workshops 28 Jun\, sessions 29-30 Jun\nHours: n/a\
+ nPrice: n/a\nStatus: ok (official)\nhttps://www.developer-world.de/infini
+ te-ai\nSessionize (CFP): https://sessionize.com/iaic-2027/
+LOCATION:Congress Center Rosengarten\, Rosengartenpl. 2\, 68161 Mannheim
+URL:https://www.developer-world.de/infinite-ai
+CATEGORIES:ai,agents,conference,on-site,security
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-11-17-mannheim-clc-27@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271119
+SUMMARY:CLC 27
+DESCRIPTION:conference on platform engineering\, developer experience\, ag
+ entic AI\, DevSecOps\, Kubernetes\ndates announced on the CLC 26 page; ve
+ nue as for CLC 26\, not stated for 2027; no programme\, prices or CFP yet
+ \nHours: n/a\nPrice: n/a\nStatus: ok (official)\nhttps://www.clc-conferen
+ ce.eu/
+LOCATION:Congress Center Rosengarten\, Rosengartenpl. 2\, 68161 Mannheim
+URL:https://www.clc-conference.eu/
+CATEGORIES:ai,aws,conference,cloud,kubernetes,on-site,devops
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-06-04-karlsruhe-hackxplore-2027@events-search
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270607
+SUMMARY:HackXplore 2027
+DESCRIPTION:three-day technology hackathon for students\, graduates and yo
+ ung professionals\nEnglish; for students\, graduates and young profession
+ als; pre-registration open; no fee stated; challenge partner LBBW so far\
+ nHours: n/a\nPrice: n/a\nStatus: ok (official)\nhttps://hackxplore.de/
+LOCATION:SteamWork by GoodSpaces\, Karlsruhe
+URL:https://hackxplore.de/
+CATEGORIES:hackathon,on-site,programming
 END:VEVENT
 END:VCALENDAR

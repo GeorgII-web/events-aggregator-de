@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-30-worms-silvesterkonzert-der-staatsphilharmonie-das-wormser",
+ "checked": "2026-12-25",
+ "name": "Silvesterkonzert der Staatsphilharmonie, Das Wormser",
+ "description": "New Year's Eve concert of the state philharmonic in Worms",
+ "start": "2026-12-30",
+ "end": "2026-12-30",
+ "hours": "20:00",
+ "place": "Das Wormser",
+ "address": "Rathenaustraße 11, 67547 Worms",
+ "city": "Worms",
+ "price": "n/a",
+ "size": "medium",
+ "status": "ok",
+ "link": "https://www.staatsphilharmonie.de/de/programm",
+ "source": "official",
+ "tags": [
+  "classical",
+  "orchestra"
+ ],
+ "details": "The Deutsche Staatsphilharmonie Rheinland-Pfalz plays a Silvesterkonzert at the Worms event hall Das Wormser on Wednesday 30 December 2026, 20:00; tickets via ticket-regional.de. The orchestra page shows no programme, soloists or prices.",
+ "firstSeen": "2026-12-25",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:19:07.588Z",
+ "history": [],
+ "topic": "local-events",
+ "groups": [
+  "classical"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Silvesterkonzert+der+Staatsphilharmonie%2C+Das+Wormser&dates=20261230T200000%2F20261230T220000&details=New+Year%27s+Eve+concert+of+the+state+philharmonic+in+Worms%0AHours%3A+20%3A00%0APrice%3A+n%2Fa%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fwww.staatsphilharmonie.de%2Fde%2Fprogramm&location=Das+Wormser%2C+Rathenaustra%C3%9Fe+11%2C+67547+Worms&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Rathenaustra%C3%9Fe%2011%2C%2067547%20Worms",
+ "priceValue": null
+}

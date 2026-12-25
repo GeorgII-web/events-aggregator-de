@@ -1,0 +1,38 @@
+{
+ "id": "2027-02-24-heidelberg-h-blockx-fillin-the-blank-tour-part-2",
+ "place": "halle02",
+ "address": "Zollhofgarten 2, 69115 Heidelberg",
+ "city": "Heidelberg",
+ "end": "2027-02-24",
+ "checked": "2026-12-25",
+ "source": "official",
+ "status": "ok",
+ "name": "H-Blockx: Fillin_The_Blank Tour Part 2",
+ "description": "German crossover / alternative rock band from Münster, second leg of its album tour",
+ "start": "2027-02-24",
+ "hours": "doors 19:00, start 20:00",
+ "price": "51.75 EUR",
+ "size": "medium",
+ "link": "https://www.halle02.de/programm/h-blockx/",
+ "note": "promoter Delta Konzerte; no support listed",
+ "tags": [
+  "alternative-rock",
+  "crossover",
+  "rock"
+ ],
+ "bands": [
+  "H-Blockx"
+ ],
+ "details": "H-Blockx tour behind their 2026 album (No. 3 in the German album charts) and promise a high-energy alternative rock night with the crowd fully involved.\n\nhalle02 page: Saal, doors 19:00, start 20:00, presale 51.75 EUR, promoter Delta Konzerte, no sold-out notice (25 Dec). Tickets via Eventim.",
+ "firstSeen": "2026-12-25",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:21:06.586Z",
+ "history": [],
+ "topic": "rock-concerts",
+ "groups": [
+  "rock"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=H-Blockx%3A+Fillin_The_Blank+Tour+Part+2&dates=20270224T200000%2F20270224T220000&details=German+crossover+%2F+alternative+rock+band+from+M%C3%BCnster%2C+second+leg+of+its+album+tour%0Apromoter+Delta+Konzerte%3B+no+support+listed%0AHours%3A+doors+19%3A00%2C+start+20%3A00%0APrice%3A+51.75+EUR%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fwww.halle02.de%2Fprogramm%2Fh-blockx%2F&location=halle02%2C+Zollhofgarten+2%2C+69115+Heidelberg&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Zollhofgarten%202%2C%2069115%20Heidelberg",
+ "priceValue": 51.75
+}

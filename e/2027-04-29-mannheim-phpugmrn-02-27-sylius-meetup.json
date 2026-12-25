@@ -1,0 +1,36 @@
+{
+ "id": "2027-04-29-mannheim-phpugmrn-02-27-sylius-meetup",
+ "end": "2027-04-29",
+ "size": "small",
+ "status": "ok",
+ "source": "official",
+ "checked": "2026-12-25",
+ "price": "free",
+ "name": "PHPUGMRN 02/27: Sylius Meetup",
+ "description": "PHP User Group Rhein-Neckar meetup titled Sylius Meetup; talks not announced yet",
+ "start": "2027-04-29",
+ "hours": "18:00-21:00",
+ "place": "bitExpert AG",
+ "address": "Rudolf-Diesel-Straße 40-46, 68169 Mannheim",
+ "city": "Mannheim",
+ "link": "https://www.meetup.com/phpug-rhein-neckar/events/317907407/",
+ "note": "German/English; doors 18:00, intro 18:30, talks 18:45 and 19:45 (tbd)",
+ "tags": [
+  "php",
+  "meetup",
+  "on-site"
+ ],
+ "details": "The second meetup of 2027 of the PHP User Group Metropolregion Rhein-Neckar at bitExpert, titled \"Sylius Meetup\" (Sylius is an open-source e-commerce framework on Symfony). Doors open 18:00, intro 18:30, two talk slots (tbd on 25 Dec).\n\nFree, RSVP on Meetup.",
+ "firstSeen": "2026-12-25",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:18:12.274Z",
+ "history": [],
+ "topic": "it-events",
+ "groups": [
+  "tech",
+  "onsite"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=PHPUGMRN+02%2F27%3A+Sylius+Meetup&dates=20270429T180000%2F20270429T200000&details=PHP+User+Group+Rhein-Neckar+meetup+titled+Sylius+Meetup%3B+talks+not+announced+yet%0AGerman%2FEnglish%3B+doors+18%3A00%2C+intro+18%3A30%2C+talks+18%3A45+and+19%3A45+%28tbd%29%0AHours%3A+18%3A00-21%3A00%0APrice%3A+free%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fwww.meetup.com%2Fphpug-rhein-neckar%2Fevents%2F317907407%2F&location=bitExpert+AG%2C+Rudolf-Diesel-Stra%C3%9Fe+40-46%2C+68169+Mannheim&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Rudolf-Diesel-Stra%C3%9Fe%2040-46%2C%2068169%20Mannheim",
+ "priceValue": 0
+}

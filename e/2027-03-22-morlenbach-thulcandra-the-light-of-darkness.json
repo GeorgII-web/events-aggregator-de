@@ -1,0 +1,43 @@
+{
+ "id": "2027-03-22-morlenbach-thulcandra-the-light-of-darkness",
+ "place": "LIVE MUSIC HALL Weiher",
+ "address": "Hauptstraße 73, 69509 Mörlenbach-Weiher",
+ "city": "Mörlenbach",
+ "rating": "4.8",
+ "website": "https://www.live-music-hall-weiher.de/",
+ "end": "2027-03-22",
+ "checked": "2026-12-25",
+ "source": "official",
+ "status": "ok",
+ "name": "Thulcandra: The Light Of Darkness",
+ "description": "Thulcandra on tour with Yoth Iria and Vorga",
+ "start": "2027-03-22",
+ "hours": "doors 18:00, start 19:00",
+ "price": "25 EUR + fees",
+ "size": "small",
+ "link": "https://live-music-hall-weiher.de/veranstaltung/thulcandra-the-light-of-darkness/",
+ "note": "with Yoth Iria, Vorga; Monday",
+ "tags": [
+  "black-metal",
+  "metal",
+  "small-concert"
+ ],
+ "bands": [
+  "Thulcandra",
+  "Yoth Iria",
+  "Vorga"
+ ],
+ "details": "Thulcandra, Yoth Iria and Vorga on one bill at the Live Music Hall Weiher (Monday). Doors 18:00, start 19:00, 25 EUR plus fees via Reservix, no sold-out notice (25 Dec). The venue page has only the flyer and line-up.",
+ "firstSeen": "2026-12-25",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:21:06.586Z",
+ "history": [],
+ "topic": "rock-concerts",
+ "groups": [
+  "live",
+  "rock"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Thulcandra%3A+The+Light+Of+Darkness&dates=20270322T190000%2F20270322T210000&details=Thulcandra+on+tour+with+Yoth+Iria+and+Vorga%0Awith+Yoth+Iria%2C+Vorga%3B+Monday%0AHours%3A+doors+18%3A00%2C+start+19%3A00%0APrice%3A+25+EUR+%2B+fees%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Flive-music-hall-weiher.de%2Fveranstaltung%2Fthulcandra-the-light-of-darkness%2F&location=LIVE+MUSIC+HALL+Weiher%2C+Hauptstra%C3%9Fe+73%2C+69509+M%C3%B6rlenbach-Weiher&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Hauptstra%C3%9Fe%2073%2C%2069509%20M%C3%B6rlenbach-Weiher",
+ "priceValue": 25
+}

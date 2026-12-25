@@ -1,0 +1,41 @@
+{
+ "id": "2027-03-20-weinheim-merz-schmerz-stadtbild-tour-pestpocken-rawside-dorfterror",
+ "place": "Café Central",
+ "address": "Bahnhofstraße 19, 69469 Weinheim",
+ "city": "Weinheim",
+ "end": "2027-03-20",
+ "checked": "2026-12-25",
+ "source": "official",
+ "status": "ok",
+ "name": "Merz Schmerz Stadtbild Tour: Pestpocken, Rawside, Dorfterror",
+ "description": "German punk tour night: Pestpocken (30 years), Rawside hardcore punk, Dorfterror opening",
+ "start": "2027-03-20",
+ "hours": "doors 18:30, start 19:30",
+ "price": "n/a",
+ "size": "small",
+ "link": "https://cafecentral.de/konzert/a/",
+ "note": "presented by Fettfleck Records / Cooking Booking",
+ "tags": [
+  "punk",
+  "hardcore",
+  "small-concert"
+ ],
+ "bands": [
+  "Pestpocken",
+  "Rawside",
+  "Dorfterror"
+ ],
+ "details": "Three bands from the German punk scene: Dorfterror open, Pestpocken celebrate their 30th anniversary with a new album, Rawside bring hardcore punk from Coburg. Doors 18:30, start 19:30, tickets available, no price on the page (25 Dec).",
+ "firstSeen": "2026-12-25",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:21:06.586Z",
+ "history": [],
+ "topic": "rock-concerts",
+ "groups": [
+  "live",
+  "rock"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Merz+Schmerz+Stadtbild+Tour%3A+Pestpocken%2C+Rawside%2C+Dorfterror&dates=20270320T193000%2F20270320T213000&details=German+punk+tour+night%3A+Pestpocken+%2830+years%29%2C+Rawside+hardcore+punk%2C+Dorfterror+opening%0Apresented+by+Fettfleck+Records+%2F+Cooking+Booking%0AHours%3A+doors+18%3A30%2C+start+19%3A30%0APrice%3A+n%2Fa%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fcafecentral.de%2Fkonzert%2Fa%2F&location=Caf%C3%A9+Central%2C+Bahnhofstra%C3%9Fe+19%2C+69469+Weinheim&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Bahnhofstra%C3%9Fe%2019%2C%2069469%20Weinheim",
+ "priceValue": null
+}

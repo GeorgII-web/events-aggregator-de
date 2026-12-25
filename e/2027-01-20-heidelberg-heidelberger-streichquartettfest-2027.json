@@ -1,0 +1,33 @@
+{
+ "id": "2027-01-20-heidelberg-heidelberger-streichquartettfest-2027",
+ "checked": "2026-12-25",
+ "name": "Heidelberger Streichquartettfest 2027",
+ "description": "string quartet festival around all 16 Beethoven quartets, Belcea and Ébène quartets",
+ "start": "2027-01-20",
+ "end": "2027-01-24",
+ "hours": "evening concerts plus daytime workshops (times on the festival page)",
+ "place": "Konzerthaus Stadthalle",
+ "address": "Neckarstaden 24, 69117 Heidelberg",
+ "city": "Heidelberg",
+ "price": "from 29 EUR (workshops from 17.50 EUR)",
+ "size": "medium",
+ "status": "ok",
+ "link": "https://www.heidelberger-fruehling.de/streichquartettfest",
+ "source": "official",
+ "tags": [
+  "classical",
+  "chamber"
+ ],
+ "details": "Five days of string quartet music by Heidelberger Frühling in the reopened Konzerthaus Stadthalle, 20-24 January 2027. The focus is Beethoven, with a listening journey through all 16 string quartets, plus concerts by Belcea Quartet, Quatuor Ébène, Leonkoro Quartet, Nerida Quartet, Viatores Quartet and Quatuor Våren.\n\nAlso on the programme: a Saturday morning concert with talk (\"Quo vadis, Streichquartett?\") and the free \"Kaffee mit Beethoven\". Prices are not on the festival page; the \"from 29 EUR\" evening concerts and 17.50-21.50 EUR workshop concerts are mvp.de prices.",
+ "firstSeen": "2026-12-25",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:19:07.588Z",
+ "history": [],
+ "topic": "local-events",
+ "groups": [
+  "classical"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Heidelberger+Streichquartettfest+2027&dates=20270120%2F20270125&details=string+quartet+festival+around+all+16+Beethoven+quartets%2C+Belcea+and+%C3%89b%C3%A8ne+quartets%0AHours%3A+evening+concerts+plus+daytime+workshops+%28times+on+the+festival+page%29%0APrice%3A+from+29+EUR+%28workshops+from+17.50+EUR%29%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fwww.heidelberger-fruehling.de%2Fstreichquartettfest&location=Konzerthaus+Stadthalle%2C+Neckarstaden+24%2C+69117+Heidelberg&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Neckarstaden%2024%2C%2069117%20Heidelberg",
+ "priceValue": 29
+}

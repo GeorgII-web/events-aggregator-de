@@ -1,0 +1,50 @@
+{
+ "id": "2027-02-18-mannheim-unheilig-liebe-glaube-monster-tour-2026-27",
+ "place": "SAP Arena",
+ "address": "An der Arena 1, 68163 Mannheim",
+ "city": "Mannheim",
+ "end": "2027-02-18",
+ "checked": "2026-12-25",
+ "source": "official",
+ "status": "ok",
+ "name": "Unheilig: Liebe, Glaube, Monster Tour 2026/27",
+ "description": "German rock band Unheilig, comeback arena show of the Liebe, Glaube, Monster tour",
+ "start": "2027-02-18",
+ "hours": "start 19:15",
+ "price": "from 81.25 EUR",
+ "size": "big",
+ "link": "https://www.unheilig.com/",
+ "note": "liked band; support: Alexander Eder (Eventim title); start and price from mvp.de",
+ "tags": [
+  "rock",
+  "german-rock",
+  "arena"
+ ],
+ "bands": [
+  "Unheilig",
+  "Alexander Eder"
+ ],
+ "details": "The band's site lists Mannheim, SAP Arena, 18 Feb 2027 under the Liebe, Glaube, Monster tour and calls the shows the comeback shows of \"der Graf\"; a summer 2027 run is billed as the tour finale.\n\nThe band page gives no doors or start time. mvp.de lists start 19:15 and tickets from 81.25 EUR; the Eventim listing is titled \"Unheilig & Support: Alexander Eder\". Tickets via Eventim only, avoid resale.",
+ "firstSeen": "2026-11-01",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:22:11.452Z",
+ "history": [
+  {
+   "date": "2026-12-25",
+   "at": "2026-12-25T18:22:11.452Z",
+   "changes": {
+    "merged": [
+     null,
+     "festivals/2027-02-18-mannheim-unheilig-liebe-glaube-monster-tour-mannheim"
+    ]
+   }
+  }
+ ],
+ "topic": "rock-concerts",
+ "groups": [
+  "rock"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Unheilig%3A+Liebe%2C+Glaube%2C+Monster+Tour+2026%2F27&dates=20270218T191500%2F20270218T211500&details=German+rock+band+Unheilig%2C+comeback+arena+show+of+the+Liebe%2C+Glaube%2C+Monster+tour%0Aliked+band%3B+support%3A+Alexander+Eder+%28Eventim+title%29%3B+start+and+price+from+mvp.de%0AHours%3A+start+19%3A15%0APrice%3A+from+81.25+EUR%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fwww.unheilig.com%2F&location=SAP+Arena%2C+An+der+Arena+1%2C+68163+Mannheim&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=An%20der%20Arena%201%2C%2068163%20Mannheim",
+ "priceValue": 81.25
+}

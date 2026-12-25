@@ -1,0 +1,33 @@
+{
+ "id": "2027-01-01-heidelberg-neujahrskonzert-samuel-marino-heidelberg",
+ "checked": "2026-12-25",
+ "name": "Neujahrskonzert Samuel Mariño, Heidelberg",
+ "description": "New Year gala with sopranist Samuel Mariño and orchestra: Rossini, Offenbach, Strauss",
+ "start": "2027-01-01",
+ "end": "2027-01-01",
+ "hours": "17:00 (doors 16:30)",
+ "place": "Konzerthaus Stadthalle",
+ "address": "Neckarstaden 24, 69117 Heidelberg",
+ "city": "Heidelberg",
+ "price": "from 28 EUR",
+ "size": "medium",
+ "status": "unconfirmed",
+ "link": "https://www.mvp.de/heidelberg/veranstaltungen/neujahrskonzert-samuel-marino-konzerthaus-stadthalle/",
+ "source": "mvp.de",
+ "tags": [
+  "classical",
+  "orchestra"
+ ],
+ "details": "New Year gala with the sopranist Samuel Mariño, conducted by Michael Hofstetter, presented by the Heidelberger Sinfoniker; host Stefan Müller-Ruppert. Works by Rossini, Schubert, Mendelssohn, Offenbach, Meyerbeer, Johann Strauss and Gounod, including the overture to \"Orpheus in the Underworld\" and the Champagne Polka. Friday 1 January 2027, 17:00.\n\nSeen on mvp.de, guidle, regioactive and a city listing (28-76 EUR); the organizer page was not opened, so unconfirmed. The same programme plays in Schwetzingen on 2 January.",
+ "firstSeen": "2026-12-25",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:19:07.588Z",
+ "history": [],
+ "topic": "local-events",
+ "groups": [
+  "classical"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Neujahrskonzert+Samuel+Mari%C3%B1o%2C+Heidelberg&dates=20270101T170000%2F20270101T190000&details=New+Year+gala+with+sopranist+Samuel+Mari%C3%B1o+and+orchestra%3A+Rossini%2C+Offenbach%2C+Strauss%0AHours%3A+17%3A00+%28doors+16%3A30%29%0APrice%3A+from+28+EUR%0AStatus%3A+unconfirmed+%28mvp.de%29%0Ahttps%3A%2F%2Fwww.mvp.de%2Fheidelberg%2Fveranstaltungen%2Fneujahrskonzert-samuel-marino-konzerthaus-stadthalle%2F&location=Konzerthaus+Stadthalle%2C+Neckarstaden+24%2C+69117+Heidelberg&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Neckarstaden%2024%2C%2069117%20Heidelberg",
+ "priceValue": 28
+}

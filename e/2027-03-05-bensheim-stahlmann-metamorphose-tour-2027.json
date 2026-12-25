@@ -1,0 +1,40 @@
+{
+ "id": "2027-03-05-bensheim-stahlmann-metamorphose-tour-2027",
+ "place": "Musiktheater Rex",
+ "address": "Fabrikstraße 10, 64625 Bensheim",
+ "city": "Bensheim",
+ "end": "2027-03-05",
+ "checked": "2026-12-25",
+ "source": "official",
+ "status": "ok",
+ "name": "Stahlmann: Metamorphose Tour 2027",
+ "description": "German industrial metal band Stahlmann on a tour through its history",
+ "start": "2027-03-05",
+ "hours": "doors 19:00, start 20:00",
+ "price": "35 EUR (box office 40 EUR)",
+ "size": "small",
+ "link": "https://www.rex-ticketshop.de/tickets/index.php?id=1522",
+ "note": "liked band; special guest tba (mvp.de)",
+ "tags": [
+  "metal",
+  "industrial",
+  "neue-deutsche-haerte",
+  "small-concert"
+ ],
+ "bands": [
+  "Stahlmann"
+ ],
+ "details": "Stahlmann's Metamorphose tour takes the audience through the band's history across several decades, each era shaping the show; the set keeps the heavy, dark sound at its core.\n\nThe Rex ticket shop lists doors 19:00, start 20:00 (month list), advance 35 EUR by bank transfer, box office 40 EUR, Reservix print-at-home also offered; no support named there (mvp.de says \"special guest tba\"). No sold-out notice as of 25 Dec.",
+ "firstSeen": "2026-12-25",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:21:06.586Z",
+ "history": [],
+ "topic": "rock-concerts",
+ "groups": [
+  "live",
+  "rock"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Stahlmann%3A+Metamorphose+Tour+2027&dates=20270305T200000%2F20270305T220000&details=German+industrial+metal+band+Stahlmann+on+a+tour+through+its+history%0Aliked+band%3B+special+guest+tba+%28mvp.de%29%0AHours%3A+doors+19%3A00%2C+start+20%3A00%0APrice%3A+35+EUR+%28box+office+40+EUR%29%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fwww.rex-ticketshop.de%2Ftickets%2Findex.php%3Fid%3D1522&location=Musiktheater+Rex%2C+Fabrikstra%C3%9Fe+10%2C+64625+Bensheim&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Fabrikstra%C3%9Fe%2010%2C%2064625%20Bensheim",
+ "priceValue": 35
+}

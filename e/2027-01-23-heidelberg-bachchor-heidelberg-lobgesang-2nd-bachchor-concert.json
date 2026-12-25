@@ -1,0 +1,35 @@
+{
+ "id": "2027-01-23-heidelberg-bachchor-heidelberg-lobgesang-2nd-bachchor-concert",
+ "checked": "2026-12-25",
+ "name": "Bachchor Heidelberg: Lobgesang (2nd Bachchor concert)",
+ "description": "Bachchor concert in the Peterskirche, Hymns of Praise",
+ "start": "2027-01-23",
+ "end": "2027-01-23",
+ "hours": "19:00 (to about 20:20)",
+ "place": "Peterskirche",
+ "address": "Plöck 70, 69117 Heidelberg",
+ "city": "Heidelberg",
+ "price": "from 20.10 EUR",
+ "size": "small",
+ "status": "ok",
+ "link": "https://www.theaterheidelberg.de/en/programm/22456-hymns-of-praise",
+ "source": "official",
+ "tags": [
+  "classical",
+  "church-concert",
+  "choir"
+ ],
+ "details": "The Bachchor of Theater und Orchester Heidelberg sings the 2nd Bachchor concert of the season, \"Lobgesang\" (Hymns of Praise), in the Peterskirche, the university church in the old town. Saturday 23 January 2027, 19:00, about 80 minutes.\n\nThe theatre page gives no composer list or prices; \"from 20.10 EUR\" is the mvp.de price.",
+ "firstSeen": "2026-12-25",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:19:07.588Z",
+ "history": [],
+ "topic": "local-events",
+ "groups": [
+  "church",
+  "classical"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Bachchor+Heidelberg%3A+Lobgesang+%282nd+Bachchor+concert%29&dates=20270123T190000%2F20270123T210000&details=Bachchor+concert+in+the+Peterskirche%2C+Hymns+of+Praise%0AHours%3A+19%3A00+%28to+about+20%3A20%29%0APrice%3A+from+20.10+EUR%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fwww.theaterheidelberg.de%2Fen%2Fprogramm%2F22456-hymns-of-praise&location=Peterskirche%2C+Pl%C3%B6ck+70%2C+69117+Heidelberg&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Pl%C3%B6ck%2070%2C%2069117%20Heidelberg",
+ "priceValue": 20.1
+}

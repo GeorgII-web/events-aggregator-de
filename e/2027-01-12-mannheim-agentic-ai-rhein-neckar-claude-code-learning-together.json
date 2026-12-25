@@ -1,0 +1,37 @@
+{
+ "id": "2027-01-12-mannheim-agentic-ai-rhein-neckar-claude-code-learning-together",
+ "end": "2027-01-12",
+ "size": "small",
+ "status": "ok",
+ "source": "official",
+ "checked": "2026-12-25",
+ "price": "free",
+ "name": "Agentic AI Rhein-Neckar: Claude Code: Learning Together!",
+ "description": "group session: watching and discussing the DeepLearning.AI Claude Code course together",
+ "start": "2027-01-12",
+ "hours": "17:30-20:00",
+ "place": "Coffee Fellows Mannheim",
+ "address": "F1 1-5, 68159 Mannheim",
+ "city": "Mannheim",
+ "link": "https://www.meetup.com/agentic-ai-in-mannheim/events/317627378/",
+ "note": "English listing; first meetup of a new group (Heidelberg + Mannheim); in person, bring laptop and headphones",
+ "tags": [
+  "meetup",
+  "on-site",
+  "ai",
+  "agents"
+ ],
+ "details": "First meetup of the new community Agentic AI Rhein-Neckar (Heidelberg and Mannheim), a group exploring AI agents together. Instead of a talk, the group attends the DeepLearning.AI course \"Claude Code: A Highly Agentic Coding Assistant\" in person: 10 video lessons, about 2 hours, taught by Elie Schoppik. They watch it in two halves, discuss after each half and complete the quiz together.\n\nSchedule: arrival and set-up 17:30, first half 17:45, break 18:45, second half and quiz 18:55, open discussion, then open networking; end around 20:00. Bring a laptop and headphones. Free RSVP on Meetup; the group is new (this is its first listed event).",
+ "firstSeen": "2026-12-25",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:18:12.274Z",
+ "history": [],
+ "topic": "it-events",
+ "groups": [
+  "tech",
+  "onsite"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Agentic+AI+Rhein-Neckar%3A+Claude+Code%3A+Learning+Together%21&dates=20270112T173000%2F20270112T193000&details=group+session%3A+watching+and+discussing+the+DeepLearning.AI+Claude+Code+course+together%0AEnglish+listing%3B+first+meetup+of+a+new+group+%28Heidelberg+%2B+Mannheim%29%3B+in+person%2C+bring+laptop+and+headphones%0AHours%3A+17%3A30-20%3A00%0APrice%3A+free%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fwww.meetup.com%2Fagentic-ai-in-mannheim%2Fevents%2F317627378%2F&location=Coffee+Fellows+Mannheim%2C+F1+1-5%2C+68159+Mannheim&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=F1%201-5%2C%2068159%20Mannheim",
+ "priceValue": 0
+}

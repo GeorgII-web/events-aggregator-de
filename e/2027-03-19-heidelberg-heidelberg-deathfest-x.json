@@ -1,0 +1,49 @@
+{
+ "id": "2027-03-19-heidelberg-heidelberg-deathfest-x",
+ "place": "halle02",
+ "address": "Zollhofgarten 2, 69115 Heidelberg",
+ "city": "Heidelberg",
+ "end": "2027-03-20",
+ "checked": "2026-12-25",
+ "source": "official",
+ "status": "ok",
+ "name": "Heidelberg Deathfest X",
+ "description": "Two-day death metal festival, 10th edition: Grave, Asphyx, Gorerotted, God Dethroned and 19 more",
+ "start": "2027-03-19",
+ "hours": "Fri doors 16:30, start 17:15; Sat doors 14:00, start 14:35",
+ "price": "from 99.99 EUR (weekend)",
+ "size": "medium",
+ "link": "https://www.newevilmusic.de/heidelberg-deathfest-2027/",
+ "note": "23 bands announced; day tickets from 52.50 EUR (Fri) / 62.50 EUR (Sat) per mvp.de",
+ "tags": [
+  "death-metal",
+  "metal",
+  "festival"
+ ],
+ "bands": [
+  "Grave",
+  "Asphyx",
+  "Gorerotted",
+  "God Dethroned",
+  "Sulphur Aeon",
+  "Kraanium",
+  "Defleshed",
+  "Defeated Sanity",
+  "Putrid Pile",
+  "Gutalax",
+  "Endseeker"
+ ],
+ "details": "Tenth edition of the Heidelberg Deathfest at halle02, two days of old-school to new-school death metal with a death metal market, a chill-out lounge and a food area. Announced: Grave, Asphyx, Gorerotted, God Dethroned, Sulphur Aeon, Kraanium, Gut, Pentacle, Necrotted, Blood, Legacy, Fragments of Unbecoming, Brutal Sphincter, Chordotomy, 5Stabbed4Corpses, Bösedeath, Commander, Defeated Sanity, Defleshed, Endseeker, Gutalax, Home Reared Meat, Putrid Pile (days not assigned on the page).\n\nFriday doors 16:30, start 17:15; Saturday doors 14:00, start 14:35. Presale via Reservix only; the weekend ticket is from 99.99 EUR (mvp.de). The venue is cashless (cards); merch, food and evening box office take cash only. No parking on site.",
+ "firstSeen": "2026-12-25",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:21:06.586Z",
+ "history": [],
+ "topic": "rock-concerts",
+ "groups": [
+  "festival",
+  "rock"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Heidelberg+Deathfest+X&dates=20270319%2F20270321&details=Two-day+death+metal+festival%2C+10th+edition%3A+Grave%2C+Asphyx%2C+Gorerotted%2C+God+Dethroned+and+19+more%0A23+bands+announced%3B+day+tickets+from+52.50+EUR+%28Fri%29+%2F+62.50+EUR+%28Sat%29+per+mvp.de%0AHours%3A+Fri+doors+16%3A30%2C+start+17%3A15%3B+Sat+doors+14%3A00%2C+start+14%3A35%0APrice%3A+from+99.99+EUR+%28weekend%29%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fwww.newevilmusic.de%2Fheidelberg-deathfest-2027%2F&location=halle02%2C+Zollhofgarten+2%2C+69115+Heidelberg&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Zollhofgarten%202%2C%2069115%20Heidelberg",
+ "priceValue": 99.99
+}

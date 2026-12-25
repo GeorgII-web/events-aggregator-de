@@ -1,0 +1,35 @@
+{
+ "id": "2027-02-03-mannheim-kunsthalle-mannheim-mvv-kunstabend",
+ "checked": "2026-12-25",
+ "name": "Kunsthalle Mannheim: MVV Kunstabend",
+ "description": "free evening entry to the art museum on the first Wednesday of the month",
+ "start": "2027-02-03",
+ "end": "2027-02-03",
+ "hours": "18-22",
+ "dateNote": "first Wednesday of the month",
+ "place": "Kunsthalle Mannheim",
+ "address": "Friedrichsplatz 4, 68165 Mannheim",
+ "city": "Mannheim",
+ "price": "free",
+ "size": "medium",
+ "status": "unconfirmed",
+ "link": "https://www.kuma.art/de/ihr-besuch-der-kunsthalle-mannheim/unsere-oeffnungszeiten",
+ "source": "kuma.art (rule), press",
+ "tags": [
+  "museum",
+  "free-entry",
+  "exhibition"
+ ],
+ "details": "On the first Wednesday of every month the Kunsthalle Mannheim is free from 18 to 22 (\"MVV Kunstabend\"), with a special theme each evening. The date is calculated from this rule; the Kunsthalle site blocks scripts and no 2027 programme was found, so unconfirmed. Regular admission is about 14 EUR.",
+ "firstSeen": "2026-12-25",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:19:07.588Z",
+ "history": [],
+ "topic": "local-events",
+ "groups": [
+  "museum"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Kunsthalle+Mannheim%3A+MVV+Kunstabend&dates=20270203%2F20270204&details=free+evening+entry+to+the+art+museum+on+the+first+Wednesday+of+the+month%0ADates%3A+first+Wednesday+of+the+month%0AHours%3A+18-22%0APrice%3A+free%0AStatus%3A+unconfirmed+%28kuma.art+%28rule%29%2C+press%29%0Ahttps%3A%2F%2Fwww.kuma.art%2Fde%2Fihr-besuch-der-kunsthalle-mannheim%2Funsere-oeffnungszeiten&location=Kunsthalle+Mannheim%2C+Friedrichsplatz+4%2C+68165+Mannheim&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Friedrichsplatz%204%2C%2068165%20Mannheim",
+ "priceValue": 0
+}

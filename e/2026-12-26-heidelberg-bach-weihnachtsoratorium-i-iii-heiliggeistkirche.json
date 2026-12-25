@@ -1,0 +1,37 @@
+{
+ "id": "2026-12-26-heidelberg-bach-weihnachtsoratorium-i-iii-heiliggeistkirche",
+ "checked": "2026-12-25",
+ "name": "Bach: Weihnachtsoratorium I-III, Heiliggeistkirche",
+ "description": "Christmas Oratorio parts I-III with the Heiliggeist-Kantorei and chamber orchestra",
+ "start": "2026-12-26",
+ "end": "2026-12-26",
+ "hours": "17:00 (family version 15:30)",
+ "place": "Heiliggeistkirche",
+ "address": "Hauptstraße 189, 69117 Heidelberg",
+ "city": "Heidelberg",
+ "price": "from 17.60 EUR",
+ "size": "medium",
+ "status": "ok",
+ "link": "https://heiliggeist-heidelberg.de/detail/termin/id/1130383-johann-sebastian-bachs-weihnachtsoratorium-bwv-248-teile-i-iii/?vt=1&cb-id=181597",
+ "source": "official",
+ "tags": [
+  "classical",
+  "church-concert",
+  "oratorio",
+  "choir",
+  "orchestra"
+ ],
+ "details": "The Heiliggeist-Kantorei Heidelberg performs the first three parts of Bach's Christmas Oratorio BWV 248 in the Heiliggeistkirche on 26 December at 17:00, with guest singers and the Kammerorchester der Heiliggeistkirche under Michiya Azumi. Soloists: Ryoko Wakatsuki (soprano), Silvia Schmid (alto), Sebastian Hübner (tenor), Teru Yoshihara (bass).\n\nThe church page names Reservix and the box office on the evening; the price (from 17.60 EUR) is from mvp.de. A shorter version for children and families runs the same day at 15:30 (from 13.10 EUR).",
+ "firstSeen": "2026-12-25",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:19:07.588Z",
+ "history": [],
+ "topic": "local-events",
+ "groups": [
+  "church",
+  "classical"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Bach%3A+Weihnachtsoratorium+I-III%2C+Heiliggeistkirche&dates=20261226T170000%2F20261226T190000&details=Christmas+Oratorio+parts+I-III+with+the+Heiliggeist-Kantorei+and+chamber+orchestra%0AHours%3A+17%3A00+%28family+version+15%3A30%29%0APrice%3A+from+17.60+EUR%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fheiliggeist-heidelberg.de%2Fdetail%2Ftermin%2Fid%2F1130383-johann-sebastian-bachs-weihnachtsoratorium-bwv-248-teile-i-iii%2F%3Fvt%3D1%26cb-id%3D181597&location=Heiliggeistkirche%2C+Hauptstra%C3%9Fe+189%2C+69117+Heidelberg&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Hauptstra%C3%9Fe%20189%2C%2069117%20Heidelberg",
+ "priceValue": 17.6
+}

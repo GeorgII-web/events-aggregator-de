@@ -1,0 +1,42 @@
+{
+ "id": "2027-02-18-karlsruhe-objektforum-karlsruhe-special-wer-braucht-noch-programmierer",
+ "end": "2027-02-18",
+ "size": "small",
+ "status": "ok",
+ "source": "official",
+ "checked": "2026-12-25",
+ "price": "free",
+ "name": "ObjektForum Karlsruhe Special: Wer braucht noch Programmierer?",
+ "description": "fishbowl discussion on the AI hype and the future of programming, with buffet",
+ "start": "2027-02-18",
+ "hours": "18:00-21:00",
+ "place": "andrena objects ag, training room 4th floor",
+ "address": "Albert-Nestler-Straße 30, 76131 Karlsruhe",
+ "city": "Karlsruhe",
+ "link": "https://www.meetup.com/objektforumka/events/317846809/",
+ "links": [
+  {
+   "url": "https://www.andrena.de/event/objektforum-special-ki-2027",
+   "label": "andrena.de"
+  }
+ ],
+ "note": "German; discussion instead of a talk; 60 seats, register on andrena.de (not on Meetup)",
+ "tags": [
+  "meetup",
+  "on-site",
+  "ai"
+ ],
+ "details": "Special edition of the ObjektForum by andrena objects: a discussion instead of a talk with Q&A. Dr.-Ing. Sebastian Hahner (formerly KIT, researcher on AI in software engineering, senior software engineer and YouTube author \"skate702\") classifies the AI hype and presents theses from his video \"Wer braucht noch Programmierer?\" and its comments, then an open fishbowl follows; buffet and conversation at the end.\n\nThe organizers invite students, researchers, juniors and experienced developers, software companies and industry. Free of charge, 60 seats; registration runs through the andrena website, not Meetup. Language German (not stated explicitly).",
+ "firstSeen": "2026-12-25",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:18:12.274Z",
+ "history": [],
+ "topic": "it-events",
+ "groups": [
+  "tech",
+  "onsite"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=ObjektForum+Karlsruhe+Special%3A+Wer+braucht+noch+Programmierer%3F&dates=20270218T180000%2F20270218T200000&details=fishbowl+discussion+on+the+AI+hype+and+the+future+of+programming%2C+with+buffet%0AGerman%3B+discussion+instead+of+a+talk%3B+60+seats%2C+register+on+andrena.de+%28not+on+Meetup%29%0AHours%3A+18%3A00-21%3A00%0APrice%3A+free%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fwww.meetup.com%2Fobjektforumka%2Fevents%2F317846809%2F%0Aandrena.de%3A+https%3A%2F%2Fwww.andrena.de%2Fevent%2Fobjektforum-special-ki-2027&location=andrena+objects+ag%2C+training+room+4th+floor%2C+Albert-Nestler-Stra%C3%9Fe+30%2C+76131+Karlsruhe&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Albert-Nestler-Stra%C3%9Fe%2030%2C%2076131%20Karlsruhe",
+ "priceValue": 0
+}

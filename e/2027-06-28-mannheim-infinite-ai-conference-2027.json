@@ -1,0 +1,47 @@
+{
+ "id": "2027-06-28-mannheim-infinite-ai-conference-2027",
+ "end": "2027-06-30",
+ "size": "medium",
+ "status": "ok",
+ "source": "official",
+ "checked": "2026-12-25",
+ "price": "n/a",
+ "name": "Infinite AI Conference 2027",
+ "description": "developer conference on building software with AI: specs, security, agents, quality, governance",
+ "start": "2027-06-28",
+ "dateNote": "workshops 28 Jun, sessions 29-30 Jun",
+ "hours": "n/a",
+ "place": "Congress Center Rosengarten",
+ "address": "Rosengartenpl. 2, 68161 Mannheim",
+ "city": "Mannheim",
+ "link": "https://www.developer-world.de/infinite-ai",
+ "links": [
+  {
+   "url": "https://sessionize.com/iaic-2027/",
+   "label": "Sessionize (CFP)"
+  }
+ ],
+ "rating": "4.4",
+ "website": "http://www.mcon-mannheim.de/",
+ "note": "CFP until 10 Jan 2027, programme expected Feb 2027; co-located with DWX (shared workshops and expo); language not stated",
+ "tags": [
+  "ai",
+  "agents",
+  "conference",
+  "on-site",
+  "security"
+ ],
+ "details": "Independent conference by Ebner Media (developer-world.de) for developers who build software with AI and want to stay in control, held in the m:con Congress Center Rosengarten in Mannheim next to DWX. 28 June is a workshop day; 29 and 30 June are conference days with 36 sessions in six tracks.\n\nTuesday is about setting AI up correctly (spec-first development, securing the autonomous AI engineer with permissions, sandboxing and prompt injection, keeping control of the AI stack: local and hosted models, cost, vendor independence). Wednesday is about mastering AI at scale (orchestrating agents at scale, quality and verification, governance incl. EU AI Act and data protection).\n\nThe call for speakers closes 10 Jan 2027 (talks may be in English), the programme is expected in February 2027, ticket prices are not published on the event page (separate ticket page). IAIC tickets can be extended with DWX conference day III.",
+ "firstSeen": "2026-12-25",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:18:12.274Z",
+ "history": [],
+ "topic": "it-events",
+ "groups": [
+  "conference",
+  "onsite"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Infinite+AI+Conference+2027&dates=20270628%2F20270701&details=developer+conference+on+building+software+with+AI%3A+specs%2C+security%2C+agents%2C+quality%2C+governance%0ACFP+until+10+Jan+2027%2C+programme+expected+Feb+2027%3B+co-located+with+DWX+%28shared+workshops+and+expo%29%3B+language+not+stated%0ADates%3A+workshops+28+Jun%2C+sessions+29-30+Jun%0AHours%3A+n%2Fa%0APrice%3A+n%2Fa%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fwww.developer-world.de%2Finfinite-ai%0ASessionize+%28CFP%29%3A+https%3A%2F%2Fsessionize.com%2Fiaic-2027%2F&location=Congress+Center+Rosengarten%2C+Rosengartenpl.+2%2C+68161+Mannheim&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Rosengartenpl.%202%2C%2068161%20Mannheim",
+ "priceValue": null
+}

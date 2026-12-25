@@ -1,0 +1,41 @@
+{
+ "id": "2027-03-06-morlenbach-tyrant-eyes-album-release-show",
+ "place": "LIVE MUSIC HALL Weiher",
+ "address": "Hauptstraße 73, 69509 Mörlenbach-Weiher",
+ "city": "Mörlenbach",
+ "rating": "4.8",
+ "website": "https://www.live-music-hall-weiher.de/",
+ "end": "2027-03-06",
+ "checked": "2026-12-25",
+ "source": "official",
+ "status": "ok",
+ "name": "Tyrant Eyes: Album Release Show",
+ "description": "album release show of Tyrant Eyes with 0,5 Bullets",
+ "start": "2027-03-06",
+ "hours": "doors 19:00, start 20:00",
+ "price": "15 EUR + fees",
+ "size": "small",
+ "link": "https://live-music-hall-weiher.de/veranstaltung/tyrant-eyes-album-release-show-05-bullets/",
+ "note": "with 0,5 Bullets; genre not stated on the page (mvp.de: Metal & Hard Rock)",
+ "tags": [
+  "metal",
+  "small-concert"
+ ],
+ "bands": [
+  "Tyrant Eyes",
+  "0,5 Bullets"
+ ],
+ "details": "Album release show of Tyrant Eyes with 0,5 Bullets. Doors 19:00, start 20:00, 15 EUR plus fees via Reservix, no sold-out notice (25 Dec). The venue page has no description; mvp.de files it under Metal & Hard Rock.",
+ "firstSeen": "2026-12-25",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:21:06.586Z",
+ "history": [],
+ "topic": "rock-concerts",
+ "groups": [
+  "live",
+  "rock"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Tyrant+Eyes%3A+Album+Release+Show&dates=20270306T200000%2F20270306T220000&details=album+release+show+of+Tyrant+Eyes+with+0%2C5+Bullets%0Awith+0%2C5+Bullets%3B+genre+not+stated+on+the+page+%28mvp.de%3A+Metal+%26+Hard+Rock%29%0AHours%3A+doors+19%3A00%2C+start+20%3A00%0APrice%3A+15+EUR+%2B+fees%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Flive-music-hall-weiher.de%2Fveranstaltung%2Ftyrant-eyes-album-release-show-05-bullets%2F&location=LIVE+MUSIC+HALL+Weiher%2C+Hauptstra%C3%9Fe+73%2C+69509+M%C3%B6rlenbach-Weiher&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Hauptstra%C3%9Fe%2073%2C%2069509%20M%C3%B6rlenbach-Weiher",
+ "priceValue": 15
+}

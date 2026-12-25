@@ -1,0 +1,33 @@
+{
+ "id": "2027-01-01-ludwigshafen-neujahrskonzert-der-deutschen-staatsphilharmonie-ludwigshafen",
+ "checked": "2026-12-25",
+ "name": "Neujahrskonzert der Deutschen Staatsphilharmonie, Ludwigshafen",
+ "description": "New Year concert of the Rhineland-Palatinate state philharmonic",
+ "start": "2027-01-01",
+ "end": "2027-01-01",
+ "hours": "15:00",
+ "place": "Pfalzbau, Konzertsaal",
+ "address": "Berliner Straße 30, 67059 Ludwigshafen am Rhein",
+ "city": "Ludwigshafen",
+ "price": "from 25 EUR",
+ "size": "medium",
+ "status": "ok",
+ "link": "https://www.staatsphilharmonie.de/de/programm",
+ "source": "official",
+ "tags": [
+  "classical",
+  "orchestra"
+ ],
+ "details": "The Deutsche Staatsphilharmonie Rheinland-Pfalz plays its New Year concert in the Pfalzbau concert hall in Ludwigshafen on Friday 1 January 2027 at 15:00; tickets via Reservix (from 25 EUR per mvp.de). The orchestra repeats the programme in Pirmasens (2 Jan) and Zweibrücken (3 Jan).\n\nThe orchestra's programme page lists date, time and ticket link but no programme or soloists.",
+ "firstSeen": "2026-12-25",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:19:07.588Z",
+ "history": [],
+ "topic": "local-events",
+ "groups": [
+  "classical"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Neujahrskonzert+der+Deutschen+Staatsphilharmonie%2C+Ludwigshafen&dates=20270101T150000%2F20270101T170000&details=New+Year+concert+of+the+Rhineland-Palatinate+state+philharmonic%0AHours%3A+15%3A00%0APrice%3A+from+25+EUR%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fwww.staatsphilharmonie.de%2Fde%2Fprogramm&location=Pfalzbau%2C+Konzertsaal%2C+Berliner+Stra%C3%9Fe+30%2C+67059+Ludwigshafen+am+Rhein&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Berliner%20Stra%C3%9Fe%2030%2C%2067059%20Ludwigshafen%20am%20Rhein",
+ "priceValue": 25
+}

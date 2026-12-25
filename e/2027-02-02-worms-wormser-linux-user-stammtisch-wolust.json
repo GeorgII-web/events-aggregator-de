@@ -1,0 +1,38 @@
+{
+ "id": "2027-02-02-worms-wormser-linux-user-stammtisch-wolust",
+ "end": "2027-02-02",
+ "size": "small",
+ "status": "ok",
+ "source": "official",
+ "checked": "2026-12-25",
+ "price": "free",
+ "name": "Wormser Linux User Stammtisch (WoLUST)",
+ "description": "monthly Linux regulars' table in Worms",
+ "start": "2027-02-02",
+ "hours": "19:30",
+ "place": "Times Café",
+ "address": "Ludwigsplatz 1, 67547 Worms",
+ "city": "Worms",
+ "link": "https://wolust.de/",
+ "rating": "4.3",
+ "website": "http://www.timescafe.de/",
+ "note": "German; first Tuesday of the month; next 2 Mar",
+ "tags": [
+  "meetup",
+  "on-site",
+  "devops"
+ ],
+ "details": "Informal monthly meeting of Linux users in Worms (Timescafe, Ludwigsplatz). Topics are mostly free: current experiences from work, school or hobby projects with Linux; anyone interested in Linux can join the table.\n\nFood and drinks are paid by each guest. Dates are listed on the group home page (5 Jan, 2 Feb, 2 Mar 2027, 19:30).",
+ "firstSeen": "2026-12-25",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:18:12.274Z",
+ "history": [],
+ "topic": "it-events",
+ "groups": [
+  "tech",
+  "onsite"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Wormser+Linux+User+Stammtisch+%28WoLUST%29&dates=20270202T193000%2F20270202T213000&details=monthly+Linux+regulars%27+table+in+Worms%0AGerman%3B+first+Tuesday+of+the+month%3B+next+2+Mar%0AHours%3A+19%3A30%0APrice%3A+free%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fwolust.de%2F&location=Times+Caf%C3%A9%2C+Ludwigsplatz+1%2C+67547+Worms&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Ludwigsplatz%201%2C%2067547%20Worms",
+ "priceValue": 0
+}

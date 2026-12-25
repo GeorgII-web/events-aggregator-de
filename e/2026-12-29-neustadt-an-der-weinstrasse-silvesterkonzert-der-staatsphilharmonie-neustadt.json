@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-29-neustadt-an-der-weinstrasse-silvesterkonzert-der-staatsphilharmonie-neustadt",
+ "checked": "2026-12-25",
+ "name": "Silvesterkonzert der Staatsphilharmonie, Neustadt",
+ "description": "New Year's Eve concert of the state philharmonic in the Saalbau, matinee and evening",
+ "start": "2026-12-29",
+ "end": "2026-12-29",
+ "hours": "11:00 and 19:30",
+ "place": "Saalbau Neustadt",
+ "address": "Mußbachstraße 1, 67433 Neustadt an der Weinstraße",
+ "city": "Neustadt an der Weinstraße",
+ "price": "n/a",
+ "size": "medium",
+ "status": "ok",
+ "link": "https://www.staatsphilharmonie.de/de/programm",
+ "source": "official",
+ "tags": [
+  "classical",
+  "orchestra"
+ ],
+ "details": "The Deutsche Staatsphilharmonie Rheinland-Pfalz plays its Silvesterkonzert twice in the Saalbau in Neustadt an der Weinstraße on Tuesday 29 December 2026, at 11:00 and 19:30; tickets via ticket-regional.de. The orchestra page shows no programme, soloists or prices.",
+ "firstSeen": "2026-12-25",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:19:07.588Z",
+ "history": [],
+ "topic": "local-events",
+ "groups": [
+  "classical"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Silvesterkonzert+der+Staatsphilharmonie%2C+Neustadt&dates=20261229T110000%2F20261229T130000&details=New+Year%27s+Eve+concert+of+the+state+philharmonic+in+the+Saalbau%2C+matinee+and+evening%0AHours%3A+11%3A00+and+19%3A30%0APrice%3A+n%2Fa%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fwww.staatsphilharmonie.de%2Fde%2Fprogramm&location=Saalbau+Neustadt%2C+Mu%C3%9Fbachstra%C3%9Fe+1%2C+67433+Neustadt+an+der+Weinstra%C3%9Fe&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Mu%C3%9Fbachstra%C3%9Fe%201%2C%2067433%20Neustadt%20an%20der%20Weinstra%C3%9Fe",
+ "priceValue": null
+}

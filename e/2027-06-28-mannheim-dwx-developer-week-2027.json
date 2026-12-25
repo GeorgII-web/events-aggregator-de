@@ -8,13 +8,13 @@
  "place": "Congress Center Rosengarten",
  "address": "Rosengartenpl. 2, 68161 Mannheim",
  "city": "Mannheim",
- "price": "n/a",
+ "price": "from 1425 EUR + VAT",
  "size": "big",
  "status": "ok",
  "link": "https://www.developer-world.de/dwx",
  "source": "official",
- "checked": "2026-11-16",
- "note": "workshops 28 Jun, sessions 29 Jun – 1 Jul",
+ "checked": "2026-12-25",
+ "note": "German site, English version available; early-bird 1,425 EUR (3 conference days, regular 1,850 EUR) until 17 Feb 2027; XL ticket with a workshop day 2,105 EUR early-bird; CFP until 10 Jan 2027; co-located with Infinite AI Conference",
  "rating": "4.4",
  "website": "http://www.mcon-mannheim.de/",
  "tags": [
@@ -27,10 +27,10 @@
   "cloud",
   "web"
  ],
- "details": "DWX (Developer Week) is one of the largest German developer conferences, \"the conference for AI, cloud, web and .NET development\". Workshop day Monday 28 June 2027, sessions Tuesday 29 June to Thursday 1 July 2027 at the m:con Congress Center Rosengarten in Mannheim.\n\nTracks cover .NET, web, cloud, DevOps and AI. The 2027 programme and prices were not published as of 1 Nov 2026 (the official page still shows the 2026 programme).",
+ "details": "DWX (Developer Week) is one of the largest German developer conferences, \"the conference for AI, cloud, web and .NET development\". Workshop day Monday 28 June 2027, sessions Tuesday 29 June to Thursday 1 July 2027 at the m:con Congress Center Rosengarten in Mannheim. The organizer cites more than 2,000 attendees, 150+ speakers, 12 workshops and 21 tracks; main topics include agentic AI, testing of AI-generated code, security and supply chain, platform engineering and product ownership.\n\nPrices on the official page (all net): three conference days 1,425 EUR instead of 1,850 EUR until 17 Feb 2027; XL ticket with a workshop day 2,105 EUR instead of 2,535 EUR. The call for speakers runs until 10 Jan 2027 (Sessionize). The Infinite AI Conference runs in the same place from 28 to 30 June with a shared workshop programme and expo. The site is in German with an English version; the talk language is not stated.",
  "firstSeen": "2026-11-01",
- "lastSeen": "2026-11-30",
- "updatedAt": "2026-11-02T18:46:41.746Z",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:18:12.274Z",
  "history": [
   {
    "date": "2026-11-01",
@@ -83,14 +83,33 @@
      "it-conferences/2027-06-28-mannheim-dwx-developer-world-experience-2027"
     ]
    }
+  },
+  {
+   "date": "2026-12-25",
+   "at": "2026-12-25T18:18:12.274Z",
+   "changes": {
+    "price": [
+     "n/a",
+     "from 1425 EUR + VAT"
+    ],
+    "note": [
+     "workshops 28 Jun, sessions 29 Jun – 1 Jul",
+     "German site, English version available; early-bird 1,425 EUR (3 conference days, regular 1,850 EUR) until 17 Feb 2027; XL ticket with a workshop day 2,105 EUR early-bird; CFP until 10 Jan 2027; co-located with Infinite AI Conference"
+    ],
+    "dateNote": [
+     null,
+     "workshops 28 Jun, sessions 29 Jun – 1 Jul"
+    ]
+   }
   }
  ],
+ "dateNote": "workshops 28 Jun, sessions 29 Jun – 1 Jul",
  "topic": "it-events",
  "groups": [
   "conference",
   "onsite"
  ],
- "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=DWX+Developer+Week+2027&dates=20270628%2F20270702&details=large+developer+conference+for+AI%2C+cloud%2C+web+and+.NET+development%0Aworkshops+28+Jun%2C+sessions+29+Jun+%E2%80%93+1+Jul%0AHours%3A+n%2Fa%0APrice%3A+n%2Fa%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fwww.developer-world.de%2Fdwx&location=Congress+Center+Rosengarten%2C+Rosengartenpl.+2%2C+68161+Mannheim&ctz=Europe%2FBerlin",
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=DWX+Developer+Week+2027&dates=20270628%2F20270702&details=large+developer+conference+for+AI%2C+cloud%2C+web+and+.NET+development%0AGerman+site%2C+English+version+available%3B+early-bird+1%2C425+EUR+%283+conference+days%2C+regular+1%2C850+EUR%29+until+17+Feb+2027%3B+XL+ticket+with+a+workshop+day+2%2C105+EUR+early-bird%3B+CFP+until+10+Jan+2027%3B+co-located+with+Infinite+AI+Conference%0ADates%3A+workshops+28+Jun%2C+sessions+29+Jun+%E2%80%93+1+Jul%0AHours%3A+n%2Fa%0APrice%3A+from+1425+EUR+%2B+VAT%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fwww.developer-world.de%2Fdwx&location=Congress+Center+Rosengarten%2C+Rosengartenpl.+2%2C+68161+Mannheim&ctz=Europe%2FBerlin",
  "mapsLink": "https://www.google.com/maps/search/?api=1&query=Rosengartenpl.%202%2C%2068161%20Mannheim",
- "priceValue": null
+ "priceValue": 1425
 }

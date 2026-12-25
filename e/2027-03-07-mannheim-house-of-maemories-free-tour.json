@@ -1,0 +1,35 @@
+{
+ "id": "2027-03-07-mannheim-house-of-maemories-free-tour",
+ "checked": "2026-12-25",
+ "name": "House of MAEMORIES: free tour",
+ "description": "free guided tour in the Franklin district history house",
+ "start": "2027-03-07",
+ "end": "2027-03-07",
+ "hours": "14:00",
+ "place": "House of MAEMORIES",
+ "address": "Abraham-Lincoln-Allee 5, 68309 Mannheim",
+ "city": "Mannheim",
+ "price": "free tour",
+ "size": "small",
+ "status": "ok",
+ "link": "https://www.marchivum.de/de/kalender-z",
+ "source": "official",
+ "tags": [
+  "museum",
+  "free-entry",
+  "guided-tour"
+ ],
+ "details": "A free guided tour on the first Sunday of the month (7 March 2027, 14:00, no registration) in the MARCHIVUM's House of MAEMORIES on the former US Franklin barracks site; the permanent exhibition is open Sundays 13-17. The date follows the MARCHIVUM calendar rule (first Sunday of each month).",
+ "firstSeen": "2026-12-25",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:19:07.588Z",
+ "history": [],
+ "topic": "local-events",
+ "groups": [
+  "castle",
+  "museum"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=House+of+MAEMORIES%3A+free+tour&dates=20270307T140000%2F20270307T160000&details=free+guided+tour+in+the+Franklin+district+history+house%0AHours%3A+14%3A00%0APrice%3A+free+tour%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fwww.marchivum.de%2Fde%2Fkalender-z&location=House+of+MAEMORIES%2C+Abraham-Lincoln-Allee+5%2C+68309+Mannheim&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Abraham-Lincoln-Allee%205%2C%2068309%20Mannheim",
+ "priceValue": 0
+}

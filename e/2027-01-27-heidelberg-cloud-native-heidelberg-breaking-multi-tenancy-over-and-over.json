@@ -1,0 +1,38 @@
+{
+ "id": "2027-01-27-heidelberg-cloud-native-heidelberg-breaking-multi-tenancy-over-and-over",
+ "end": "2027-01-27",
+ "size": "medium",
+ "status": "ok",
+ "source": "official",
+ "checked": "2026-12-25",
+ "price": "free",
+ "name": "Cloud Native Heidelberg: Breaking Multi-Tenancy Over and Over",
+ "description": "two talks: exploits breaking Kubernetes multi-tenancy, and Cloud Foundry on Kubernetes",
+ "start": "2027-01-27",
+ "hours": "18:30-22:00",
+ "place": "ERNW Research GmbH",
+ "address": "George-Boole-Weg 4, 69124 Heidelberg",
+ "city": "Heidelberg",
+ "link": "https://ocgroups.dev/cncf/group/cncf-heidelberg/event/yvmjwga",
+ "note": "language not stated; free RSVP, capacity 100; co-hosted with Cloud Native Karlsruhe; page shows a \"Sold out\" badge while the RSVP tier reads \"Available now\"",
+ "tags": [
+  "meetup",
+  "on-site",
+  "kubernetes",
+  "cloud",
+  "security"
+ ],
+ "details": "Joint evening of the CNCF chapters Cloud Native Heidelberg and Cloud Native Karlsruhe, hosted by the security company ERNW. First talk: \"Breaking Multi-Tenancy Over and Over, and What We Can Learn From This\" about unobvious multi-tenancy in clusters (ML workloads, pipelines), with real-world exploits in Kubeflow, Istio and Traefik that cross namespace and workload boundaries, and a method for assessing such environments. Second talk: \"Cloud Foundry on Kubernetes: A PaaS Developer Experience on Your Clusters\" with a live demo of deploying it as Helm charts and pushing a sample app.\n\nIn person, free RSVP on the group page, capacity 100. As of 25 Dec the event page shows a \"Sold out\" badge although the RSVP ticket says \"Available now\": check before going. Speaker names are not listed.",
+ "firstSeen": "2026-12-25",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:18:12.274Z",
+ "history": [],
+ "topic": "it-events",
+ "groups": [
+  "tech",
+  "onsite"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Cloud+Native+Heidelberg%3A+Breaking+Multi-Tenancy+Over+and+Over&dates=20270127T183000%2F20270127T203000&details=two+talks%3A+exploits+breaking+Kubernetes+multi-tenancy%2C+and+Cloud+Foundry+on+Kubernetes%0Alanguage+not+stated%3B+free+RSVP%2C+capacity+100%3B+co-hosted+with+Cloud+Native+Karlsruhe%3B+page+shows+a+%22Sold+out%22+badge+while+the+RSVP+tier+reads+%22Available+now%22%0AHours%3A+18%3A30-22%3A00%0APrice%3A+free%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Focgroups.dev%2Fcncf%2Fgroup%2Fcncf-heidelberg%2Fevent%2Fyvmjwga&location=ERNW+Research+GmbH%2C+George-Boole-Weg+4%2C+69124+Heidelberg&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=George-Boole-Weg%204%2C%2069124%20Heidelberg",
+ "priceValue": 0
+}

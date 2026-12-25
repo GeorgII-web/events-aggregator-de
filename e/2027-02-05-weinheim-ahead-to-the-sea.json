@@ -13,27 +13,48 @@
  "status": "ok",
  "link": "https://cafecentral.de/konzert/ahead-to-the-sea/",
  "source": "official",
- "checked": "2026-11-30",
- "note": "with the singer of Across the Border",
+ "checked": "2026-12-25",
+ "note": "with the singer of Across the Border; support: Cup of Colcannon",
  "tags": [
   "punk",
   "celtic-punk",
   "small-concert"
  ],
  "bands": [
-  "Ahead to the Sea"
+  "Ahead to the Sea",
+  "Cup of Colcannon"
  ],
  "details": "Ahead to the Sea, a seven-piece folk punk band from Freiburg formed in 2003 out of the folk punk band Across the Border (its singer is on stage), mix Celtic folk, punk rock and off-beat with fiddle, accordion and flute.\n\nDoors 19:00, start 20:00; the venue page names no price yet (as of 16 Nov).",
  "firstSeen": "2026-11-16",
- "lastSeen": "2026-11-30",
- "updatedAt": "2026-11-16T21:17:50.526Z",
- "history": [],
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:21:06.586Z",
+ "history": [
+  {
+   "date": "2026-12-25",
+   "at": "2026-12-25T18:21:06.586Z",
+   "changes": {
+    "note": [
+     "with the singer of Across the Border",
+     "with the singer of Across the Border; support: Cup of Colcannon"
+    ],
+    "bands": [
+     [
+      "Ahead to the Sea"
+     ],
+     [
+      "Ahead to the Sea",
+      "Cup of Colcannon"
+     ]
+    ]
+   }
+  }
+ ],
  "topic": "rock-concerts",
  "groups": [
   "live",
   "rock"
  ],
- "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Ahead+to+the+Sea&dates=20270205T200000%2F20270205T220000&details=Freiburg+folk+punk+band%2C+seven+piece+with+fiddle+and+accordion%0Awith+the+singer+of+Across+the+Border%0AHours%3A+doors+19%3A00%2C+start+20%3A00%0APrice%3A+n%2Fa%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fcafecentral.de%2Fkonzert%2Fahead-to-the-sea%2F&location=Caf%C3%A9+Central%2C+Bahnhofstra%C3%9Fe+19%2C+69469+Weinheim&ctz=Europe%2FBerlin",
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Ahead+to+the+Sea&dates=20270205T200000%2F20270205T220000&details=Freiburg+folk+punk+band%2C+seven+piece+with+fiddle+and+accordion%0Awith+the+singer+of+Across+the+Border%3B+support%3A+Cup+of+Colcannon%0AHours%3A+doors+19%3A00%2C+start+20%3A00%0APrice%3A+n%2Fa%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fcafecentral.de%2Fkonzert%2Fahead-to-the-sea%2F&location=Caf%C3%A9+Central%2C+Bahnhofstra%C3%9Fe+19%2C+69469+Weinheim&ctz=Europe%2FBerlin",
  "mapsLink": "https://www.google.com/maps/search/?api=1&query=Bahnhofstra%C3%9Fe%2019%2C%2069469%20Weinheim",
  "priceValue": null
 }

@@ -1,0 +1,37 @@
+{
+ "id": "2027-01-19-karlsruhe-tech-talk-karlsruhe-ai-cost-optimization",
+ "end": "2027-01-19",
+ "size": "small",
+ "status": "ok",
+ "source": "official",
+ "checked": "2026-12-25",
+ "price": "free",
+ "name": "Tech Talk Karlsruhe: AI Cost Optimization",
+ "description": "talk on what AI coding agents cost and where the biggest savings are, five cost layers",
+ "start": "2027-01-19",
+ "hours": "17:45-19:15",
+ "place": "codecentric AG",
+ "address": "Gartenstraße 69a, 76135 Karlsruhe",
+ "city": "Karlsruhe",
+ "link": "https://www.meetup.com/tech-talk-karlsruhe/events/317872925/",
+ "note": "German; speaker Ralf Brauchler; pizza afterwards; same evening as Green Software Development Karlsruhe",
+ "tags": [
+  "meetup",
+  "on-site",
+  "ai",
+  "agents"
+ ],
+ "details": "Talk \"Was kostet dein Agent? AI (Cost) Optimization auf fünf Ebenen\" by Ralf Brauchler. AI costs arise on five levels: environment, agent harness, model, runtime location and access. The talk argues that the biggest levers are not where one looks first: the harness decides how many tokens are sent (including the full session history at every step), access decides what a token costs and whether it can be measured, and the model is only one of five factors (about a factor of 100 in price between the cheapest and the most expensive cloud model, at a few percent difference in common coding benchmarks).\n\nIt includes numbers from own measurements and a before/after comparison of the same task. Held in German at codecentric Karlsruhe: arrival 17:45, welcome and talk 18:00, networking with pizza from 18:45. Free RSVP on Meetup.",
+ "firstSeen": "2026-12-25",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:18:12.274Z",
+ "history": [],
+ "topic": "it-events",
+ "groups": [
+  "tech",
+  "onsite"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Tech+Talk+Karlsruhe%3A+AI+Cost+Optimization&dates=20270119T174500%2F20270119T194500&details=talk+on+what+AI+coding+agents+cost+and+where+the+biggest+savings+are%2C+five+cost+layers%0AGerman%3B+speaker+Ralf+Brauchler%3B+pizza+afterwards%3B+same+evening+as+Green+Software+Development+Karlsruhe%0AHours%3A+17%3A45-19%3A15%0APrice%3A+free%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fwww.meetup.com%2Ftech-talk-karlsruhe%2Fevents%2F317872925%2F&location=codecentric+AG%2C+Gartenstra%C3%9Fe+69a%2C+76135+Karlsruhe&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Gartenstra%C3%9Fe%2069a%2C%2076135%20Karlsruhe",
+ "priceValue": 0
+}

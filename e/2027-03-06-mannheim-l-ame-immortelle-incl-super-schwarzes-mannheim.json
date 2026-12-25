@@ -1,0 +1,36 @@
+{
+ "id": "2027-03-06-mannheim-l-ame-immortelle-incl-super-schwarzes-mannheim",
+ "place": "MS Connexion Complex",
+ "address": "Angelstraße 33, 68199 Mannheim",
+ "city": "Mannheim",
+ "rating": "4.3",
+ "end": "2027-03-06",
+ "checked": "2026-12-25",
+ "source": "official",
+ "status": "ok",
+ "name": "L'Âme Immortelle (incl. Super Schwarzes Mannheim)",
+ "description": "Austrian dark wave band live, followed by the goth party Super Schwarzes Mannheim",
+ "start": "2027-03-06",
+ "hours": "live act start 19:00; party from 22:00",
+ "price": "from 52.80 EUR (mvp.de)",
+ "size": "medium",
+ "link": "https://www.msconnexion.com/event/l-ame-immortelle-inkl-ssm-kopie.html",
+ "note": "support tba; goth / dark wave rather than rock; 18+",
+ "tags": [
+  "dark-wave",
+  "goth"
+ ],
+ "bands": [
+  "L'Âme Immortelle"
+ ],
+ "details": "MS Connexion Complex page: L'Âme Immortelle live from 19:00, support to be announced, then Super Schwarzes Mannheim on five floors from 22:00 (SSM-only entry 15 EUR in advance). Entry 18+. The page shows no concert price; mvp.de lists tickets from 52.80 EUR. No sold-out notice (25 Dec).",
+ "firstSeen": "2026-12-25",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:21:06.586Z",
+ "history": [],
+ "topic": "rock-concerts",
+ "groups": [],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=L%27%C3%82me+Immortelle+%28incl.+Super+Schwarzes+Mannheim%29&dates=20270306T190000%2F20270306T210000&details=Austrian+dark+wave+band+live%2C+followed+by+the+goth+party+Super+Schwarzes+Mannheim%0Asupport+tba%3B+goth+%2F+dark+wave+rather+than+rock%3B+18%2B%0AHours%3A+live+act+start+19%3A00%3B+party+from+22%3A00%0APrice%3A+from+52.80+EUR+%28mvp.de%29%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fwww.msconnexion.com%2Fevent%2Fl-ame-immortelle-inkl-ssm-kopie.html&location=MS+Connexion+Complex%2C+Angelstra%C3%9Fe+33%2C+68199+Mannheim&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Angelstra%C3%9Fe%2033%2C%2068199%20Mannheim",
+ "priceValue": 52.8
+}

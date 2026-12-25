@@ -1,0 +1,39 @@
+{
+ "id": "2027-03-05-weinheim-guana-batz",
+ "place": "Café Central",
+ "address": "Bahnhofstraße 19, 69469 Weinheim",
+ "city": "Weinheim",
+ "end": "2027-03-05",
+ "checked": "2026-12-25",
+ "source": "official",
+ "status": "ok",
+ "name": "Guana Batz",
+ "description": "psychobilly veterans from London, active since 1982",
+ "start": "2027-03-05",
+ "hours": "doors 19:00, start 20:00",
+ "price": "n/a",
+ "size": "small",
+ "link": "https://cafecentral.de/konzert/guana-batz/",
+ "note": "tickets via LoveYourArtist",
+ "tags": [
+  "psychobilly",
+  "punk",
+  "small-concert"
+ ],
+ "bands": [
+  "Guana Batz"
+ ],
+ "details": "Psychobilly band formed in London in 1982, one of the genre's most successful acts; the set should include songs from the 2020 album \"Back to the Jungle\" and older favourites. Doors 19:00, start 20:00, tickets available via LoveYourArtist, no price on the page (25 Dec).",
+ "firstSeen": "2026-12-25",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:21:06.586Z",
+ "history": [],
+ "topic": "rock-concerts",
+ "groups": [
+  "live",
+  "rock"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Guana+Batz&dates=20270305T200000%2F20270305T220000&details=psychobilly+veterans+from+London%2C+active+since+1982%0Atickets+via+LoveYourArtist%0AHours%3A+doors+19%3A00%2C+start+20%3A00%0APrice%3A+n%2Fa%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fcafecentral.de%2Fkonzert%2Fguana-batz%2F&location=Caf%C3%A9+Central%2C+Bahnhofstra%C3%9Fe+19%2C+69469+Weinheim&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Bahnhofstra%C3%9Fe%2019%2C%2069469%20Weinheim",
+ "priceValue": null
+}

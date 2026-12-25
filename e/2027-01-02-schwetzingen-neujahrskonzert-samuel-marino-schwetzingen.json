@@ -1,0 +1,35 @@
+{
+ "id": "2027-01-02-schwetzingen-neujahrskonzert-samuel-marino-schwetzingen",
+ "checked": "2026-12-25",
+ "name": "Neujahrskonzert Samuel Mariño, Schwetzingen",
+ "description": "New Year gala with sopranist Samuel Mariño in the rococo palace theatre",
+ "start": "2027-01-02",
+ "end": "2027-01-02",
+ "hours": "17:00",
+ "place": "Rokokotheater, Schloss Schwetzingen",
+ "address": "Schloss-Straße 2, 68723 Schwetzingen",
+ "city": "Schwetzingen",
+ "price": "from 23 EUR",
+ "size": "small",
+ "status": "unconfirmed",
+ "link": "https://www.mvp.de/ludwigshafen-am-rhein/veranstaltungen/neujahrskonzert-samuel-marino-rokokotheater-schwetzingen/",
+ "source": "mvp.de",
+ "tags": [
+  "classical",
+  "orchestra",
+  "heritage"
+ ],
+ "details": "The New Year gala of the Heidelberger Sinfoniker with the sopranist Samuel Mariño (conductor Michael Hofstetter) in the Rokokotheater of Schwetzingen Palace, Saturday 2 January 2027, 17:00; Rossini, Offenbach, Strauss and more. The same programme plays in Heidelberg on 1 January.\n\nSeen on mvp.de and event portals, from 23 EUR; organizer page not opened, so unconfirmed.",
+ "firstSeen": "2026-12-25",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:19:07.588Z",
+ "history": [],
+ "topic": "local-events",
+ "groups": [
+  "castle",
+  "classical"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Neujahrskonzert+Samuel+Mari%C3%B1o%2C+Schwetzingen&dates=20270102T170000%2F20270102T190000&details=New+Year+gala+with+sopranist+Samuel+Mari%C3%B1o+in+the+rococo+palace+theatre%0AHours%3A+17%3A00%0APrice%3A+from+23+EUR%0AStatus%3A+unconfirmed+%28mvp.de%29%0Ahttps%3A%2F%2Fwww.mvp.de%2Fludwigshafen-am-rhein%2Fveranstaltungen%2Fneujahrskonzert-samuel-marino-rokokotheater-schwetzingen%2F&location=Rokokotheater%2C+Schloss+Schwetzingen%2C+Schloss-Stra%C3%9Fe+2%2C+68723+Schwetzingen&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Schloss-Stra%C3%9Fe%202%2C%2068723%20Schwetzingen",
+ "priceValue": 23
+}

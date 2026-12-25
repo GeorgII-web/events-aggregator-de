@@ -1,0 +1,36 @@
+{
+ "id": "2027-01-06-ladenburg-weihnachtsoratorium-kompakt-stadtkirche-ladenburg",
+ "checked": "2026-12-25",
+ "name": "Weihnachtsoratorium kompakt, Stadtkirche Ladenburg",
+ "description": "Epiphany concert: Christmas Oratorio excerpts with chamber choir and saxophone ensemble",
+ "start": "2027-01-06",
+ "end": "2027-01-06",
+ "hours": "17:00 (doors 16:30)",
+ "place": "Evangelische Stadtkirche",
+ "address": "Kirchenstraße 28, 68526 Ladenburg",
+ "city": "Ladenburg",
+ "price": "from 20 EUR",
+ "size": "small",
+ "status": "unconfirmed",
+ "link": "https://www.mvp.de/baden-wuerttemberg/veranstaltungen/weihnachtsoratorium-kompakt-das-meisterwerk-mit-saxophon-ensemble-und-chor-ladenburg/",
+ "source": "mvp.de",
+ "tags": [
+  "classical",
+  "church-concert",
+  "choir",
+  "oratorio"
+ ],
+ "details": "A long-running Ladenburg Epiphany concert: the Kammerchor des Kettenheimer Hofs and the Tübinger Saxophon-Ensemble, conducted by Toni Scholl (Musikhochschule Mannheim), play excerpts of Bach's Christmas Oratorio. Wednesday 6 January 2027, 17:00, Evangelische Stadtkirche; from 20 EUR, early booking advised; wheelchair accessible.\n\nSeen on mvp.de only (ladenburg.de not checked), so unconfirmed.",
+ "firstSeen": "2026-12-25",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:19:07.588Z",
+ "history": [],
+ "topic": "local-events",
+ "groups": [
+  "church",
+  "classical"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Weihnachtsoratorium+kompakt%2C+Stadtkirche+Ladenburg&dates=20270106T170000%2F20270106T190000&details=Epiphany+concert%3A+Christmas+Oratorio+excerpts+with+chamber+choir+and+saxophone+ensemble%0AHours%3A+17%3A00+%28doors+16%3A30%29%0APrice%3A+from+20+EUR%0AStatus%3A+unconfirmed+%28mvp.de%29%0Ahttps%3A%2F%2Fwww.mvp.de%2Fbaden-wuerttemberg%2Fveranstaltungen%2Fweihnachtsoratorium-kompakt-das-meisterwerk-mit-saxophon-ensemble-und-chor-ladenburg%2F&location=Evangelische+Stadtkirche%2C+Kirchenstra%C3%9Fe+28%2C+68526+Ladenburg&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Kirchenstra%C3%9Fe%2028%2C%2068526%20Ladenburg",
+ "priceValue": 20
+}

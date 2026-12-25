@@ -1,0 +1,41 @@
+{
+ "id": "2027-01-19-karlsruhe-green-software-development-karlsruhe-wie-nachhaltig-ist-selbst-gehostete-ki",
+ "end": "2027-01-19",
+ "size": "small",
+ "status": "ok",
+ "source": "official",
+ "checked": "2026-12-25",
+ "price": "free",
+ "name": "Green Software Development Karlsruhe: Wie nachhaltig ist selbst gehostete KI?",
+ "description": "two talks on local AI on GPUs and on-device AI on NPU laptops, and their environmental footprint",
+ "start": "2027-01-19",
+ "hours": "18:00-21:00",
+ "place": "bluehands GmbH & Co.mmunication KG",
+ "address": "Waldstr. 63, 76133 Karlsruhe",
+ "city": "Karlsruhe",
+ "link": "https://www.meetup.com/green-software-development-karlsruhe/events/317907110/",
+ "rating": "5.0",
+ "website": "https://www.bluehands.de/",
+ "note": "German; hybrid (choose on-site or online at RSVP); same evening as Tech Talk Karlsruhe",
+ "tags": [
+  "meetup",
+  "on-site",
+  "online",
+  "ai",
+  "ml"
+ ],
+ "details": "Meetup on AI beyond the cloud: self-hosted and on-device AI and what their environmental balance looks like. Moritz Besser shows what runs locally on hardware such as an RTX 3090 or a DGX Spark, which use cases work and why utilisation of dedicated hardware matters for the footprint. Aydin covers on-device AI on the NPUs of Qualcomm laptops: use cases, limits and models that work.\n\nDoors and networking 18:00, talks from 18:30 with a short break, end around 21:00. Hybrid as always: pick on-site or online when you RSVP on Meetup.",
+ "firstSeen": "2026-12-25",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:18:12.274Z",
+ "history": [],
+ "topic": "it-events",
+ "groups": [
+  "tech",
+  "online",
+  "onsite"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Green+Software+Development+Karlsruhe%3A+Wie+nachhaltig+ist+selbst+gehostete+KI%3F&dates=20270119T180000%2F20270119T200000&details=two+talks+on+local+AI+on+GPUs+and+on-device+AI+on+NPU+laptops%2C+and+their+environmental+footprint%0AGerman%3B+hybrid+%28choose+on-site+or+online+at+RSVP%29%3B+same+evening+as+Tech+Talk+Karlsruhe%0AHours%3A+18%3A00-21%3A00%0APrice%3A+free%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fwww.meetup.com%2Fgreen-software-development-karlsruhe%2Fevents%2F317907110%2F&location=bluehands+GmbH+%26+Co.mmunication+KG%2C+Waldstr.+63%2C+76133+Karlsruhe&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Waldstr.%2063%2C%2076133%20Karlsruhe",
+ "priceValue": 0
+}

@@ -1,0 +1,40 @@
+{
+ "id": "2027-01-08-weinheim-rummelsnuff-asbach",
+ "place": "Café Central",
+ "address": "Bahnhofstraße 19, 69469 Weinheim",
+ "city": "Weinheim",
+ "end": "2027-01-08",
+ "checked": "2026-12-25",
+ "source": "official",
+ "status": "ok",
+ "name": "Rummelsnuff & Asbach",
+ "description": "electro-punk \"Schunkelpogo\" harbour-tavern night with Rummelsnuff and Asbach",
+ "start": "2027-01-08",
+ "hours": "doors 19:00, start 20:00",
+ "price": "25 EUR (box office)",
+ "size": "small",
+ "link": "https://cafecentral.de/konzert/rummelsnuff/",
+ "note": "page text says 9 Jan, header and programme say Fri 8 Jan",
+ "tags": [
+  "punk",
+  "electro-punk",
+  "small-concert"
+ ],
+ "bands": [
+  "Rummelsnuff",
+  "Asbach"
+ ],
+ "details": "Rummelsnuff and his sidekick Asbach turn Café Central into a harbour tavern: sea-themed songs, sad-to-silly ballads and danceable electro-punk (\"Schunkelpogo\") with the audience involved.\n\nDoors 19:00, start 20:00, 25 EUR at the box office, tickets available (25 Dec). The page header and the programme say Fri 8 Jan 2027, one line in the description says \"9. Januar\": check before travelling.",
+ "firstSeen": "2026-12-25",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:21:06.586Z",
+ "history": [],
+ "topic": "rock-concerts",
+ "groups": [
+  "live",
+  "rock"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Rummelsnuff+%26+Asbach&dates=20270108T200000%2F20270108T220000&details=electro-punk+%22Schunkelpogo%22+harbour-tavern+night+with+Rummelsnuff+and+Asbach%0Apage+text+says+9+Jan%2C+header+and+programme+say+Fri+8+Jan%0AHours%3A+doors+19%3A00%2C+start+20%3A00%0APrice%3A+25+EUR+%28box+office%29%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fcafecentral.de%2Fkonzert%2Frummelsnuff%2F&location=Caf%C3%A9+Central%2C+Bahnhofstra%C3%9Fe+19%2C+69469+Weinheim&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Bahnhofstra%C3%9Fe%2019%2C%2069469%20Weinheim",
+ "priceValue": 25
+}

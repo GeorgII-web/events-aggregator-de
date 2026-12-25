@@ -1,0 +1,36 @@
+{
+ "id": "2027-06-04-karlsruhe-hackxplore-2027",
+ "end": "2027-06-06",
+ "size": "medium",
+ "status": "ok",
+ "source": "official",
+ "checked": "2026-12-25",
+ "price": "n/a",
+ "name": "HackXplore 2027",
+ "description": "three-day technology hackathon for students, graduates and young professionals",
+ "start": "2027-06-04",
+ "hours": "n/a",
+ "place": "SteamWork by GoodSpaces",
+ "address": "n/a",
+ "city": "Karlsruhe",
+ "link": "https://hackxplore.de/",
+ "note": "English; for students, graduates and young professionals; pre-registration open; no fee stated; challenge partner LBBW so far",
+ "tags": [
+  "hackathon",
+  "on-site",
+  "programming"
+ ],
+ "details": "Annual three-day hackathon in Karlsruhe at the coworking space SteamWork by GoodSpaces. Friday 4 June: welcome, challenges and dinner; Sunday 6 June: submission, pitches and award ceremony. Interdisciplinary teams build technology and software projects on challenges from partner companies (LBBW named so far, more to be announced); there is a cash prize pool and free food and drinks.\n\nOpen to students, graduates and young professionals (coders, engineers, designers); the event language is English. Pre-registration is open, no deadline or fee is stated. Taste check: the target group is young talent, so it may not fit.",
+ "firstSeen": "2026-12-25",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:18:12.274Z",
+ "history": [],
+ "topic": "it-events",
+ "groups": [
+  "hackathon",
+  "onsite"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=HackXplore+2027&dates=20270604%2F20270607&details=three-day+technology+hackathon+for+students%2C+graduates+and+young+professionals%0AEnglish%3B+for+students%2C+graduates+and+young+professionals%3B+pre-registration+open%3B+no+fee+stated%3B+challenge+partner+LBBW+so+far%0AHours%3A+n%2Fa%0APrice%3A+n%2Fa%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fhackxplore.de%2F&location=SteamWork+by+GoodSpaces%2C+Karlsruhe&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=SteamWork%20by%20GoodSpaces%2C%20Karlsruhe",
+ "priceValue": null
+}

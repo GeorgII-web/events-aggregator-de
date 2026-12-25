@@ -1,0 +1,36 @@
+{
+ "id": "2027-06-24-mannheim-phpugmrn-03-27",
+ "end": "2027-06-24",
+ "size": "small",
+ "status": "ok",
+ "source": "official",
+ "checked": "2026-12-25",
+ "price": "free",
+ "name": "PHPUGMRN 03/27",
+ "description": "PHP User Group Rhein-Neckar meetup; talks not announced yet",
+ "start": "2027-06-24",
+ "hours": "19:00-22:00",
+ "place": "bitExpert AG",
+ "address": "Rudolf-Diesel-Straße 40-46, 68169 Mannheim",
+ "city": "Mannheim",
+ "link": "https://www.meetup.com/phpug-rhein-neckar/events/317907404/",
+ "note": "German/English; doors 19:00, intro 19:30, talks 19:45 and 20:45 (tbd)",
+ "tags": [
+  "php",
+  "meetup",
+  "on-site"
+ ],
+ "details": "The third meetup of 2027 of the PHP User Group Metropolregion Rhein-Neckar at bitExpert, host Stephan Hochdörfer. Doors 19:00, intro 19:30, talks at 19:45 and 20:45 (both tbd on 25 Dec), break at 20:30.\n\nFree, RSVP on Meetup.",
+ "firstSeen": "2026-12-25",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:18:12.274Z",
+ "history": [],
+ "topic": "it-events",
+ "groups": [
+  "tech",
+  "onsite"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=PHPUGMRN+03%2F27&dates=20270624T190000%2F20270624T210000&details=PHP+User+Group+Rhein-Neckar+meetup%3B+talks+not+announced+yet%0AGerman%2FEnglish%3B+doors+19%3A00%2C+intro+19%3A30%2C+talks+19%3A45+and+20%3A45+%28tbd%29%0AHours%3A+19%3A00-22%3A00%0APrice%3A+free%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fwww.meetup.com%2Fphpug-rhein-neckar%2Fevents%2F317907404%2F&location=bitExpert+AG%2C+Rudolf-Diesel-Stra%C3%9Fe+40-46%2C+68169+Mannheim&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Rudolf-Diesel-Stra%C3%9Fe%2040-46%2C%2068169%20Mannheim",
+ "priceValue": 0
+}

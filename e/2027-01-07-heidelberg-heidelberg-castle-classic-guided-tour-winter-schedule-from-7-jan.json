@@ -1,0 +1,37 @@
+{
+ "id": "2027-01-07-heidelberg-heidelberg-castle-classic-guided-tour-winter-schedule-from-7-jan",
+ "checked": "2026-12-25",
+ "name": "Heidelberg Castle: classic guided tour, winter schedule from 7 Jan",
+ "description": "1-hour tour of the castle interiors, German or English, new winter times",
+ "start": "2027-01-07",
+ "end": "2027-03-26",
+ "hours": "Mon-Fri 11, 12, 14, 15 (DE) / 11:15-15:15 (EN); Sat, Sun, holidays hourly 11-15",
+ "place": "Schloss Heidelberg",
+ "address": "Schlosshof 1, 69117 Heidelberg",
+ "city": "Heidelberg",
+ "price": "6 EUR + castle ticket",
+ "size": "small",
+ "status": "ok",
+ "link": "https://www.schloesser-und-gaerten.de/en/events/detail-1/klassische-schlossfuehrung/3846/1",
+ "source": "official",
+ "rating": "4.7",
+ "website": "https://www.schloss-heidelberg.de/",
+ "tags": [
+  "guided-tour",
+  "heritage",
+  "castle"
+ ],
+ "note": "max 20 people",
+ "details": "From 7 January to 26 March 2027 the one-hour classic tour of Heidelberg Castle runs Monday to Friday at 11:00, 12:00, 14:00 and 15:00 in German (English at 11:15, 12:15, 14:15, 15:15) and hourly from 11:00 to 15:00 on Saturdays, Sundays and public holidays (English from 11:15). The tour costs 6 EUR (3 reduced, family 15) on top of the castle ticket; groups are limited to 20 people. The earlier winter schedule (2 Nov to 6 Jan) is a separate entry.",
+ "firstSeen": "2026-12-25",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:19:07.588Z",
+ "history": [],
+ "topic": "local-events",
+ "groups": [
+  "castle"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Heidelberg+Castle%3A+classic+guided+tour%2C+winter+schedule+from+7+Jan&dates=20270107%2F20270327&details=1-hour+tour+of+the+castle+interiors%2C+German+or+English%2C+new+winter+times%0Amax+20+people%0AHours%3A+Mon-Fri+11%2C+12%2C+14%2C+15+%28DE%29+%2F+11%3A15-15%3A15+%28EN%29%3B+Sat%2C+Sun%2C+holidays+hourly+11-15%0APrice%3A+6+EUR+%2B+castle+ticket%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fwww.schloesser-und-gaerten.de%2Fen%2Fevents%2Fdetail-1%2Fklassische-schlossfuehrung%2F3846%2F1&location=Schloss+Heidelberg%2C+Schlosshof+1%2C+69117+Heidelberg&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Schlosshof%201%2C%2069117%20Heidelberg",
+ "priceValue": 6
+}

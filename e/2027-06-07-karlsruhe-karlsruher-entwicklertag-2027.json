@@ -13,15 +13,15 @@
  "status": "ok",
  "link": "https://www.entwicklertag.de",
  "source": "official",
- "checked": "2026-11-16",
- "details": "The Karlsruher Entwicklertag is a regional software development conference organised by andrena objects ag (talks, workshops and an Agile Day). The 2027 edition is announced for 7-9 June 2027 at the IHK Karlsruhe.\n\nProgramme, ticket prices and call for papers are not published yet (as of 4 Nov 2026).",
+ "checked": "2026-12-25",
+ "details": "Regional software development conference of andrena objects (supported by VKSI and GI), 7 to 9 June 2027 at the IHK Karlsruhe. The organizer promises keynote speakers, varied talks, interactive formats and an entertainment programme; no speakers or sessions are named yet and the call for contributions is open.\n\nTicket prices and early-bird dates are not published on the start page. The site is in German and addresses the German-speaking region.",
  "tags": [
   "conference",
   "on-site"
  ],
  "firstSeen": "2026-11-01",
- "lastSeen": "2026-11-30",
- "updatedAt": "2026-11-04T19:30:52.696Z",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:18:17.008Z",
  "history": [
   {
    "date": "2026-11-04",
@@ -36,14 +36,35 @@
      "Lammstraße 13-17, 76133 Karlsruhe"
     ]
    }
+  },
+  {
+   "date": "2026-12-25",
+   "at": "2026-12-25T18:18:12.274Z",
+   "changes": {
+    "note": [
+     null,
+     "German; call for contributions open; keynotes announced, none named yet"
+    ]
+   }
+  },
+  {
+   "date": "2026-12-25",
+   "at": "2026-12-25T18:18:17.008Z",
+   "changes": {
+    "note": [
+     "German; call for contributions open; keynotes announced, none named yet",
+     "German; call for contributions open; keynotes promised, none named yet"
+    ]
+   }
   }
  ],
+ "note": "German; call for contributions open; keynotes promised, none named yet",
  "topic": "it-events",
  "groups": [
   "conference",
   "onsite"
  ],
- "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Karlsruher+Entwicklertag+2027&dates=20270607%2F20270610&details=regional+software+development+conference+by+andrena+objects%0AHours%3A+n%2Fa%0APrice%3A+n%2Fa%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fwww.entwicklertag.de&location=IHK+Karlsruhe%2C+Haus+der+Wirtschaft%2C+Lammstra%C3%9Fe+13-17%2C+76133+Karlsruhe&ctz=Europe%2FBerlin",
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Karlsruher+Entwicklertag+2027&dates=20270607%2F20270610&details=regional+software+development+conference+by+andrena+objects%0AGerman%3B+call+for+contributions+open%3B+keynotes+promised%2C+none+named+yet%0AHours%3A+n%2Fa%0APrice%3A+n%2Fa%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fwww.entwicklertag.de&location=IHK+Karlsruhe%2C+Haus+der+Wirtschaft%2C+Lammstra%C3%9Fe+13-17%2C+76133+Karlsruhe&ctz=Europe%2FBerlin",
  "mapsLink": "https://www.google.com/maps/search/?api=1&query=Lammstra%C3%9Fe%2013-17%2C%2076133%20Karlsruhe",
  "priceValue": null
 }

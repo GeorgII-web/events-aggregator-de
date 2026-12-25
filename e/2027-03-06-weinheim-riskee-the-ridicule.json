@@ -1,0 +1,38 @@
+{
+ "id": "2027-03-06-weinheim-riskee-the-ridicule",
+ "place": "Café Central",
+ "address": "Bahnhofstraße 19, 69469 Weinheim",
+ "city": "Weinheim",
+ "end": "2027-03-06",
+ "checked": "2026-12-25",
+ "source": "official",
+ "status": "ok",
+ "name": "Riskee & the Ridicule",
+ "description": "punk band, Café Central club show",
+ "start": "2027-03-06",
+ "hours": "doors 19:00, start 20:00",
+ "price": "n/a",
+ "size": "small",
+ "link": "https://cafecentral.de/konzert/riskee-the-ridicule/",
+ "note": "genre per the page: punk",
+ "tags": [
+  "punk",
+  "small-concert"
+ ],
+ "bands": [
+  "Riskee & the Ridicule"
+ ],
+ "details": "Punk concert by Riskee & the Ridicule at Café Central. Doors 19:00, start 20:00, tickets available through an external ticket page, no price and no band text on the venue page (25 Dec).",
+ "firstSeen": "2026-12-25",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:21:06.586Z",
+ "history": [],
+ "topic": "rock-concerts",
+ "groups": [
+  "live",
+  "rock"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Riskee+%26+the+Ridicule&dates=20270306T200000%2F20270306T220000&details=punk+band%2C+Caf%C3%A9+Central+club+show%0Agenre+per+the+page%3A+punk%0AHours%3A+doors+19%3A00%2C+start+20%3A00%0APrice%3A+n%2Fa%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fcafecentral.de%2Fkonzert%2Friskee-the-ridicule%2F&location=Caf%C3%A9+Central%2C+Bahnhofstra%C3%9Fe+19%2C+69469+Weinheim&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Bahnhofstra%C3%9Fe%2019%2C%2069469%20Weinheim",
+ "priceValue": null
+}

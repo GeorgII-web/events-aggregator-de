@@ -16,8 +16,8 @@
  "status": "ok",
  "link": "https://www.kuz-gleis4.de/crystal-ball-2027-01-23/",
  "source": "official",
- "checked": "2026-11-30",
- "note": "support: Rose'n",
+ "checked": "2026-12-25",
+ "note": "support: Celesta",
  "tags": [
   "metal",
   "hard-rock",
@@ -26,19 +26,40 @@
  ],
  "bands": [
   "Crystal Ball",
-  "Rose'n"
+  "Celesta"
  ],
- "details": "Crystal Ball, Swiss melodic metal / hard rock band from Lucerne (12 albums since 1999), return with two new members and a new studio album (Massacre Records, Oct 2026). Support: Rose'n. Some listings call the night \"Headbanger Night V\".\n\nDoors 19:00, start 20:00; presale 25 EUR (reduced 20), box office 28 EUR (reduced 23), standing only, per the venue page (as of 16 Nov).",
+ "details": "Crystal Ball, Swiss melodic metal / hard rock band from Lucerne (12 albums since 1999), return with two new members and a new studio album (Massacre Records, Oct 2026). Support: Celesta, a female-fronted progressive groove metal band from the Saarland (formed 2009, reformed end of 2025); the earlier listing named Rose'n, the venue page now says Celesta.\n\nDoors 19:00, start 20:00; presale 25 EUR (reduced 20), box office 28 EUR (reduced 23), standing only, per the venue page (as of 25 Dec).",
  "firstSeen": "2026-11-16",
- "lastSeen": "2026-11-30",
- "updatedAt": "2026-11-16T21:17:50.526Z",
- "history": [],
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:21:06.586Z",
+ "history": [
+  {
+   "date": "2026-12-25",
+   "at": "2026-12-25T18:21:06.586Z",
+   "changes": {
+    "note": [
+     "support: Rose'n",
+     "support: Celesta"
+    ],
+    "bands": [
+     [
+      "Crystal Ball",
+      "Rose'n"
+     ],
+     [
+      "Crystal Ball",
+      "Celesta"
+     ]
+    ]
+   }
+  }
+ ],
  "topic": "rock-concerts",
  "groups": [
   "live",
   "rock"
  ],
- "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Crystal+Ball&dates=20270123T200000%2F20270123T220000&details=Swiss+melodic+metal+band+with+a+new+line-up+and+new+album%0Asupport%3A+Rose%27n%0AHours%3A+doors+19%3A00%2C+start+20%3A00%0APrice%3A+25+EUR+presale+%2828+EUR+box+office%29%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fwww.kuz-gleis4.de%2Fcrystal-ball-2027-01-23%2F&location=GLEIS4%2C+Eisenbahnstra%C3%9Fe+82%2C+67227+Frankenthal&ctz=Europe%2FBerlin",
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Crystal+Ball&dates=20270123T200000%2F20270123T220000&details=Swiss+melodic+metal+band+with+a+new+line-up+and+new+album%0Asupport%3A+Celesta%0AHours%3A+doors+19%3A00%2C+start+20%3A00%0APrice%3A+25+EUR+presale+%2828+EUR+box+office%29%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fwww.kuz-gleis4.de%2Fcrystal-ball-2027-01-23%2F&location=GLEIS4%2C+Eisenbahnstra%C3%9Fe+82%2C+67227+Frankenthal&ctz=Europe%2FBerlin",
  "mapsLink": "https://www.google.com/maps/search/GLEIS4%2C%20Eisenbahnstra%C3%9Fe%2082%2C%20Frankenthal?hl=en",
  "priceValue": 25
 }

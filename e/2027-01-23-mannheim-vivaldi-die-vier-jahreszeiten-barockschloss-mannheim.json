@@ -1,0 +1,35 @@
+{
+ "id": "2027-01-23-mannheim-vivaldi-die-vier-jahreszeiten-barockschloss-mannheim",
+ "checked": "2026-12-25",
+ "name": "Vivaldi: Die Vier Jahreszeiten, Barockschloss Mannheim",
+ "description": "The Four Seasons by candlelit-style ensemble in the palace Knights' Hall",
+ "start": "2027-01-23",
+ "end": "2027-01-23",
+ "hours": "20:00",
+ "place": "Rittersaal, Barockschloss Mannheim",
+ "address": "Bismarckstraße, 68161 Mannheim",
+ "city": "Mannheim",
+ "price": "from 48.35 EUR",
+ "size": "small",
+ "status": "ok",
+ "link": "https://www.schloss-mannheim.de/besuchsinformation/fuehrungen-veranstaltungen",
+ "source": "official",
+ "tags": [
+  "classical",
+  "chamber",
+  "heritage"
+ ],
+ "details": "Vivaldi's \"Four Seasons\" played by the Philharmonie der Solisten (violin Vladik Otaryan) in the Rittersaal of the Mannheim baroque palace, Saturday 23 January 2027, 20:00. The palace page lists the date and time; \"from 48.35 EUR\" is the mvp.de price (more dates until May on the aggregator).\n\nThe same palace page lists paid special tours \"Genuss & Geschichte\" (18 EUR, 27 Dec, 2, 9 Jan, 6 and 12 Feb) and the theme day \"Von Stuck und Stein\" on 10 Jan (11:00).",
+ "firstSeen": "2026-12-25",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:19:07.588Z",
+ "history": [],
+ "topic": "local-events",
+ "groups": [
+  "castle",
+  "classical"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Vivaldi%3A+Die+Vier+Jahreszeiten%2C+Barockschloss+Mannheim&dates=20270123T200000%2F20270123T220000&details=The+Four+Seasons+by+candlelit-style+ensemble+in+the+palace+Knights%27+Hall%0AHours%3A+20%3A00%0APrice%3A+from+48.35+EUR%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fwww.schloss-mannheim.de%2Fbesuchsinformation%2Ffuehrungen-veranstaltungen&location=Rittersaal%2C+Barockschloss+Mannheim%2C+Bismarckstra%C3%9Fe%2C+68161+Mannheim&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Bismarckstra%C3%9Fe%2C%2068161%20Mannheim",
+ "priceValue": 48.35
+}

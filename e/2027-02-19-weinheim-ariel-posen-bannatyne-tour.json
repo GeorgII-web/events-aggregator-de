@@ -1,0 +1,39 @@
+{
+ "id": "2027-02-19-weinheim-ariel-posen-bannatyne-tour",
+ "place": "Café Central",
+ "address": "Bahnhofstraße 19, 69469 Weinheim",
+ "city": "Weinheim",
+ "end": "2027-02-19",
+ "checked": "2026-12-25",
+ "source": "official",
+ "status": "ok",
+ "name": "Ariel Posen: Bannatyne Tour",
+ "description": "Canadian rock singer-guitarist Ariel Posen on his UK / Europe tour; support Wendlo",
+ "start": "2027-02-19",
+ "hours": "doors 19:00, start 20:00",
+ "price": "n/a",
+ "size": "small",
+ "link": "https://cafecentral.de/konzert/ariel-posen/",
+ "note": "support: Wendlo; tickets via Eventim",
+ "tags": [
+  "rock",
+  "small-concert"
+ ],
+ "bands": [
+  "Ariel Posen",
+  "Wendlo"
+ ],
+ "details": "Stop of the \"rock // Bannatyne\" tour UK / Europe 2027 at Café Central. The venue page lists doors 19:00, start 20:00, Wendlo beneath the headliner (role not labelled) and tickets via Eventim; no price and no band text on the page (25 Dec).",
+ "firstSeen": "2026-12-25",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:21:06.586Z",
+ "history": [],
+ "topic": "rock-concerts",
+ "groups": [
+  "live",
+  "rock"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Ariel+Posen%3A+Bannatyne+Tour&dates=20270219T200000%2F20270219T220000&details=Canadian+rock+singer-guitarist+Ariel+Posen+on+his+UK+%2F+Europe+tour%3B+support+Wendlo%0Asupport%3A+Wendlo%3B+tickets+via+Eventim%0AHours%3A+doors+19%3A00%2C+start+20%3A00%0APrice%3A+n%2Fa%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fcafecentral.de%2Fkonzert%2Fariel-posen%2F&location=Caf%C3%A9+Central%2C+Bahnhofstra%C3%9Fe+19%2C+69469+Weinheim&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Bahnhofstra%C3%9Fe%2019%2C%2069469%20Weinheim",
+ "priceValue": null
+}

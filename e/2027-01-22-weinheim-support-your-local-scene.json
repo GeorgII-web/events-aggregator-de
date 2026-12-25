@@ -1,0 +1,41 @@
+{
+ "id": "2027-01-22-weinheim-support-your-local-scene",
+ "place": "Café Central",
+ "address": "Bahnhofstraße 19, 69469 Weinheim",
+ "city": "Weinheim",
+ "end": "2027-01-22",
+ "checked": "2026-12-25",
+ "source": "official",
+ "status": "ok",
+ "name": "Support Your Local Scene",
+ "description": "free night with five local bands, headliner Killers",
+ "start": "2027-01-22",
+ "hours": "doors 18:30, start 19:00",
+ "price": "free",
+ "size": "small",
+ "link": "https://cafecentral.de/konzert/support-your-local-scene/",
+ "note": "genre not stated on the page",
+ "tags": [
+  "local-bands",
+  "small-concert"
+ ],
+ "bands": [
+  "Killers",
+  "Rubyn",
+  "The Beast Inside",
+  "Rooftop Getaway",
+  "Nothing But All"
+ ],
+ "details": "Café Central's local scene night: five bands, main act Killers, with Rubyn, The Beast Inside, Rooftop Getaway and Nothing But All. Free admission, doors 18:30, start 19:00 (25 Dec). The page does not name a genre.",
+ "firstSeen": "2026-12-25",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:21:06.586Z",
+ "history": [],
+ "topic": "rock-concerts",
+ "groups": [
+  "live"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Support+Your+Local+Scene&dates=20270122T190000%2F20270122T210000&details=free+night+with+five+local+bands%2C+headliner+Killers%0Agenre+not+stated+on+the+page%0AHours%3A+doors+18%3A30%2C+start+19%3A00%0APrice%3A+free%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fcafecentral.de%2Fkonzert%2Fsupport-your-local-scene%2F&location=Caf%C3%A9+Central%2C+Bahnhofstra%C3%9Fe+19%2C+69469+Weinheim&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Bahnhofstra%C3%9Fe%2019%2C%2069469%20Weinheim",
+ "priceValue": 0
+}

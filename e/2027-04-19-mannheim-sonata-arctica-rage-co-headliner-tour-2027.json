@@ -1,0 +1,39 @@
+{
+ "id": "2027-04-19-mannheim-sonata-arctica-rage-co-headliner-tour-2027",
+ "place": "Capitol",
+ "address": "Waldhofstraße 2, 68169 Mannheim",
+ "city": "Mannheim",
+ "rating": "4.6",
+ "end": "2027-04-19",
+ "checked": "2026-12-25",
+ "source": "official",
+ "status": "ok",
+ "name": "Sonata Arctica & Rage: Co-Headliner Tour 2027",
+ "description": "two power metal bands on a co-headliner tour, both with orchestra",
+ "start": "2027-04-19",
+ "hours": "doors 17:45, start 18:45",
+ "price": "from 53.85 EUR",
+ "size": "medium",
+ "link": "https://www.capitol-mannheim.de/node/3016",
+ "note": "outside the 3-month window; standing 53.85 EUR, seated 64.85 EUR",
+ "tags": [
+  "power-metal",
+  "metal"
+ ],
+ "bands": [
+  "Sonata Arctica",
+  "Rage"
+ ],
+ "details": "Co-headliner tour of two European power metal bands: Sonata Arctica with an orchestra for the first time on a full tour, Rage with their Lingua Mortis Orchestra (30 years of \"XIII\" and \"Lingua Mortis\"). Monday, doors 17:45, start 18:45; standing 53.85 EUR, seated 64.85 EUR, no support listed, no sold-out notice (25 Dec).",
+ "firstSeen": "2026-12-25",
+ "lastSeen": "2026-12-25",
+ "updatedAt": "2026-12-25T18:21:06.586Z",
+ "history": [],
+ "topic": "rock-concerts",
+ "groups": [
+  "rock"
+ ],
+ "calendarUrl": "https://calendar.google.com/calendar/render?action=TEMPLATE&text=Sonata+Arctica+%26+Rage%3A+Co-Headliner+Tour+2027&dates=20270419T184500%2F20270419T204500&details=two+power+metal+bands+on+a+co-headliner+tour%2C+both+with+orchestra%0Aoutside+the+3-month+window%3B+standing+53.85+EUR%2C+seated+64.85+EUR%0AHours%3A+doors+17%3A45%2C+start+18%3A45%0APrice%3A+from+53.85+EUR%0AStatus%3A+ok+%28official%29%0Ahttps%3A%2F%2Fwww.capitol-mannheim.de%2Fnode%2F3016&location=Capitol%2C+Waldhofstra%C3%9Fe+2%2C+68169+Mannheim&ctz=Europe%2FBerlin",
+ "mapsLink": "https://www.google.com/maps/search/?api=1&query=Waldhofstra%C3%9Fe%202%2C%2068169%20Mannheim",
+ "priceValue": 53.85
+}
